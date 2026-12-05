@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - HB 1015
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1015
+4
+5 By: Representative Painter
+6 By: Senator Flippo
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO AMEND THE LAW CONCERNING VOTER REGISTRATION
+10 LISTS; TO PROVIDE COPIES OF DEATH CERTIFICATES TO THE
+11 SECRETARY OF STATE AND THE COUNTY CLERK; AND FOR
+12 OTHER PURPOSES.
+13
+14
+Subtitle
+15
+16 TO AMEND THE LAW CONCERNING VOTER
+17 REGISTRATION LISTS; AND TO PROVIDE
+18 COPIES OF DEATH CERTIFICATES TO THE
+19 SECRETARY OF STATE AND THE COUNTY CLERK.
+20
+21
+22 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+23
+24 SECTION 1. Arkansas Code Title 7, Chapter 1, Subchapter 1, is amended
+25 to add an additional section to read as follows:
+26 7-1-118. Copies of death certificates provided to county clerk.
+27 (a) The State Registrar of Vital Records shall provide a copy of a
+28 death certificate for each deceased resident of the state to the Secretary of
+29 State when the State Registrar of Vital Records notifies the Secretary of
+30 State of the death of a resident of the state under Arkansas Constitution,
+31 Amendment 51, § 11.
+32 (b) The Secretary of State shall provide a copy of a death certificate
+33 for each deceased resident of the county to the county clerk of each county
+34 when the Secretary of State provides the list of deceased residents to the
+35 county clerk required under Arkansas Constitution, Amendment 51, § 11.
+36
+*SSS066*
+12/01/2026 11:01:36 AM SSS066
