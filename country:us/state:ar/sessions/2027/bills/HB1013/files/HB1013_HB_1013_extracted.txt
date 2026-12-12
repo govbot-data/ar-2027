@@ -1,0 +1,284 @@
+Title: 
+Official Title: 
+Source: versions - HB 1013
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1013
+4
+5 By: Representative Ray
+6 By: Senator J. Dotson
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO AMEND THE ARKANSAS BRIGHTER FUTURE FUND
+10 PLAN ACT; TO ADOPT CHANGES IN FEDERAL LAW CONCERNING
+11 CERTAIN TAX-DEFERRED TUITION SAVINGS PROGRAMS; AND
+12 FOR OTHER PURPOSES.
+13
+14
+Subtitle
+15
+16 TO AMEND THE ARKANSAS BRIGHTER FUTURE
+17 FUND PLAN ACT; AND TO ADOPT CHANGES IN
+18 FEDERAL LAW CONCERNING CERTAIN TAX-
+19 DEFERRED TUITION SAVINGS PROGRAMS.
+20
+21
+22 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+23
+24 SECTION 1. Arkansas Code § 6-84-102 is amended to read as follows:
+25 6-84-102. Purpose.
+26 It is the intent and purpose of this chapter to create and establish
+27 the Arkansas Brighter Future Fund Plan pursuant to 26 U.S.C. § 529, as in
+28 effect on January 1, 2024 2027, to be administered by the Section 529 Plan
+29 Review Committee through the adoption of rules for the administration of the
+30 plan.
+31
+32 SECTION 2. Arkansas Code § 6-84-103(5) and (6), concerning the
+33 definitions used under the Arkansas Brighter Future Fund Plan Act, are
+34 amended to read as follows:
+35 (5) “Committee” means the Section 529 Plan Review Committee,
+36 provided for in § 6-84-105, which shall oversee the administration of the
+*AHF006*
+11/30/2026 1:08:18 PM AHF006
+
+HB1013
+1 Arkansas Brighter Future Fund Plan and ensure that the plan complies with the
+2 provisions of this chapter and acts in accordance with 26 U.S.C. § 529, as in
+3 effect on January 1, 2024 2027;
+4 (6) “Contribution” means:
+5 (A) Any payment directly allocated to an account for the
+6 benefit of a designated beneficiary or used to pay administrative fees
+7 associated with an account; and
+8 (B) That portion of any rollover amount treated as a
+9 contribution under 26 U.S.C. § 529, as in effect on January 1, 2024 2027;
+10
+11 SECTION 3. Arkansas Code § 6-84-103(10), concerning the definitions
+12 used under the Arkansas Brighter Future Fund Plan Act, is amended to read as
+13 follows:
+14 (10) “Member of the family” shall have the same meaning as is
+15 contained in 26 U.S.C. § 529, as in effect on January 1, 2024 2027;
+16
+17 SECTION 4. Arkansas Code § 6-84-103(13), concerning the definitions
+18 used under the Arkansas Brighter Future Fund Plan Act, is amended to read as
+19 follows:
+20 (13) "Person" means a person as defined in 26 U.S.C. § 529, as
+21 in effect on January 1, 2024 2027;
+22
+23 SECTION 5. Arkansas Code § 6-84-103(15) and (16), concerning the
+24 definitions used under the Arkansas Brighter Future Fund Plan Act, are
+25 amended to read as follows:
+26 (15) “Qualified higher education expenses” means tuition and
+27 other permitted expenses as set forth in 26 U.S.C. § 529, as in effect on
+28 January 1, 2024 2027, for the enrollment or attendance of a designated
+29 beneficiary;
+30 (16) “Qualified tuition program” means a qualified tuition
+31 program as defined in 26 U.S.C. § 529, as in effect on January 1, 2024 2027;
+32
+33 SECTION 6. Arkansas Code § 6-84-103(18) and (19), concerning the
+34 definitions used under the Arkansas Brighter Future Fund Plan Act, are
+35 amended to read as follows:
+36 (18) “Rollover” means a disbursement or transfer from an account
+2 11/30/2026 1:08:18 PM AHF006
+
+HB1013
+1 that is transferred to or deposited within sixty (60) calendar days of the
+2 transfer:
+3 (A) Into an account of the same person for the benefit of
+4 the same designated beneficiary;
+5 (B) To the credit of another person as a designated
+6 beneficiary if the transferee account was created under this chapter or under
+7 another qualified tuition program maintained in accordance with 26 U.S.C. §
+8 529, as in effect on January 1, 2024 2027; or
+9 (C)(i) Before January 1, 2026, into Into an ABLE account
+10 under 26 U.S.C. § 529A(e)(6), as in effect on January 1, 2024, of the
+11 designated beneficiary or a member of the family of the designated
+12 beneficiary.
+13 (ii) Subdivision (18)(C)(i) of this section does not
+14 apply to so much of a distribution which, when added to all other
+15 contributions made to the ABLE account for the taxable year, exceeds the
+16 limitation under 26 U.S.C. § 529A(b)(2)(B)(i), as in effect on January 1,
+17 2024 2027; and
+18 (19) “Rollover to a Roth individual retirement account” means a
+19 direct trustee-to-trustee transfer from an account on or after January 1,
+20 2024, to a Roth individual retirement account for the benefit of the
+21 designated beneficiary that qualifies as a tax-free distribution under 26
+22 U.S.C. § 529(c)(3)(E), as in effect on January 1, 2024 2027.
+23
+24 SECTION 7. Arkansas Code § 6-84-105(b), concerning the administration
+25 of the Arkansas Brighter Future Fund Plan Act and the powers and duties of
+26 the Section 529 Plan Review Committee, is amended to read as follows:
+27 (b) The committee shall adopt such rules as it deems necessary and
+28 proper to administer this chapter and to ensure the compliance of the
+29 Arkansas Brighter Future Fund Plan with 26 U.S.C. § 529, as in effect on
+30 January 1, 2024 2027.
+31
+32 SECTION 8. Arkansas Code § 6-84-105(c)(1), concerning the powers and
+33 duties of the Section 529 Plan Review Committee under the Arkansas Brighter
+34 Future Fund Plan Act, is amended to read as follows:
+35 (1) To establish, develop, implement, and maintain the plan in a
+36 manner consistent with the provisions of this chapter and 26 U.S.C. § 529, as
+3 11/30/2026 1:08:18 PM AHF006
+
+HB1013
+1 in effect on January 1, 2024 2027, and to obtain the benefits provided by 26
+2 U.S.C. § 529 for the plan, account owners, and designated beneficiaries;
+3
+4 SECTION 9. Arkansas Code § 6-84-106 is amended to read as follows:
+5 6-84-106. Investment direction.
+6 Except as permitted in 26 U.S.C. § 529, as in effect on January 1, 2024
+7 2027, no person shall have the right to direct the investment of any
+8 contributions to or earnings from the Arkansas Brighter Future Fund Plan.
+9
+10 SECTION 10. Arkansas Code § 6-84-108(b), concerning the naming of a
+11 designated beneficiary and transfers of accounts under the Arkansas Brighter
+12 Future Fund Plan Act, is amended to read as follows:
+13 (b) At the direction of an account owner, all or a portion of an
+14 account may be transferred to another account of which the designated
+15 beneficiary is a member of the family of the designated beneficiary of the
+16 transferee account if the transferee account was created by this chapter or
+17 under another qualified tuition program maintained in accordance with 26
+18 U.S.C. § 529, as in effect on January 1, 2024 2027.
+19
+20 SECTION 11. Arkansas Code § 6-84-109(b)(2), concerning account
+21 withdrawals under the Arkansas Brighter Future Fund Plan Act, is amended to
+22 read as follows:
+23 (2) The report shall be made at the time required by the rules
+24 of the Internal Revenue Service as in effect on January 1, 2024 2027, and
+25 contain such information as is required by law.
+26
+27 SECTION 12. Arkansas Code § 6-84-111(a)(1), concerning funds exempt
+28 from tax under the Arkansas Brighter Future Fund Plan Act, is amended to read
+29 as follows:
+30 (a)(1) Except as otherwise indicated in this chapter, interest,
+31 dividends, and capital gains from funds invested in the Arkansas Brighter
+32 Future Fund Plan or a tax-deferred tuition savings program established by
+33 another state under 26 U.S.C. § 529, as in effect on January 1, 2024 2027,
+34 shall be exempt from Arkansas income taxes.
+35
+36 SECTION 13. Arkansas Code § 6-84-111(b)(3), concerning funds exempt
+4 11/30/2026 1:08:18 PM AHF006
+
+HB1013
+1 from tax under the Arkansas Brighter Future Fund Plan Act, is amended to read
+2 as follows:
+3 (3) Contributions to this plan that have been deducted from the
+4 taxpayer employee's adjusted gross income for prior tax years shall be
+5 subject to recapture from the taxpayer employee if the taxpayer employee:
+6 (A) Makes a subsequent nonqualified withdrawal from the
+7 account; or
+8 (B) Rolls the account over to a tax-deferred tuition
+9 savings program established by another state or institution under 26 U.S.C. §
+10 529, as in effect on January 1, 2024 2027.
+11
+12 SECTION 14. Arkansas Code § 6-84-111(e)-(g), concerning funds exempt
+13 from tax under the Arkansas Brighter Future Fund Plan Act, are amended to
+14 read as follows:
+15 (e)(1)(A) For tax years beginning on and after January 1, 2021,
+16 contributions Contributions to a tuition savings account established under
+17 the plan or a tax-deferred tuition savings program established by another
+18 state under 26 U.S.C. § 529, as in effect on January 1, 2024 2027, may be
+19 deducted from the taxpayer's adjusted gross income for the purpose of
+20 calculating Arkansas income tax under § 26-51-403(b).
+21 (B) A taxpayer may not deduct from the taxpayer's adjusted
+22 gross income a contribution to a tax-deferred tuition savings program
+23 established by another state if the taxpayer deducted the contribution in
+24 another state or on another state's income taxes.
+25 (2)(A) The deductible contributions for a tuition savings
+26 account established under this chapter shall not exceed five thousand dollars
+27 ($5,000) per taxpayer in any tax year.
+28 (B) If the aggregate amount of contributions by a taxpayer
+29 during a tax year exceeds the limitation under subdivision (e)(2)(A) of this
+30 section, the unused aggregate amount may be carried forward to the next
+31 succeeding four (4) tax years.
+32 (C) The deductible contributions for a tax-deferred
+33 tuition savings program established by another state under 26 U.S.C. § 529,
+34 as in effect on January 1, 2024 2027, shall not exceed three thousand dollars
+35 ($3,000) per taxpayer in any tax year.
+36 (D) The deductible contributions for a tax-deferred
+5 11/30/2026 1:08:18 PM AHF006
+
+HB1013
+1 tuition savings program established by another state under 26 U.S.C. § 529,
+2 as in effect on January 1, 2024 2027, that are rolled over into a tuition
+3 savings account established under this chapter shall not exceed seven
+4 thousand five hundred dollars ($7,500) per taxpayer in the tax year in which
+5 they were rolled over.
+6 (f)(1) Qualified withdrawals, rollovers, and rollovers to a Roth
+7 individual retirement account from a tuition savings account established
+8 under this plan or a tax-deferred tuition savings program established by
+9 another state under 26 U.S.C. § 529, as in effect on January 1, 2024 2027,
+10 will be exempt from Arkansas income tax with respect to the designated
+11 beneficiary's income.
+12 (2)(A) Nonqualified withdrawals from a tuition savings account
+13 established under this plan or a tax-deferred tuition savings program
+14 established by another state under 26 U.S.C. § 529, as in effect on January
+15 1, 2024 2027, will be subject to Arkansas income tax.
+16 (B) The nonqualified withdrawal will be taxable to the
+17 party, account owner, or designated beneficiary who actually makes the
+18 withdrawal.
+19 (g) Any earnings on the contribution that are included in the refund
+20 will be subject to Arkansas income tax if an account owner receives a refund
+21 of contributions to a tuition savings account established under this plan or
+22 a tax-deferred tuition savings program established by another state under 26
+23 U.S.C. § 529, as in effect on January 1, 2024 2027, because of either:
+24 (1) The death or disability of the designated beneficiary; or
+25 (2) A scholarship, allowance, or payment described in 26 U.S.C.
+26 § 135(d)(1)(B) or (d)(1)(C), as in effect on January 1, 2018, received by the
+27 designated beneficiary.
+28
+29 SECTION 15. Arkansas Code § 6-84-113 is amended to read as follows:
+30 6-84-113. Liberal construction.
+31 This chapter shall be liberally construed to comply with the
+32 requirements of 26 U.S.C. § 529, as in effect on January 1, 2024 2027.
+33
+34 SECTION 16. Arkansas Code § 19-4-1602(20)(A), concerning purposes for
+35 which deductions from the payrolls of state employees are permitted, is
+36 amended to read as follows:
+6 11/30/2026 1:08:18 PM AHF006
+
+HB1013
+1 (20)(A) Arkansas Brighter Future Fund Plan under the Arkansas
+2 Brighter Future Fund Plan Act, § 6-84-101 et seq., or a tax-deferred savings
+3 program established by another state under 26 U.S.C. § 529, as it existed on
+4 January 1, 2007 2027.
+5
+6 SECTION 17. Arkansas Code § 26-51-414(b)(2), concerning exceptions to
+7 the adoption of federal law regarding Roth individual retirement accounts for
+8 the purpose computing Arkansas income tax liability, is amended to read as
+9 follows:
+10 (2) Rollover contributions from a tuition savings account
+11 established under the Arkansas Brighter Future Fund Plan Act, § 6-84-101 et
+12 seq., or a tax-deferred tuition savings program established by another state
+13 under 26 U.S.C. § 529, as in effect on January 1, 2024 2027, which shall be
+14 treated as provided in 26 U.S.C. §§ 408A(c)(3)(E), 408A(c)(5), and
+15 408A(e)(1), as they existed on December 29, 2022.
+16
+17 SECTION 18. EFFECTIVE DATE. Sections 1-17 of this act are effective
+18 for tax years beginning on or after January 1, 2027.
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+7 11/30/2026 1:08:18 PM AHF006

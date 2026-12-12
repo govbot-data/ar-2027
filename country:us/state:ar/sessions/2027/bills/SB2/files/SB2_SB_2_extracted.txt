@@ -1,0 +1,2390 @@
+Title: 
+Official Title: 
+Source: versions - SB 2
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 SENATE BILL 2
+4
+5 By: Senators C. Penzo, Caldwell, Rice, Hill, Hickey, Irvin, B. King, M. Johnson, J. Scott, Shephard
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO REPEAL THE GENERATING ARKANSAS JOBS ACT OF
+10 2025; AND FOR OTHER PURPOSES.
+11
+12
+Subtitle
+13
+14 TO REPEAL THE GENERATING ARKANSAS JOBS
+15 ACT OF 2025.
+16
+17 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+18
+19 SECTION 1. Arkansas Code § 23-3-201(a), concerning requirements for
+20 new construction or operation of equipment or facilities, is amended to read
+21 as follows:
+22 (a) New construction or operation of equipment or facilities that are
+23 located within this state for supplying a public service or the extension of
+24 a public service within this state shall not be undertaken without first
+25 obtaining from the Arkansas Public Service Commission a certificate that
+26 public convenience and necessity require or will require the construction or
+27 operation within this state.
+28
+29 SECTION 2. Arkansas Code § 23-3-201(b)(3), concerning when a
+30 certificate of public convenience is not required, is repealed.
+31 (3)(A) A public utility shall provide notice to the commission
+32 of the public utility's intent to recover any strategic investments that are
+33 subject to this subchapter through a rider under the Generating Arkansas Jobs
+34 Act of 2025, § 23-4-1301 et seq., as part of the public utility's application
+35 under this subchapter.
+36 (B) To the extent a member cooperative of a generation and
+*ANS077*
+11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 transmission cooperative is exempt from the requirement to obtain a
+2 certificate of public convenience and necessity under this subsection, the
+3 exemption shall extend to the generation and transmission cooperative.
+4 (C) An exemption claimed by a public utility under this
+5 section or under § 23-18-504(a)(5) does not bar:
+6 (i) The public utility from voluntarily seeking the
+7 issuance of a certificate of public convenience and necessity under this
+8 section; or
+9 (ii) The commission from:
+10 (a) Granting the public utility the
+11 certificate of public convenience and necessity sought under subdivision
+12 (d)(1) of this section; and
+13 (b) Allowing the public utility to seek
+14 recovery of the reasonable cost of the equipment or facilities through rates.
+15
+16 SECTION 3. Arkansas Code § 23-3-201(e), concerning requirements for a
+17 certificate of public convenience and necessity, is repealed.
+18 (e) As used in this section:
+19 (1) "Generation and transmission cooperative" means the same as
+20 defined in § 23-4-1101;
+21 (2) "Major utility facility" means the same as defined in § 23-
+22 18-503; and
+23 (3) "Strategic investments" means the same as defined in § 23-4-
+24 1303.
+25
+26 SECTION 4. Arkansas Code § 23-3-207 is repealed.
+27 23-3-207. Issuance of certificate of public convenience and necessity.
+28 (a) If the Arkansas Public Service Commission determines that granting
+29 a certificate of public convenience and necessity is consistent with the
+30 public interest, the commission shall enter an order granting a certificate
+31 of public convenience and necessity within six (6) months after the public
+32 utility submits an application for a certificate of public convenience and
+33 necessity.
+34 (b)(1) If the commission determines that granting a certificate of
+35 public convenience and necessity is not in the public interest, the
+36 commission shall enter an order denying the certificate of public convenience
+2 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 and necessity.
+2 (2) In the order entered by the commission under subdivision
+3 (b)(1) of this section, the commission shall discuss:
+4 (A) The basis for the commission's findings; and
+5 (B) Any evidence or other information submitted by the
+6 public utility as part of its notice or application that the commission deems
+7 to be insufficient.
+8 (3)(A) If a public utility submits additional evidence or other
+9 information to the commission demonstrating that the strategic investments,
+10 as defined in § 23-4-1303, that are subject to this subchapter are
+11 reasonable, necessary, and in the public interest, then the commission shall
+12 enter an order granting the certificate of public convenience and necessity
+13 within thirty (30) days after the date of the public utility's filing.
+14 (B) If the commission finds that the strategic investments
+15 that are subject to this subchapter are not reasonable, necessary, or in the
+16 public interest, the commission shall enter an order denying the certificate
+17 of public convenience and necessity.
+18 (C) In the order issued under subdivision (b)(3)(B) of
+19 this section, the commission shall discuss:
+20 (i) The basis for the commission's findings; and
+21 (ii) Any evidence or other information submitted by
+22 the public utility as part of its notice or application that the commission
+23 deems to be insufficient.
+24 (D) The process outlined in subdivisions (b)(3)(B) and (C)
+25 of this section may continue until the commission finds that:
+26 (i) The public utility's application complies with
+27 this subchapter;
+28 (ii) The public utility withdraws its application;
+29 or
+30 (iii) The public utility appeals the commission's
+31 decision under § 23-2-423.
+32
+33 SECTION 5. Arkansas Code § 23-4-901(5) and (6), concerning definitions
+34 used for rural electronic distribution cooperations and the jurisdiction of
+35 the Arkansas Public Service Commission, are repealed.
+36 (5) "Notice" means a written form document, not an application,
+3 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 that contains only as much information as is needed to provide the necessary
+2 information to the commission and member-consumers as is specifically
+3 required under this subchapter; and
+4 (6) "Rate case procedures" means the administrative procedures
+5 and requirements normally required by a co-op when adjusting rates and
+6 charges under §§ 23-4-402, 23-4-405, 23-4-407 — 23-4-418, 23-4-422, and 23-4-
+7 620 — 23-4-634 or other applicable statutes and rules of the commission.
+8
+9 SECTION 6. Arkansas Code § 23-4-902 is amended to read as follows:
+10 23-4-902. Exemption from rate case procedures, etc.
+11 A co-op, as defined in § 23-4-901, shall not be subject to rate case
+12 procedures and hearings and other requirements of §§ 23-4-401 — 23-4-405, 23-
+13 4-407 — 23-4-418, and 23-4-620 — 23-4-634 by the and Arkansas Public Service
+14 Commission rules, hereafter referred to as "rate case procedures", by the
+15 commission unless:
+16 (1) By action of its board of directors, the co-op elects to be
+17 subject to rate case procedures by the commission;
+18 (2) A proposed change in the co-op's rates and charges exceeds
+19 ten percent (10%) of total gross revenues;
+20 (3) Ten percent (10%) of the co-op's member-consumers petition
+21 the commission to apply rate case procedures, and the commission notifies the
+22 co-op that the commission will initiate an investigation and may apply rate
+23 case procedures if the commission determines that there is substantial
+24 evidence indicating that rates and charges are unreasonable; or
+25 (4) As otherwise provided in this subchapter.
+26
+27 SECTION 7. Arkansas Code § 23-4-903 is amended to read as follows:
+28 23-4-903. Notification of proposed rate change.
+29 (a) Each co-op not subject to rate case procedures, at least ninety
+30 (90) days before the effective date of any proposed rate change, shall notify
+31 the Arkansas Public Service Commission and each of its member-consumers of
+32 the proposed rate change. Notice to the commission shall include a verified
+33 statement showing the then total number of member-consumers of the co-op.
+34 Notice by the co-op to its member-consumers shall:
+35 (1) Be in a notice form prescribed by the commission;
+36 (2) Be by regular mail and may be included in regular member-
+4 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 consumer billings or in regularly published co-op newsletters provided to its
+2 member-consumers; and
+3 (3) Include a schedule of the proposed rate change, the
+4 effective date of the proposed rate change, and the procedure necessary for
+5 the member-consumers to petition the commission to apply rate case
+6 procedures; and
+7 (4) Not require a new cost-of-service study, application for
+8 approval, or additional rate case procedures requirement.
+9 (b) The commission shall not require or establish additional notice or
+10 filing requirements for a co-op that is adjusting the co-op's rates and
+11 charges under this subchapter and shall certify whether the co-op met the
+12 notice requirements set forth in this subchapter.
+13
+14 SECTION 8. Arkansas Code § 23-4-905 is amended to read as follows:
+15 23-4-905. Petition for relief from rate change — Effect.
+16 (a)(1) If, by the effective date of the proposed change in rates and
+17 charges, the Arkansas Public Service Commission has received petitions from
+18 fewer than ten percent (10%) fifteen percent (15%) of the member-consumers
+19 requesting that the commission apply rate case procedures, then the
+20 commission shall immediately certify that fact to the co-op.
+21 (2) The proposed rates and charges shall become effective as
+22 published in the notice to the member-consumers.
+23 (b) Rates and charges so established shall be in effect for not less
+24 than one (1) year, subject to the procedure provided for in § 23-4-906. If,
+25 on or before the effective date of the proposed change in rates and charges,
+26 the commission has received petitions from ten percent (10%) of the member-
+27 consumers, then the commission shall notify the co-op that it will initiate
+28 an investigation and may apply rate case procedures under § 23-4-908.
+29
+30 SECTION 9. Arkansas Code § 23-4-907 is amended to read as follows:
+31 23-4-907. Commission's jurisdiction not affected.
+32 Sections 23-4-902, 23-4-903, 23-4-905, and 23-4-906, 23-4-908, and 23-
+33 4-909 apply only to rates and charges and shall have no effect on the
+34 Arkansas Public Service Commission's jurisdiction over a co-op as otherwise
+35 provided by law.
+36
+5 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 SECTION 10. Arkansas Code § 23-4-908(a), concerning the authority of
+2 the Arkansas Public Service Commission, is amended to read as follows:
+3 (a) Upon receipt of a sufficient number of valid petitions under § 23-
+4 4-905, the The Arkansas Public Service Commission shall have the authority to
+5 investigate and determine the reasonableness of the change in rates and
+6 charges of each co-op changing its rates and charges pursuant to this
+7 subchapter within one (1) year of the time of the change in rates and
+8 charges.
+9
+10 SECTION 11. Arkansas Code § 23-4-909 is amended to read as follows:
+11 23-4-909. Apportionment of rates and charges.
+12 (a) Upon receipt of a sufficient number of valid petitions under § 23-
+13 4-905, the Arkansas Public Service Commission may inquire into the
+14 reasonableness of the apportionment of rates and charges by a co-op.
+15 (b) When determining how rates and charges established under § 23-4-
+16 903 are to be allocated among different rate classes, a co-op shall endeavor
+17 to apportion the rates and charges in a manner consistent with that reflects,
+18 as closely as practicable, the last approved cost-of-service study costs of
+19 providing service to each class.
+20
+21 SECTION 12. Arkansas Code § 23-4-1102 is amended to read as follows:
+22 23-4-1102. Exemption from general rate case procedure.
+23 A generation and transmission cooperative may modify its rates and
+24 charges if:
+25 (1) At least three-fourths (¾) of its board votes to change its
+26 rates and charges, including a proposed change to cost allocation and rate
+27 design of the generation and transmission cooperative;
+28 (2) A proposed increase in the generation and transmission
+29 cooperative's rates and charges does not exceed five percent (5%) in any
+30 twelve-month period of the total gross revenues of the generation and
+31 transmission cooperative; and
+32 (3) Any additional requirements of this subchapter are
+33 satisfied.
+34
+35 SECTION 13. Arkansas Code § 23-4-1104(a)(2), concerning alternative
+36 procedures for modifying rates and charges of a generation and transmission
+6 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 cooperative, is amended to read as follows:
+2 (2) In addition to an attachment containing the proposed tariffs
+3 to effect the modification of the rates and charges, the application shall
+4 provide the following:
+5 (A) Proof of the board vote required by § 23-4-1102;
+6 (B) The proof of notice required by § 23-4-1103;
+7 (C) A current calculation of the generation and
+8 transmission cooperative's:
+9 (i) Times interest earned ratio;
+10 (ii) Debt service coverage ratio; and
+11 (iii) Margins as a percent of revenue for the last
+12 available calendar year;
+13 (D) An analysis of the impact of the proposed change in
+14 rates and charges on each member cooperative's cost of wholesale power that
+15 is acquired from the generation and transmission cooperative;
+16 (E) Documentary evidence that the impact of the proposed
+17 change in rates and charges does not exceed five percent (5%) of the
+18 generation and transmission cooperative's total gross revenues for the
+19 previous twelve-month period before the generation and transmission
+20 cooperative's notice under § 23-4-1103(a)(1) calendar year;
+21 (F) Documentation that shows the derivation of the
+22 generation and transmission cooperative's proposed changes in its rates and
+23 charges; and
+24 (G)(i) Any other supporting documentation or evidence
+25 required by the commission to validate the requirements of this subchapter.
+26 (ii)(a) However, the commission shall not require
+27 the generation and transmission cooperative to prepare a cost-of-service
+28 study.
+29 (b) In lieu Instead of voluntarily filing a
+30 new cost-of-service study for approval, the generation and transmission
+31 cooperative shall rely upon the most recent commission-approved cost
+32 allocation.
+33
+34 SECTION 14. Arkansas Code § 23-4-1105(a), concerning the application
+35 for modification of retail rates, is amended to read as follows:
+36 (a) A member cooperative may propose a modification of its retail
+7 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 rates and charges to incorporate the proposed change in the generation and
+2 transmission cooperative's wholesale rates and charges filed under § 23-4-
+3 1104 if:
+4 (1) The member cooperative files its application for a
+5 modification of its retail rates and charges with the Arkansas Public Service
+6 Commission within ten (10) days from the on the same date as the generation
+7 and transmission cooperative files its application for a modification of its
+8 change in wholesale rates and charges under § 23-4-1104; and
+9 (2) The member cooperative apportions its proposed change in
+10 rates and charges in a manner that reflects, as closely as practicable, its
+11 cost of providing service to each class.
+12
+13 SECTION 15. Arkansas Code Title 23, Chapter 4, Subchapter 11, is
+14 amended to add an additional section to read as follows:
+15 23-4-1108. Limitation on increase in rates.
+16 The generation and transmission cooperative shall not increase its
+17 rates and charges under this subchapter by an aggregate total of more than
+18 eight percent (8%) during any twenty-four month period.
+19
+20 SECTION 16. Arkansas Code Title 23, Chapter 4, Subchapter 13, is
+21 repealed.
+22 23-4-1301. Title.
+23 This subchapter shall be known and may be cited as the “Generating
+24 Arkansas Jobs Act of 2025”.
+25
+26 23-4-1302. Legislative findings.
+27 The General Assembly finds that:
+28 (1) Significant strategic investments in electric utility
+29 infrastructure and natural gas utility infrastructure are necessary to enable
+30 this state to:
+31 (A) Attract and serve economic development projects across
+32 a variety of industries;
+33 (B) Continue reliable support for existing customers by
+34 investing in additions of new electric utility infrastructure and natural gas
+35 utility infrastructure to support growth; and
+36 (C) Replace retiring electric generation facilities and
+8 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 other electric utility infrastructure and natural gas utility infrastructure;
+2 (2) Strategic investments to ensure that electric utilities have
+3 adequate dispatchable generation resources to support reliable service for
+4 their customers continue to be a significant element in enabling this state
+5 to attract and serve these economic development opportunities;
+6 (3) Strategic investments in electric utility infrastructure and
+7 natural gas utility infrastructure are needed to support the development of
+8 sites designated as available for economic development projects, as these
+9 sites are critical to this state's economic development efforts;
+10 (4) While Arkansas's electric utilities have pursued beneficial
+11 resource acquisition opportunities for their customers, most will need to
+12 construct new electric generating facilities in the near future;
+13 (5) Further strategic investments in electric utility
+14 infrastructure are needed to support the license extension for existing
+15 nuclear generation resources and ensure that electric utilities maintain
+16 adequate dispatchable generation resources to support reliable service for
+17 their customers;
+18 (6) Supporting the continued evaluation of modular reactors and
+19 advanced nuclear technologies to identify opportunities to pursue strategic
+20 investments in those advanced nuclear technologies if it is in the public
+21 interest in considering whether or not those advanced nuclear technologies
+22 become technically feasible, commercially viable, and financially viable or
+23 otherwise beneficial to customers in Arkansas;
+24 (7) Economic development projects and the continued provision of
+25 reliable electric utility service and reliable natural gas utility service
+26 are essential to the future of Arkansas;
+27 (8) Failure to act now will result in the state's missing
+28 transformational opportunities for economic development, including new
+29 business opportunities as well as the expansion of existing businesses that
+30 may not be available again for many years to come;
+31 (9) These prospective and existing businesses are prepared to
+32 invest in electric utility infrastructure and natural gas utility
+33 infrastructure in this state and will provide employment for Arkansas
+34 residents that will benefit the public interest;
+35 (10) These prospective strategic investments and the resulting
+36 employment and workforce development opportunities for this state will
+9 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 produce investment, economic growth and activity, and new state and local tax
+2 revenue that will strengthen communities throughout this state and will
+3 enhance the state's overall economic vitality and well-being;
+4 (11) Existing regulatory frameworks for electric utilities and
+5 natural gas utilities are inadequate and were not designed to enable the
+6 electric utilities and the natural gas utilities to respond timely and make
+7 the required level of strategic investments in electric utility or natural
+8 gas utility infrastructure and the associated expenses, in addition to
+9 maintaining the financial viability necessary to support strategic
+10 investments requiring new infrastructure to serve the residents of Arkansas;
+11 (12) Regulatory reform is required to keep pace with the
+12 evolving industry and help ensure that electric utilities and natural gas
+13 utilities are financially sound and able to make the strategic investments to
+14 continue providing customers safe, reliable, affordable, and sustainable
+15 electric utility service and natural gas utility service;
+16 (13) To support economic development in Arkansas, nothing herein
+17 is intended to develop rates that would unreasonably shift costs from a
+18 customer or customer class to other customers in a manner that would result
+19 in rates that are not just and reasonable, not consistent with applicable
+20 law, or not in the public interest;
+21 (14) It is the policy of this state to maintain adequate
+22 capacity of available, reliable, dispatchable, affordable, and resilient
+23 electric generation to provide for the existing and reasonably projected
+24 future energy consumption needs of all consumers of electricity in Arkansas;
+25 (15) Arkansas can support a multitude of potential electric
+26 generating resources and fuel supply resources so as to be the national
+27 leader in the production of reliable and affordable energy in all forms that
+28 make sense and are technically feasible, commercially viable, and financially
+29 viable or otherwise beneficial to customers in Arkansas and the Arkansas
+30 Public Service Commission shall ensure that generation resources will
+31 maintain or improve the affordability, adequacy, and reliability of the
+32 electric grid in Arkansas;
+33 (16) Strategic investments will support the expansion of
+34 Arkansas's natural gas production capacity that will lead to economic growth
+35 and employment opportunities in that business sector and will support the
+36 continued development and use of Arkansas's natural resources; and
+10 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (17) Strategic investments will enhance the capacity,
+2 reliability, and resiliency of Arkansas's electric and natural gas utility
+3 infrastructure, which will support the reliability and resiliency of
+4 Arkansas's overall utility infrastructure and reliable electric and natural
+5 gas utility service during extreme temperatures and other weather conditions
+6 and during other periods of high demand and usage.
+7
+8 23-4-1303. Definitions.
+9 As used in this subchapter:
+10 (1)(A) “Construction work in progress” means:
+11 (i) Materials costs;
+12 (ii) Labor costs;
+13 (iii) Labor costs adders;
+14 (iv) Costs associated with third-party vendors and
+15 consultants;
+16 (v) Costs associated with procurement of real
+17 property rights;
+18 (vi) Costs associated with securing all necessary
+19 approvals;
+20 (vii) Taxes;
+21 (viii) Tax gross-up charges;
+22 (ix) Capital suspense charges; and
+23 (x) Overheads for any strategic investments that are
+24 not yet complete or in service.
+25 (B) “Construction work in progress” includes costs that
+26 are:
+27 (i) Recorded under the requirements of the uniform
+28 system of accounts adopted by the Arkansas Public Service Commission by rule
+29 and any applicable accounting guidance issued by the Federal Energy
+30 Regulatory Commission that are adopted by the Arkansas Public Service
+31 Commission by rule; and
+32 (ii) In conformance with generally accepted
+33 accounting principles;
+34 (2) “Electric distribution cooperative” means a rural electric
+35 cooperative that sells electricity at retail and is a member of an electric
+36 generation and transmission cooperative;
+11 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (3) “Electric generation and transmission cooperative” means a
+2 rural electric cooperative formed under the Electric Cooperative Corporation
+3 Act, § 23-18-301 et seq., that:
+4 (A) Does not have a certificated service territory; and
+5 (B) Exclusively sells electricity at wholesale;
+6 (4) “Investor-owned electric utility” means a public utility
+7 that is engaged in generating, transmitting, delivering, or furnishing
+8 electricity to or for the public for compensation and that is owned by
+9 investors and is not a cooperative;
+10 (5) “Investor-owned natural gas utility” means a public utility
+11 that is engaged in the production, transport, delivery, or furnishing of
+12 natural gas to or for the public for compensation and that is owned by
+13 investors and is not a cooperative;
+14 (6) “Major utility facility” means the same as defined in § 23-
+15 18-503;
+16 (7) “Public utility” means the same as defined in § 23-1-101;
+17 (8) “Rider” means a rate schedule approved by the Arkansas
+18 Public Service Commission to recover one (1) or more strategic investments
+19 and the recovery costs that are not included in other rates or rate schedules
+20 approved by the Arkansas Public Service Commission;
+21 (9) “Rider test period” means a historical test period under §
+22 23-4-406 which shall include adjustments identified by the electric utility
+23 or the natural gas utility to a historical test period to reflect the effects
+24 on an annualized basis of a change in circumstances which may occur within
+25 twelve (12) months after the end of the historical test year where the
+26 changes are reasonably known and measurable;
+27 (10)(A) “Strategic investments” means investments, either
+28 construction or purchase, and associated operating expenses made by an
+29 electric public utility or natural gas public utility, and approved by the
+30 Arkansas Public Service Commission under § 23-3-201 et seq., the Utility
+31 Facility Environmental and Economic Protection Act, § 23-18-501 et seq., or a
+32 notice under § 23-18-104 or as otherwise stated in subdivision (10)(B) of
+33 this section, to:
+34 (i) Support growth and economic development in this
+35 state, including supporting the development of sites designated as available
+36 for economic development;
+12 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (ii) Maintain and improve the provision of reliable
+2 electric utility service and natural gas utility service to new and existing
+3 customers in this state;
+4 (iii) Support the license extension for existing
+5 nuclear generation resources; and
+6 (iv) Ensure that electric utilities maintain
+7 adequate dispatchable generation resources to support reliable service for
+8 their customers that is consistent with the resource adequacy requirements
+9 established by the applicable load balancing authority.
+10 (B) “Strategic investments” includes without limitation
+11 investments and associated operating expenses associated with:
+12 (i) A new electric generating facility, an
+13 associated transportation and storage facility for fuel, and other facilities
+14 designed for or capable of operation at a capacity of one hundred megawatts
+15 (100 MW) or more for a single facility;
+16 (ii) An energy storage facility designed for or
+17 capable of operating at a capacity of fifty megawatts (50 MW) or more for a
+18 single facility or a combination of energy storage facilities and an electric
+19 generating facility designed for or capable of operation at a combined
+20 capacity of one hundred megawatts (100 MW) or more for a single facility to
+21 provide service to new and existing customers located in Arkansas;
+22 (iii) Upgrades, expansions, or fuel conversions of
+23 existing electric generating facilities and associated transportation and
+24 storage facilities for fuel and other facilities, energy storage facilities,
+25 or any combination thereof to sustain or increase capacity and, therefore,
+26 improve reliability, to provide service to new and existing customers in
+27 Arkansas;
+28 (iv) New electric transmission facilities, including
+29 substations with a design voltage of more than one hundred kilovolts (100 kV)
+30 or more to provide service to new and existing customers located in Arkansas;
+31 (v) Upgrades or expansions of existing electric
+32 transmission facilities, including substations with a design voltage of more
+33 than one hundred kilovolts (100 kV) or more to increase capacity, therefore
+34 improving reliability to provide service to new and existing customers
+35 located in Arkansas;
+36 (vi) New natural gas transmission lines or high
+13 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 pressure distribution lines with a maximum allowable operating pressure of
+2 one hundred twenty-five pounds per square inch gauge (125 PSIG) or greater
+3 and natural gas storage facilities;
+4 (vii) Upgrades or expansions of existing natural gas
+5 transmission lines, high pressure distribution lines with a maximum allowable
+6 operating pressure of one hundred twenty-five pounds per square inch gauge
+7 (125 PSIG) or greater and natural gas storage facilities; and
+8 (viii) Feasibility studies of strategic investments
+9 and advanced energy technologies, as defined in § 23-4-1308, including site
+10 studies and due diligence to determine construction estimates.
+11 (C)(i) A renewable resource strategic investment shall be
+12 eligible for recovery through the rider under this section if the Arkansas
+13 Public Service Commission finds in a proceeding under § 23-3-201 et seq., §
+14 23-18-104, the Utility Facility Environmental and Economic Protection Act, §
+15 23-18-501 et seq., or any other proceeding for approval of a renewable
+16 resource strategic investment based on substantial evidence that a renewable
+17 resource strategic investment results in benefits to customers and the
+18 electric utility would continue to have adequate dispatchable resources to
+19 provide reliable service to its customers consistent with the resource
+20 adequacy requirements of the load balancing authority with the addition of
+21 the renewable resource strategic investment.
+22 (ii) As used in subdivision (10)(C)(i) of this
+23 section, “benefits” shall include without limitation:
+24 (a) The cost of the renewable resource
+25 strategic investment is reasonable and prudently incurred;
+26 (b) The renewable resource strategic
+27 investment is necessary to supplement or replace the electric utility's
+28 existing generation resources;
+29 (c) The renewable resource strategic
+30 investment provides energy and capacity benefits;
+31 (d) The renewable resource provides generation
+32 resource mix diversification and fuel source mix benefits and risk mitigation
+33 benefits;
+34 (e) The renewable resource strategic
+35 investment supports efforts to attract or retain economic development
+36 opportunities for this state; or
+14 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (f) A customer or customers contract to pay
+2 all or a portion of the cost of the strategic investment as a resource
+3 through a special rate contract, a renewable rate schedule, a contribution in
+4 aid of construction, or other form of payment.
+5 (D) Wind resources located in Arkansas are not eligible
+6 for recovery through a rider under this subchapter; and
+7 (11) “Times interest earned ratio” means earnings before
+8 interest and taxes divided by the total interest payable on bonds and other
+9 debt.
+10
+11 23-4-1304. Authorization to recover strategic investments through
+12 rider — Investor-owned electric utility and investor-owned natural gas
+13 utility.
+14 (a) An investor-owned electric utility or an investor-owned natural
+15 gas utility may use a rider to recover strategic investments that are not
+16 otherwise recoverable through rates that were previously approved by the
+17 Arkansas Public Service Commission or charged by the investor-owned electric
+18 utility or the investor-owned natural gas utility after:
+19 (1) A commission order approving an application under § 23-3-201
+20 et seq. or the Utility Facility Environmental and Economic Protection Act, §
+21 23-18-501 et seq., or a notice under § 23-18-104; or
+22 (2) A commission order approving any other application related
+23 to the siting or prudence of the decision to invest in the new strategic
+24 investments.
+25 (b)(1) An investor-owned electric utility or an investor-owned natural
+26 gas utility may elect to file with the commission a rider to recover
+27 strategic investments that are not included in rates.
+28 (2) The investor-owned electric utility or the investor-owned
+29 natural gas utility shall provide notice to the Attorney General of the
+30 filing of the rider by the investor-owned electric utility or the investor-
+31 owned natural gas utility on the date the investor-owned electric utility or
+32 the investor-owned natural gas utility files the rider with the commission.
+33 (c)(1) An investor-owned electric utility or an investor-owned natural
+34 gas utility may select the date of the first annual filing update, with all
+35 subsequent updates to be filed on or by the same day annually as the first
+36 filing update.
+15 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (2) An investor-owned electric utility or an investor-owned
+2 natural gas utility shall provide notice to the Attorney General of the
+3 filing of the rider on the date the investor-owned electric utility or the
+4 investor-owned natural gas utility files each annual update to the rider with
+5 the commission.
+6 (d) For a rider under this subchapter, an investor-owned electric
+7 utility or an investor-owned natural gas utility shall use a rider test
+8 period.
+9 (e)(1) Upon receipt of an investor-owned electric utility's or an
+10 investor-owned natural gas utility's filing to implement the rider rate
+11 schedule and each annual update under this subchapter, the commission shall
+12 issue an order approving the rider rate schedule and each annual update to
+13 recover strategic investments under this subchapter if the commission
+14 determines that the investor-owned electric utility's or the investor-owned
+15 natural gas utility's application complies with the provisions of this
+16 section.
+17 (2)(A) Unless the commission determines that approving the
+18 investor-owned electric utility's or the investor-owned natural gas utility's
+19 application for the rider and each annual update does not comply with this
+20 subchapter, the commission shall enter an order within ninety (90) calendar
+21 days following the date of the investor-owned electric utility's or the
+22 investor-owned natural gas utility's filing.
+23 (B)(i) If the commission determines that approving an
+24 application for approval of a rider rate schedule or annual update under this
+25 subchapter does not comply with this section, the commission shall enter an
+26 order denying the application.
+27 (ii) In the order entered by the commission under
+28 subdivision (e)(2)(B)(i) of this section, the commission shall discuss:
+29 (a) The basis for the commission's findings;
+30 and
+31 (b) Any evidence or other information
+32 submitted by the investor-owned electric utility or the investor-owned
+33 natural gas utility as part of its application that the commission deems to
+34 be insufficient.
+35 (C) Each annual update shall include, for the initial
+36 rider test year, the construction work in progress costs that will ultimately
+16 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 be capitalized on which the utility will earn a return, amounts that would
+2 otherwise be recorded as allowance for funds used during construction, and
+3 any expenses associated with the construction work in progress that will not
+4 be capitalized.
+5 (D) The commission shall verify the amounts included in
+6 each annual update reflect the amounts authorized for recovery under this
+7 subchapter.
+8 (E) The commission shall complete its review of each
+9 annual update filing and issue its order within ninety (90) days following
+10 the date of the annual update filing.
+11 (F)(i) If the investor-owned electric utility or the
+12 investor-owned natural gas utility submits an amended filing remedying the
+13 areas of noncompliance identified by the commission in its order, the
+14 commission shall enter an order approving the application within ten (10)
+15 calendar days following the date of the amended filing unless the commission
+16 finds that the filing does not comply with the provisions of this subchapter.
+17 (ii) If the commission finds that the amended filing
+18 does not remedy the areas of noncompliance, the commission shall enter an
+19 order denying the application.
+20 (iii) In the order issued under subdivision
+21 (e)(2)(F)(ii) of this section, the commission shall discuss:
+22 (a) The basis for the commission's findings;
+23 and
+24 (b) Any evidence or other information
+25 submitted by the investor-owned electric utility or the investor-owned
+26 natural gas utility as part of its notice or application that the commission
+27 deems to be insufficient.
+28 (G) The process outlined in subdivisions (e)(2)(B) and (F)
+29 of this section may continue until the commission finds that:
+30 (i) The investor-owned electric utility's or the
+31 investor-owned natural gas utility's application complies with this
+32 subchapter; or
+33 (ii) The investor-owned electric utility or the
+34 investor-owned natural gas utility withdraws its application or appeals the
+35 commission's decision under § 23-2-423.
+36 (H) If the commission fails to issue its order within the
+17 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 time frames stated in this section, the investor-owned electric utility's
+2 filing or the investor-owned natural gas utility's filing shall become
+3 effective by operation of law subject to completion of the commission's
+4 review under this subchapter.
+5 (f)(1) At the election of the investor-owned electric utility or the
+6 investor-owned natural gas utility, strategic investments shall be recovered
+7 through the rider, separate from the investor-owned electric utility's or the
+8 investor-owned natural gas utility's formula rate plan implemented under the
+9 Formula Rate Review Act, § 23-4-1201 et seq., any other rider, or otherwise
+10 as part of the investor-owned electric utility's or the investor-owned
+11 natural gas utility's rates approved by the commission.
+12 (2) If elected by an investor-owned electric utility or an
+13 investor-owned natural gas utility, the rider shall remain in effect under
+14 this subchapter until the investor-owned electric utility or the investor-
+15 owned natural gas utility decides to withdraw the rider with respect to
+16 future cost recovery for strategic investments to be made after the date of
+17 the withdrawal.
+18 (g) For the purposes of calculating rates to recover the costs of
+19 strategic investments, including rates implemented through an individual
+20 customer contract, the commission shall ensure that the rates charged to
+21 customers recover the costs of strategic investments in a manner that is
+22 consistent with applicable law and in the public interest.
+23 (h)(1) An amount collected through the rider under this subchapter
+24 shall be collected subject to refunds pending the completion of the
+25 commission's review under this subchapter.
+26 (2) At any time during the process, if the commission finds that
+27 any costs were not prudently incurred, the commission shall order that the
+28 costs that were not prudently incurred be refunded to customers through bill
+29 credits.
+30 (i) The rider elected by an investor-owned electric utility or an
+31 investor-owned natural gas utility under this subchapter to recover strategic
+32 investments is a revenue requirement rider and shall provide return on
+33 construction work in progress plus operating expenses during construction and
+34 return on rate base plus operating expenses once complete and in service.
+35 (j)(1) An investor-owned electric utility or an investor-owned natural
+36 gas utility shall not accrue an allowance for funds used during construction
+18 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 for strategic investments with costs recovered through the rider.
+2 (2) Instead, the commission shall authorize an investor-owned
+3 electric utility or an investor-owned natural gas utility to earn a return
+4 through the rider under this subchapter on any construction work in progress.
+5 (k) The commission shall authorize an investor-owned electric utility
+6 or an investor-owned natural gas utility to recover through the rider filed
+7 under this subchapter any expenses associated with the construction of
+8 strategic investments that will not be capitalized.
+9 (l) In calculating construction work in progress, including actual
+10 costs and any projections, the investor-owned electric utility or the
+11 investor-owned natural gas utility shall base all amounts on year-end
+12 information not subject to averaging beginning-of-year or end-of-year
+13 balances.
+14 (m)(1)(A) During the construction of strategic investments included in
+15 the rider, an investor-owned electric utility or an investor-owned natural
+16 gas utility shall include in the capital structure only short-term debt,
+17 long-term debt, and equity.
+18 (B) The investor-owned electric utility or the investor-
+19 owned natural gas utility shall base the balances of those items under
+20 subdivision (m)(1)(A) of this section on the investor-owned electric
+21 utility's or the investor-owned natural gas utility's actual capital
+22 structure with a minimum equity percentage of thirty percent (30%) and a
+23 maximum equity percentage of fifty percent (50%).
+24 (C) During the construction of strategic investments, the
+25 commission shall not require an investor-owned electric utility or an
+26 investor-owned natural gas utility that is electing to utilize a rider under
+27 this subchapter to include in the capital structure of the rider other items,
+28 including current, accrued, or other liabilities or accumulated deferred
+29 income taxes.
+30 (D) For the purposes of the rider, the cost of debt used
+31 in calculating the cost of capital shall be the cost of short-term debt and
+32 the cost of long-term debt approved in the investor-owned electric utility's
+33 or the investor-owned natural gas utility's most recent general rate case
+34 proceeding or formula rate plan annual filing.
+35 (2) For any strategic investment included in the rider under
+36 this section that is complete and in service, the investor-owned electric
+19 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 utility or the investor-owned natural gas utility shall use the capital
+2 structure and overall rate of return that was approved in the investor-owned
+3 electric utility's or the investor-owned natural gas utility's most recent
+4 general rate case proceeding or annual formula rate plan filing.
+5 (n) For the purpose of the rider, the return on equity used in
+6 calculating the cost of capital shall be set at the return on equity approved
+7 in the investor-owned electric utility's or the investor-owned natural gas
+8 utility's most recent general rate case proceeding.
+9 (o)(1) On the strategic investments' being complete and in service,
+10 the commission shall authorize the investor-owned electric utility or the
+11 investor-owned natural gas utility to earn a fair and reasonable return
+12 through the rider on any capitalized costs for the strategic investments.
+13 (2) Once the strategic investments go into service, the
+14 commission shall authorize the investor-owned electric utility or the
+15 investor-owned natural gas utility to recover through the rider any on-going
+16 expenses associated with the strategic investments.
+17 (3) In the investor-owned electric utility's or the investor-
+18 owned natural gas utility's next general rate case proceeding, the commission
+19 shall allow the investor-owned electric utility or the investor-owned natural
+20 gas utility to include any capitalized amounts and associated expenses for
+21 completed strategic investments in its base rates.
+22 (4)(A) In the investor-owned electric utility's or the investor-
+23 owned natural gas utility's next general rate case proceeding, the investor-
+24 owned electric utility or the investor-owned natural gas utility shall move
+25 any amounts for any completed strategic investments from the rider into base
+26 rates.
+27 (B) The investor-owned electric utility or the investor-
+28 owned natural gas utility shall continue to recover through the rider
+29 implemented under this subchapter the costs and expenses associated with any
+30 strategic investments that are not complete and in service.
+31 (p) The revenues from the rider shall be included in calculating the
+32 maximum amount of revenue increase or decrease under § 23-4-1207(d) for any
+33 formula rate plan implemented under the Formula Rate Review Act, § 23-4-1201
+34 et seq., but shall otherwise be excluded from the revenues included in a
+35 formula rate plan under the Formula Rate Review Act, § 23-4-1201 et seq., for
+36 an investor-owned electric utility or an investor-owned natural gas utility.
+20 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (q)(1) For any excess accumulated deferred income tax associated with
+2 strategic investments, the commission shall:
+3 (A) Authorize the investor-owned electric utility or the
+4 investor-owned natural gas utility to apply the excess deferred income taxes
+5 to offset the investor-owned electric utility's or the investor-owned natural
+6 gas utility's rate base used in calculating its rates; or
+7 (B) Apply the excess deferred income taxes as a credit to
+8 customer bills.
+9 (2) The commission shall determine which form and the timing of
+10 applying the accumulated deferred income taxes under this subsection is in
+11 the public interest.
+12 (r) The commission shall authorize the investor-owned electric utility
+13 or the investor-owned natural gas utility to monetize or apply any tax
+14 credits or other tax incentives, including without limitation investment tax
+15 credits and production tax credits, where possible to reduce the cost of
+16 constructing or acquiring any strategic investments to benefit customers of
+17 an investor-owned electric utility or an investor-owned natural gas utility.
+18 (s)(1) The investor-owned electric utility or the investor-owned
+19 natural gas utility shall seek federal funds and loan programs to reduce the
+20 cost of constructing, acquiring, and financing strategic investments if
+21 possible, appropriate, and available to reduce the cost of constructing or
+22 acquiring any strategic investments.
+23 (2) If an investor-owned electric utility or an investor-owned
+24 natural gas utility requests and receives federal funding to support
+25 constructing or acquiring strategic investments, the applicable amount of
+26 federal funding shall be deducted from the value of the strategic investments
+27 that are capitalized and recoverable through rates charged to customers of an
+28 investor-owned electric utility or an investor-owned natural gas utility.
+29 (t)(1) If an investor-owned electric utility or an investor-owned
+30 natural gas utility, with rates regulated under the Formula Rate Review Act,
+31 § 23-4-1201 et seq., has a return on equity above the return on the investor-
+32 owned electric utility's or the investor-owned natural gas utility's most
+33 recent general rate case proceeding, plus five-tenths percent (0.5%), and
+34 would otherwise be required to provide credits to a customer's bill, the
+35 investor-owned electric utility or the investor-owned natural gas utility
+36 shall not be required to adjust rates and provide credits to customers that
+21 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 may otherwise be required under § 23-4-1207(b) if the investor-owned electric
+2 utility or the investor-owned natural gas utility has strategic investments
+3 under construction in an amount equal to or greater than the amount above the
+4 return on equity approved in the investor-owned electric utility's or the
+5 investor-owned natural gas utility's most recent general rate case
+6 proceeding, plus five-tenths percent (0.5%).
+7 (2) For an investor-owned electric utility or an investor-owned
+8 natural gas utility, with rates regulated under the Formula Rate Review Act,
+9 § 23-4-1201 et seq., the commission shall not require a reduction of rates to
+10 the investor-owned electric utility's or the investor-owned natural gas
+11 utility's authorized rate of return, or reduce the investor-owned electric
+12 utility's or the investor-owned natural gas utility's target rate of return
+13 under § 23-4-1207(b) for any formula rate plan mechanism under the Formula
+14 Rate Review Act, § 23-4-1201 et seq., if an investor-owned electric utility
+15 or an investor-owned natural gas utility has strategic investments under
+16 construction in an amount equal to or greater than the level of earnings
+17 above the investor-owned electric utility's or the investor-owned natural gas
+18 utility's authorized rate of return or the investor-owned electric utility's
+19 or the investor-owned natural gas utility's target rate of return under § 23-
+20 4-1207(b) for any formula rate plan mechanism implemented under the Formula
+21 Rate Review Act, § 23-4-1201 et seq.
+22 (3)(A) The investor-owned electric utility or the investor-owned
+23 natural gas utility shall first apply any amounts identified in subdivisions
+24 (t)(1) and (2) of this section to strategic investments under construction.
+25 (B)(i) The commission may authorize the investor-owned
+26 electric utility or the investor-owned natural gas utility to record any
+27 amounts identified in subdivisions (t)(1) and (2) of this section and
+28 designate those amounts to offset the cost of approved strategic investments
+29 not yet under construction if the commission determines that doing so is in
+30 the public interest.
+31 (ii) If the commission authorizes recording any
+32 amounts for the projects described in subdivision (t)(3)(B)(i) of this
+33 section, the investor-owned electric utility or the investor-owned natural
+34 gas utility shall deduct interest at a rate equal to the cost of short-term
+35 debt approved in the investor-owned electric utility's or the investor-owned
+36 natural gas utility's last general rate case proceeding from any amounts
+22 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 recorded until those amounts are applied to offset the cost of strategic
+2 investments.
+3 (C) The investor-owned electric utility or the investor-
+4 owned natural gas utility shall provide credits to customers equal to any
+5 remaining amounts identified in subdivisions (t)(1) and (2) of this section
+6 as required under § 23-4-1207(b), plus interest at a rate equal to the cost
+7 of short-term debt approved in the investor-owned electric utility's or the
+8 investor-owned natural gas utility's most recent general rate case proceeding
+9 or annual formula rate plan filing.
+10 (u) Except as otherwise provided in this subchapter, this section does
+11 not alter the powers and authority of the commission.
+12 (v) A commission review of the expenditures associated with strategic
+13 investments included in the rider, including evaluating whether or not any
+14 costs or expenses are reasonable and prudently incurred, shall be completed
+15 within twelve (12) calendar months after the date upon which the investor-
+16 owned electric utility or the investor-owned natural gas utility provides
+17 notice that the strategic investments are complete and in service.
+18 (w) An expenditure associated with strategic investments for which an
+19 application for approval is pending before the commission as of March 20,
+20 2025, shall be eligible for recovery through the rider under this subchapter
+21 if:
+22 (1) The costs are not otherwise included in rates approved by
+23 the commission before March 20, 2025;
+24 (2) The investor-owned electric utility or the investor-owned
+25 natural gas utility has an application pending that was filed before March
+26 20, 2025, for approval:
+27 (A) To construct a power generation facility outside of
+28 the state under § 23-18-104;
+29 (B) To obtain a certificate of environmental compatibility
+30 and public need under the Utility Facility Environmental and Economic
+31 Protection Act, § 23-18-501 et seq.;
+32 (C) To obtain a certificate of public convenience and
+33 necessity under § 23-3-201 et seq.; or
+34 (D) For any other application related to the siting or
+35 prudence of the decision to invest in the new strategic investments; and
+36 (3) The commission enters an order after January 1, 2025,
+23 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 approving an application that was filed before March 20, 2025, for approval:
+2 (A) To construct a power generation facility outside of
+3 the state under § 23-18-104;
+4 (B) To obtain a certificate of environmental compatibility
+5 and public need under the Utility Facility Environmental and Economic
+6 Protection Act, § 23-18-501 et seq.;
+7 (C) To obtain a certificate of public convenience and
+8 necessity under § 23-3-201 et seq.; or
+9 (D) For any other application related to the siting or
+10 prudence of the decision to invest in the new strategic investments.
+11 (x)(1) If a customer pays or multiple customers pay for a portion of
+12 any strategic investments through a contribution in aid of construction or
+13 through other form of payment, the strategic investments shall continue to be
+14 considered strategic investments and classified as part of the investor-owned
+15 electric utility's or the investor-owned natural gas utility's retail assets
+16 and recoverable through the investor-owned electric utility's or the
+17 investor-owned natural gas utility's retail rates, either in the base rates
+18 of the investor-owned electric utility or the investor-owned natural gas
+19 utility, through a rider under this subchapter, or rates otherwise approved
+20 by the commission.
+21 (2)(A) A payment by a customer or customers for any portion of
+22 any strategic investments through a contribution in aid of construction shall
+23 be deducted from the cost of the strategic investments capitalized and
+24 recovered through rates.
+25 (B) A payment by a customer or customers through any other
+26 forms of payment shall be recorded for ratemaking purposes, when the
+27 strategic investments are first included in rates and shall be recognized as
+28 payment over a period not to exceed the life of the strategic investments, in
+29 a manner that provides comparable benefits for other customers over the life
+30 of the strategic investments.
+31
+32 23-4-1305. Procedure to recover strategic investments through riders —
+33 Investor-owned electric utility and investor-owned natural gas utility.
+34 (a) An investor-owned electric utility or an investor-owned natural
+35 gas utility electing to file with the Arkansas Public Service Commission a
+36 rider to recover strategic investments that are not otherwise included in
+24 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 rates previously approved by the commission may file an application to
+2 implement the rider any time within twelve (12) months after:
+3 (1) The commission enters an order approving an application
+4 under § 23-3-201 et seq. or the Utility Facility Environmental and Economic
+5 Protection Act, § 23-18-501 et seq., or a notice under § 23-18-104; or
+6 (2) Any other application related to the siting or prudence of
+7 the decision to invest in strategic investments.
+8 (b)(1) An investor-owned electric utility or an investor-owned natural
+9 gas utility shall file:
+10 (A) An annual update to the rider to reflect the annual
+11 expenditures; and
+12 (B) An update to any projections included in the rider to
+13 recover strategic investments.
+14 (2) An investor-owned electric utility's or an investor-owned
+15 natural gas utility's recovery through the rider shall be limited to the
+16 amounts identified by the investor-owned electric utility or the investor-
+17 owned natural gas utility in the proceeding in which the commission approved
+18 the strategic investments unless a greater amount is subsequently authorized
+19 by the commission.
+20 (c) The annual update required under subsection (b) of this section
+21 shall include the information stated in subsections (a) and (b) of this
+22 section for strategic investments following subsequent commission orders
+23 approving strategic investments.
+24 (d) An investor-owned electric utility or an investor-owned natural
+25 gas utility shall immediately notify the commission of any significant delays
+26 or material changes in the construction schedule to include any strategic
+27 investments that are abandoned before completion or for which construction
+28 has been indefinitely suspended or material changes in costs of any strategic
+29 investments recovered through the rider under this subsection.
+30 (e)(1) An investor-owned electric utility or an investor-owned natural
+31 gas utility shall remove the cost of any strategic investments that are
+32 abandoned before completion or for which construction has been indefinitely
+33 suspended from the rider unless the commission determines, based on
+34 substantial evidence provided by the investor-owned electric utility or the
+35 investor-owned natural gas utility, that:
+36 (A) The costs were reasonable and prudently incurred at
+25 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 the time the costs were incurred;
+2 (B) Continued recovery through the rider remains
+3 reasonable;
+4 (C) The circumstance of the abandonment before completion
+5 or indefinite construction suspension is reasonable; and
+6 (D) Recovery of those costs is in the public interest.
+7 (2) Upon removal of any costs for strategic investments that are
+8 abandoned before completion or for which construction has been indefinitely
+9 suspended, the investor-owned electric utility or the investor-owned natural
+10 gas utility may seek recovery of those costs through rates if the commission
+11 determines, based on substantial evidence provided by the investor-owned
+12 electric utility or the investor-owned natural gas utility, that:
+13 (A) The costs were reasonable and prudently incurred at
+14 the time those costs were incurred;
+15 (B) The circumstance of the abandonment before completion
+16 or indefinite construction suspension is reasonable; and
+17 (C) Recovery of those costs is in the public interest.
+18 (3)(A) An investor-owned electric utility or an investor-owned
+19 natural gas utility may request recovery of any costs for strategic
+20 investments that are abandoned before completion or for which construction
+21 has been indefinitely suspended if the costs for strategic investments that
+22 are abandoned before completion or for which construction has been
+23 indefinitely suspended are removed from recovery through the rider in a
+24 separate proceeding.
+25 (B) Upon receipt of a request for recovery of costs under
+26 subdivision (e)(3)(A) of this section, the commission shall determine:
+27 (i) Whether recovery of those costs is in the public
+28 interest; and
+29 (ii) The form and timing of recovery through rates
+30 charged to customers.
+31 (f)(1)(A) Except as provided in subdivision (f)(2)(D)(i) of this
+32 section, an investor-owned electric utility's or an investor-owned natural
+33 gas utility's total amount of revenue increase from an annual update to the
+34 rider under this subchapter shall not result in the investor-owned electric
+35 utility's or the investor-owned natural gas utility's rates exceeding a level
+36 ten percent (10%) below the national average for all sectors.
+26 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (B) For this comparison, the rates under subdivision
+2 (f)(1)(A) of this section shall be calculated using:
+3 (i) The same method as that used by the United
+4 States Energy Information Administration and published in its most recent
+5 edition of the Electric Power Annual report for electric utilities, as
+6 adopted by the commission by rule, or the Natural Gas Annual report for
+7 natural gas utilities, as adopted by the commission by rule; and
+8 (ii) Data from the same calendar year as the United
+9 States Energy Information Administration's publication to which the investor-
+10 owned electric utility's or the investor-owned natural gas utility's revenue
+11 increase is compared.
+12 (C) If the commission finds that the investor-owned
+13 electric utility or the investor-owned natural gas utility provides
+14 substantial evidence to the commission demonstrating that its rates will
+15 remain capable of attracting or retaining economic development opportunities
+16 for the state even if the rates exceed ten percent (10%) below national
+17 average and that doing so is in the public interest, then the commission
+18 shall approve each revenue increase.
+19 (2)(A) If the commission approves a revenue increase for an
+20 investor-owned electric utility or an investor-owned natural gas utility from
+21 an annual update to the rider under this subchapter that results in the
+22 investor-owned electric utility's or the investor-owned natural gas utility's
+23 rates exceeding a level ten percent (10%) below the national average, the
+24 commission shall submit a letter to the cochairs of the Legislative Council
+25 notifying the General Assembly that the commission has approved a revenue
+26 increase for an investor-owned electric utility or investor-owned natural gas
+27 utility from an annual update to the rider under this subchapter that has
+28 resulted in an investor-owned electric utility's or an investor-owned natural
+29 gas utility's total rates inclusive of all riders exceeding a level ten
+30 percent (10%) below the national average.
+31 (B) Unless the commission approves an increase in the
+32 total amount of revenue increase from an annual update to the rider under
+33 this subchapter that exceeds a level ten percent (10%) below the national
+34 average for all sectors under subdivision (f)(2)(A) of this section, the
+35 investor-owned electric utility or the investor-owned natural gas utility
+36 shall adjust its annual update to the rider under subsections (a)-(d) of this
+27 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 section to include only a revenue increase that results in rates that are ten
+2 percent (10%) below the national average.
+3 (C) The commission shall verify that an annual update to
+4 the rider under subsections (a)-(d) of this section does not include a
+5 revenue increase that results in rates exceeding a level ten percent (10%)
+6 below the national average unless it authorizes a greater amount under
+7 subdivision (f)(1)(A) of this section.
+8 (D)(i) If an investor-owned natural gas utility's rates
+9 are above the national average for all sectors calculated using the same
+10 method as that used by the United States Energy Information Administration
+11 and published in its most recent edition of the Natural Gas Annual report for
+12 natural gas utilities, as adopted by the commission by rule, and calculated
+13 using data from the same calendar year as the United States Energy
+14 Information Administration publication to which the investor-owned natural
+15 gas utility's revenue increase is compared, the total amount of revenue
+16 increase or decrease for an investor-owned natural gas utility from an annual
+17 update to the rider under this subchapter shall not exceed four percent (4%)
+18 of each rate class's total revenue.
+19 (ii) If a conflict exists between subdivision (f)(1)
+20 of this section and subdivision (f)(2)(D)(i) of this section, subdivision
+21 (f)(2)(D)(i) of this section shall control.
+22 (E) The commission shall submit an annual report to the
+23 Legislative Council describing:
+24 (i) The strategic investments included in the rider
+25 for an investor-owned electric utility or an investor-owned natural gas
+26 utility; and
+27 (ii) The change in rates resulting from the
+28 investor-owned electric utility's and the investor-owned natural gas
+29 utility's annual update to the rider under this subchapter on the investor-
+30 owned electric utility's or the investor-owned natural gas utility's rates.
+31 (3) An investor-owned electric utility shall submit an annual
+32 report to the commission describing its generation portfolio mix based on the
+33 generation capacity mix and on the energy mix.
+34 (4) The commission shall submit an annual report to the
+35 Legislative Council describing the generation portfolio mix based on the
+36 generation capacity mix and based on the energy mix for each investor-owned
+28 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 electric utility.
+2 (g) Once strategic investments in public utility facilities are
+3 complete and in service, an investor-owned electric utility or an investor-
+4 owned natural gas utility shall:
+5 (1) Reconcile the actual expenditures and any projected amounts
+6 included in the rider;
+7 (2) Net any differences in projected amounts and actual
+8 expenditures; and
+9 (3) Either:
+10 (A) Reduce the amounts ultimately capitalized by any over-
+11 collection; or
+12 (B) Recover any under-collection through subsequent years'
+13 rider filings.
+14 (h) For recovery through the rider, an investor-owned electric utility
+15 or an investor-owned natural gas utility shall give priority to strategic
+16 investments in new electric generation and transmission facilities located in
+17 Arkansas, unless:
+18 (1) The investor-owned electric utility or the investor-owned
+19 natural gas utility demonstrates and the commission finds that a strategic
+20 investment in new electric generation and transmission facilities located
+21 outside of Arkansas provides greater benefits to the investor-owned electric
+22 utility's or the investor-owned natural gas utility's customers in Arkansas
+23 than a comparable strategic investment in new electric generation and
+24 transmission facilities located in Arkansas;
+25 (2) A comparable strategic investment in a new electric
+26 generation or transmission facility is not available or cannot be constructed
+27 in Arkansas; or
+28 (3) A customer or customers contract to pay all or a portion of
+29 the cost of the strategic investment in the resource through a special rate
+30 contract, a renewable rate schedule, a contribution in aid of construction,
+31 or other form of payment.
+32
+33 23-4-1306. Authorization to recover strategic investments through
+34 rider — Electric distribution cooperative and electric generation and
+35 transmission cooperative.
+36 (a) An electric distribution cooperative or an electric generation and
+29 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 transmission cooperative may obtain a rider to recover strategic investments
+2 if not otherwise recoverable in rates previously approved by the Arkansas
+3 Public Service Commission after:
+4 (1) A commission order approving an application under § 23-3-201
+5 et seq. or the Utility Facility Environmental and Economic Protection Act, §
+6 23-18-501 et seq., or a notice under § 23-18-104; or
+7 (2) A commission order approving any other application related
+8 to the siting or prudence of the decision to invest in the new strategic
+9 investments.
+10 (b)(1) An electric distribution cooperative or an electric generation
+11 and transmission cooperative may elect to file with the commission a rider to
+12 recover strategic investments that are not included in rates.
+13 (2) The electric distribution cooperative or the electric
+14 generation and transmission cooperative shall provide notice to the Attorney
+15 General of the filing of the rider by the electric distribution cooperative
+16 or the electric generation and transmission cooperative on the date the
+17 electric distribution cooperative or the electric generation and transmission
+18 cooperative files the rider with the commission.
+19 (c) An electric distribution cooperative or an electric generation and
+20 transmission cooperative may select the date of the first annual filing
+21 update, with all subsequent updates to be filed on or by the same day
+22 annually as the first filing update.
+23 (d) For a rider under this subchapter, an electric distribution
+24 cooperative or an electric generation and transmission cooperative shall use
+25 a rider test period.
+26 (e)(1) Upon receipt of an electric distribution cooperative's or an
+27 electric generation and transmission cooperative's filing to implement the
+28 rider rate schedule and each annual update under this subchapter, the
+29 commission shall issue an order approving the rider rate schedule and each
+30 annual update to recover strategic investments under this subchapter if the
+31 commission determines that the electric distribution cooperative's or the
+32 electric generation and transmission cooperative's application complies with
+33 the provisions of this section.
+34 (2)(A) Unless the commission determines that approving the
+35 electric distribution cooperative's or the electric generation and
+36 transmission cooperative's application does not comply with this subchapter,
+30 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 the commission shall enter an order within ninety (90) calendar days
+2 following the date of the electric distribution cooperative's or the electric
+3 generation and transmission cooperative's filing.
+4 (B)(i) If the commission determines that approving an
+5 application does not comply with this section, the commission shall enter an
+6 order denying the application.
+7 (ii) In the order entered by the commission under
+8 subdivision (e)(2)(B)(i) of this section, the commission shall discuss:
+9 (a) The basis for the commission's findings;
+10 and
+11 (b) Any evidence or other information
+12 submitted by the electric distribution cooperative or the electric generation
+13 and transmission cooperative as part of its application that the commission
+14 deems to be insufficient.
+15 (C) Each annual update shall include, for the initial
+16 rider test year, the construction work in progress costs that will ultimately
+17 be capitalized on which the utility will earn a return, amounts that would
+18 otherwise be recorded as allowance for funds used during construction, and
+19 any expenses associated with the construction work in progress that will not
+20 be capitalized.
+21 (D) The commission shall verify the amounts included in
+22 each annual update reflect the amounts authorized for recovery under this
+23 subchapter.
+24 (E) The commission shall complete its review of each
+25 annual update filing and issue its order within ninety (90) days following
+26 the date of the annual update filing.
+27 (F)(i) If the electric distribution cooperative or the
+28 electric generation and transmission cooperative submits an amended filing
+29 remedying the areas of noncompliance identified by the commission in its
+30 order, the commission shall enter an order approving the application within
+31 ten (10) calendar days following the date of the amended filing unless the
+32 commission finds that the filing does not comply with the provisions of this
+33 subchapter.
+34 (ii) If the commission finds that the amended filing
+35 does not remedy the areas of noncompliance, the commission shall enter an
+36 order denying the application.
+31 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (iii) In the order entered under subdivision
+2 (e)(2)(F)(ii) of this section, the commission shall discuss:
+3 (a) The basis for the commission's findings;
+4 and
+5 (b) Any evidence or other information
+6 submitted by the electric distribution cooperative or electric generation and
+7 transmission cooperative with its amended filing that the commission finds
+8 does not comply with specific provisions of this subchapter.
+9 (G) The process outlined in subdivisions (e)(2)(B) and
+10 (e)(2)(F) of this section may continue until the commission finds that:
+11 (i) The electric distribution cooperative's or the
+12 electric generation and transmission cooperative's application complies with
+13 this subchapter;
+14 (ii) The electric distribution cooperative or the
+15 electric generation and transmission cooperative withdraws its application;
+16 or
+17 (iii) The electric distribution cooperative or the
+18 electric generation and transmission cooperative appeals the commission's
+19 decision under § 23-2-423.
+20 (H) If the commission fails to issue its order within the
+21 time frames stated in this subchapter, the electric distribution
+22 cooperative's or the electric generation and transmission cooperative's
+23 filing shall become effective by operation of law, subject to completion of
+24 the commission's review under this subchapter.
+25 (f)(1) At the election of the electric distribution cooperative or the
+26 electric generation and transmission cooperative, strategic investments shall
+27 be recovered through the rider under this subchapter, separate from any rate
+28 adjustments by an electric distribution cooperative under § 23-4-901 et seq.,
+29 any rate adjustments by an electric generation and transmission cooperative
+30 under § 23-4-1101 et seq., any other rider, or otherwise as part of the
+31 electric distribution cooperative's or the electric generation and
+32 transmission cooperative's rates approved by the commission.
+33 (2) If elected by an electric distribution cooperative or an
+34 electric generation and transmission cooperative, the rider shall remain in
+35 effect under this subchapter until the electric distribution cooperative or
+36 the electric generation and transmission cooperative decides to withdraw the
+32 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 rider with respect to future cost recovery for strategic investments to be
+2 made after the date of the withdrawal.
+3 (g) For the purposes of calculating rates to recover the costs of
+4 strategic investments, including rates implemented through an individual
+5 customer contract, the commission shall ensure that the rates charged to
+6 customers recover the costs of strategic investments in a manner that is
+7 consistent with applicable law and in the public interest.
+8 (h)(1) An amount collected through the rider under this subchapter
+9 shall be collected subject to refunds pending the completion of the
+10 commission's review under this subchapter.
+11 (2) At any time during the process, if the commission finds that
+12 any costs were not prudently incurred, the commission shall order that the
+13 costs that were not prudently incurred be refunded to customers through bill
+14 credits .
+15 (i) The rider elected by an electric distribution cooperative or an
+16 electric generation and transmission cooperative under this subchapter to
+17 recover strategic investments is a revenue requirement rider and shall
+18 provide an electric distribution cooperative's or an electric generation and
+19 transmission cooperative's approved times interest earned ratio, including
+20 any amounts to build members' equity, for the construction work in progress
+21 during construction and return on rate base plus operating expenses once the
+22 strategic investments are complete and in service.
+23 (j)(1) An electric distribution cooperative or an electric generation
+24 and transmission cooperative shall not accrue an allowance for funds used
+25 during construction for strategic investments with costs recovered through
+26 the rider.
+27 (2) Instead the commission may allow an electric distribution
+28 cooperative or an electric generation and transmission cooperative to adjust
+29 its revenues through the rider under this subchapter to maintain its
+30 authorized times interest earned ratio for expenditures associated with any
+31 construction work in progress.
+32 (k) The commission may allow an electric distribution cooperative or
+33 an electric generation and transmission cooperative to recover through the
+34 rider under this subchapter any expenses associated with the construction of
+35 strategic investments that will not be capitalized.
+36 (l) In calculating construction work in progress, including actual
+33 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 costs and any projections, the electric distribution cooperative or the
+2 electric generation and transmission cooperative shall base all amounts on
+3 year-end information not subject to averaging beginning-of-year and end-of-
+4 year balances.
+5 (m) For the purposes of the rider under this subchapter, the electric
+6 distribution cooperative's or the electric generation and transmission
+7 cooperative's times interest earned ratio shall be the times interest earned
+8 ratio underlying its currently approved rates, including any additional
+9 amounts to build equity of the members of the electric distribution
+10 cooperative or the electric generation and transmission cooperative.
+11 (n)(1) On the strategic investments' being complete and in service,
+12 the commission shall authorize the electric distribution cooperative or the
+13 electric generation and transmission cooperative to adjust its revenues
+14 through the rider under this subchapter to maintain its authorized times
+15 interest earned ratio for expenditures associated with any construction work
+16 in progress costs that will ultimately be capitalized or recorded as
+17 allowance for funds used during construction when the strategic investments
+18 are complete and in service.
+19 (2) Once the strategic investments are complete and in service,
+20 the commission shall authorize the electric distribution cooperative or the
+21 electric generation and transmission cooperative to recover through the rider
+22 under this subchapter any on-going expenses associated with the strategic
+23 investments.
+24 (3) In the electric distribution cooperative's or the electric
+25 generation and transmission cooperative's next general rate case proceeding,
+26 the commission shall allow the electric distribution cooperative or the
+27 electric generation and transmission cooperative to include any capitalized
+28 amounts and associated expenses for completed strategic investments in its
+29 base rates.
+30 (4)(A) In its next general rate case proceeding, the electric
+31 distribution cooperative or the electric generation and transmission
+32 cooperative shall move any amounts for any completed strategic investments
+33 from the rider under this subchapter into its base rates.
+34 (B) The electric distribution cooperative or the electric
+35 generation and transmission cooperative shall continue to recover through the
+36 rider under this subchapter the costs and expenses associated with any
+34 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 strategic investments that are not complete and in service.
+2 (o) The revenues from the rider under this subchapter shall be
+3 included in calculating the allowed level of any rate increase for electric
+4 distribution cooperative rate adjustments under § 23-4-901 et seq. or
+5 electric generation and transmission cooperative rate adjustments under § 23-
+6 4-1101 et seq. but shall otherwise be excluded from the revenues included in
+7 electric distribution cooperative rate adjustments under § 23-4-901 et seq.
+8 or electric generation and transmission cooperative rate adjustments under §
+9 23-4-1101 et seq.
+10 (p) The commission shall authorize an electric distribution
+11 cooperative or an electric generation and transmission cooperative to
+12 monetize or apply any tax credits or other tax incentives, including without
+13 limitation investment tax credits and production tax credits, where possible
+14 to reduce the cost of constructing or acquiring any strategic investments for
+15 the benefit of members of the electric distribution cooperative or the
+16 electric generation and transmission cooperative.
+17 (q)(1) An electric distribution cooperative or an electric generation
+18 and transmission cooperative shall seek federal funds and loan programs to
+19 reduce the cost of constructing, acquiring, and financing strategic
+20 investments if possible, appropriate, and available for the benefit of
+21 members of the electric distribution cooperative or the electric generation
+22 and transmission cooperative.
+23 (2) If an electric distribution cooperative or an electric
+24 generation and transmission cooperative requests and receives federal funding
+25 to support constructing or acquiring strategic investments, the applicable
+26 amount of federal funding shall be deducted from the value of the strategic
+27 investments that are capitalized and recoverable through rates charged to
+28 members of the electric distribution cooperative or the electric generation
+29 and transmission cooperative.
+30 (r) If an electric distribution cooperative or an electric generation
+31 and transmission cooperative has revenues above its authorized times interest
+32 earned ratio, the electric distribution cooperative or the electric
+33 generation and transmission cooperative shall not be required to adjust rates
+34 if the electric distribution cooperative or the electric generation and
+35 transmission cooperative can demonstrate that it has plans to invest in
+36 strategic investments that would qualify for recovery through the rider in
+35 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 amounts equal to or greater than the amount above the authorized times
+2 interest earned ratio.
+3 (s) Except as otherwise provided in this subchapter, this section does
+4 not alter the powers and authority of the commission.
+5 (t) A commission review of the expenditures associated with strategic
+6 investments included in the rider under this subchapter, including evaluating
+7 whether or not any costs or expenses are reasonable and prudently incurred,
+8 shall be completed within twelve (12) calendar months after the date upon
+9 which the electric distribution cooperative or the electric generation and
+10 transmission cooperative provides notice that the strategic investments are
+11 complete and in service.
+12 (u) An expenditure associated with strategic investments for which an
+13 application for approval is pending before the commission as of March 20,
+14 2025, shall be eligible for recovery through the rider under this subchapter
+15 if:
+16 (1) The costs are not otherwise included in rates approved by
+17 the commission before March 20, 2025;
+18 (2) The electric distribution cooperative or the electric
+19 generation and transmission cooperative has an application pending that was
+20 filed before March 20, 2025, for approval:
+21 (A) To construct a power generation facility outside of
+22 the state under § 23-18-104;
+23 (B) To obtain a certificate of environmental compatibility
+24 and public need under the Utility Facility Environmental and Economic
+25 Protection Act, § 23-18-501 et seq.;
+26 (C) To obtain a certificate of public convenience and
+27 necessity under § 23-3-201 et seq.; or
+28 (D) For any other application related to the siting or
+29 prudence of the decision to invest in the new strategic investments; and
+30 (3) The commission enters an order after January 1, 2025,
+31 approving an application that was filed before March 20, 2025, for approval:
+32 (A) To construct a power generation facility outside of
+33 the state under § 23-18-104;
+34 (B) To obtain a certificate of environmental compatibility
+35 and public need under the Utility Facility Environmental and Economic
+36 Protection Act, § 23-18-501 et seq.;
+36 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (C) To obtain a certificate of public convenience and
+2 necessity under § 23-3-201 et seq.; or
+3 (D) For any other application related to the siting or
+4 prudence of the decision to invest in the new strategic investments.
+5 (v)(1) If a customer pays or multiple customers pay for a portion of
+6 any strategic investments through a contribution in aid of construction or
+7 through other form of payment, the strategic investments shall continue to be
+8 considered strategic investments and classified as part of the electric
+9 distribution cooperative's or the electric generation and transmission
+10 cooperative's retail assets and recoverable through the electric distribution
+11 cooperative's or the electric generation and transmission cooperative's
+12 retail rates, either in the base rates of the electric distribution
+13 cooperative or the electric generation and transmission cooperative, through
+14 a rider under this subchapter, or rates otherwise approved by the commission.
+15 (2)(A) A payment by a customer or customers for a portion of any
+16 strategic investments through a contribution in aid of construction shall be
+17 deducted from the cost of the strategic investments capitalized and recovered
+18 through rates.
+19 (B) A payment by a customer or customers through any other
+20 forms of payment shall be recorded for ratemaking purposes when the strategic
+21 investments are first included in rates and shall be recognized as payment
+22 over a period not to exceed the life of the strategic investments in a manner
+23 that provides comparable benefits for other customers over the life of the
+24 strategic investments.
+25
+26 23-4-1307. Procedure to recover strategic investments through rider —
+27 Electric distribution cooperative and electric generation and transmission
+28 cooperative.
+29 (a) An electric distribution cooperative or an electric generation and
+30 transmission cooperative electing to file with the Arkansas Public Service
+31 Commission a rider under this subchapter to recover strategic investments not
+32 otherwise included in rates previously approved by the commission may file an
+33 application to implement the rider any time within twelve (12) months after:
+34 (1) A commission order approving an application under § 23-3-201
+35 et seq. or the Utility Facility Environmental and Economic Protection Act, §
+36 23-18-501 et seq., or a notice under § 23-18-104; or
+37 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (2) Any other application related to the siting or prudence of
+2 the decision to invest in the strategic investments.
+3 (b)(1) An electric distribution cooperative or an electric generation
+4 and transmission cooperative shall file an annual update to the rider under
+5 this subchapter to reflect the annual expenditures plus an update to any
+6 projections included in the rider under this subchapter to recover strategic
+7 investments.
+8 (2) An electric distribution cooperative's or an electric
+9 generation and transmission cooperative's recovery through the rider shall be
+10 limited to the amounts identified by the electric distribution cooperative or
+11 the electric generation and transmission cooperative in the proceeding in
+12 which the commission approved the strategic investments unless a greater
+13 amount is subsequently authorized by the commission.
+14 (c) The annual update required under subdivision (b)(1) of this
+15 section shall include the amounts stated in this section for strategic
+16 investments following subsequent orders from the commission approving
+17 strategic investments.
+18 (d) An electric distribution cooperative or an electric generation and
+19 transmission cooperative shall immediately notify the commission of any
+20 significant delays or material changes in the construction schedule to
+21 include any strategic investments that are abandoned before completion or for
+22 which construction has been indefinitely suspended or material changes in
+23 costs of any strategic investments recovered through the rider in this
+24 subsection.
+25 (e)(1) An electric distribution cooperative or an electric generation
+26 and transmission cooperative shall remove from the rider under this
+27 subchapter the cost of any strategic investments that are abandoned before
+28 completion or for which construction has been indefinitely suspended unless
+29 the commission determines, based on substantial evidence provided by the
+30 electric distribution cooperative or the electric generation and transmission
+31 cooperative, that:
+32 (A) The costs were reasonable and prudently incurred at
+33 the time those costs were incurred;
+34 (B) Continued recovery through the rider under this
+35 subchapter remains reasonable;
+36 (C) The circumstance of the abandonment before completion
+38 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 or indefinite construction suspension is reasonable; and
+2 (D) Recovery of those costs is in the public interest.
+3 (2) Upon removal of any costs for strategic investments that are
+4 abandoned or for which construction has been indefinitely suspended, an
+5 electric distribution cooperative or an electric generation and transmission
+6 cooperative may seek recovery of those costs through rates if the commission
+7 determines, based on substantial evidence provided by the electric
+8 distribution cooperative or the electric generation and transmission
+9 cooperative, that:
+10 (A) The costs were reasonable and prudently incurred at
+11 the time those costs were incurred;
+12 (B) The circumstance of the abandonment before completion
+13 or indefinite construction suspension is reasonable; and
+14 (C) Recovery of those costs is in the public interest.
+15 (3)(A) An electric distribution cooperative or an electric
+16 generation and transmission cooperative may request recovery of any costs for
+17 strategic investments that are abandoned before completion or for which
+18 construction has been indefinitely suspended and that are removed from
+19 recovery through the rider under this subchapter in a separate proceeding.
+20 (B) The commission shall determine:
+21 (i) Whether recovery of those costs is in the public
+22 interest; and
+23 (ii) The form and timing of recovery through rates
+24 charged to customers.
+25 (f)(1)(A) An electric distribution cooperative's or an electric
+26 generation and transmission cooperative's total amount of revenue increase
+27 from an annual update to the rider under this subchapter shall not result in
+28 the electric distribution cooperative's or the electric generation and
+29 transmission cooperative's rates exceeding a level ten percent (10%) below
+30 the national average for all sectors calculated using the same method as that
+31 used by the United States Energy Information Administration and published in
+32 its most recent editions of the Electric Power Annual report for electric
+33 public utilities as adopted by the commission by rule and calculated using
+34 data from the same calendar year as the United States Energy Information
+35 Administration publication to which the electric distribution cooperative's
+36 or the electric generation and transmission cooperative's revenue increase is
+39 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 compared.
+2 (B) If an electric distribution cooperative or an electric
+3 generation and transmission cooperative provides substantial evidence
+4 demonstrating that the electric distribution cooperative's or the electric
+5 generation and transmission cooperative's rates will remain capable of
+6 attracting or retaining economic development opportunities for the state even
+7 if the rates exceed a level of ten percent (10%) below national average and
+8 that doing so is in the public interest, then the commission shall approve
+9 the revenue increase.
+10 (2)(A) If the commission approves a revenue increase for an
+11 electric distribution cooperative or an electric generation and transmission
+12 cooperative from an annual update to the rider under this subchapter that
+13 results in the electric distribution cooperative's or the electric generation
+14 and transmission cooperative's rates exceeding a level ten percent (10%)
+15 below the national average, the commission shall submit a letter to the
+16 cochairs of the Legislative Council notifying the General Assembly that the
+17 commission has approved a revenue increase for the electric distribution
+18 cooperative or the electric generation and transmission cooperative from an
+19 annual update to the rider under this subchapter that has resulted in the
+20 electric distribution cooperative's or the electric generation and
+21 transmission cooperative's total rates, inclusive of all riders, that exceeds
+22 a level ten percent (10%) below the national average.
+23 (B) Unless the commission approves an increase in the
+24 total amount of revenue increase from an annual update to the rider under
+25 this subchapter that exceeds a level ten percent (10%) below the national
+26 average for all sectors under subdivision (f)(1)(A) of this section, the
+27 electric distribution cooperative or the electric generation and transmission
+28 cooperative shall adjust an annual update as required under subsections (a)-
+29 (c) of this section to include only a revenue increase that results in rates
+30 that are ten percent (10%) below the national average.
+31 (C) The commission shall verify that an annual update to
+32 the rider under subsections (a)-(c) of this section does not include a
+33 revenue increase that results in rates exceeding a level ten percent (10%)
+34 below the national average unless it authorizes a greater amount under
+35 subdivision (f)(1)(A) of this section.
+36 (g) The commission shall submit an annual report to the Legislative
+40 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 Council describing the strategic investments included in the rider under this
+2 subchapter for each electric distribution cooperative or electric generation
+3 and transmission cooperative and indicating the change in rates resulting
+4 from each electric distribution cooperative's or electric generation and
+5 transmission cooperative's annual update to the rider under this subchapter
+6 on the electric distribution cooperative's or the electric generation and
+7 transmission cooperative's rates.
+8 (h)(1) Each electric distribution cooperative or electric generation
+9 and transmission cooperative shall submit an annual report to the commission
+10 describing the electric distribution cooperative's or the electric generation
+11 and transmission cooperative's generation portfolio mix based on the
+12 generation capacity mix and based on the energy mix.
+13 (2) The commission shall submit an annual report to the
+14 Legislative Council describing the generation portfolio mix based on the
+15 generation capacity mix and based on the energy mix for an electric
+16 distribution cooperative or an electric generation and transmission
+17 cooperative.
+18 (i) Once strategic investments in public utility facilities are
+19 complete and in service, an electric distribution cooperative or an electric
+20 generation and transmission cooperative shall:
+21 (1) Reconcile the actual expenditures and any projected amounts
+22 included in the rider under this subchapter to recover strategic investments;
+23 (2) Net any differences in projected amounts and actual
+24 expenditures; and
+25 (3) Either:
+26 (A) Reduce the amounts ultimately capitalized by any over-
+27 collection; or
+28 (B) Recover any under-collection through subsequent years'
+29 rider-to-recover-strategic-investments filings.
+30 (j) For recovery through the rider, an electric distribution
+31 cooperative or an electric generation and transmission cooperative shall give
+32 priority to strategic investments in new electric generation and transmission
+33 facilities located in Arkansas, unless:
+34 (1) The electric distribution cooperative or the electric
+35 generation and transmission cooperative demonstrates and the commission finds
+36 that a strategic investment in new electric generation and transmission
+41 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 facilities located outside of Arkansas provides greater benefits to the
+2 electric distribution cooperative's or an electric generation and
+3 transmission cooperative's customers in Arkansas than a comparable strategic
+4 investment in new electric generation and transmission facilities located in
+5 Arkansas;
+6 (2) A comparable strategic investment in a new electric
+7 generation or transmission facility is not available or cannot be constructed
+8 in Arkansas; or
+9 (3) A customer or customers contract to pay all or a portion of
+10 the cost of the strategic investment in the resource through a special rate
+11 contract, a renewable rate schedule, a contribution in aid of construction,
+12 or other form of payment.
+13
+14 23-4-1308. Recovery of advanced energy technologies and feasibility
+15 studies under strategic investments rider — Definition.
+16 (a)(1)(A) Upon a finding by the Arkansas Public Service Commission
+17 that advanced energy technologies are in the public interest, a public
+18 utility may elect to pursue strategic investments in the advanced energy
+19 technologies and shall recover strategic investments in the advanced energy
+20 technologies through the rider obtained under this subchapter after a
+21 commission order approving an application under § 23-3-201 et seq. or the
+22 Utility Facility Environmental and Economic Protection Act, § 23-18-501 et
+23 seq., a notice under § 23-18-104, or any other application related to the
+24 siting or prudence of the decision to invest in strategic investments.
+25 (B) The commission may find that advanced energy
+26 technologies are in the public interest under subdivision (a)(1)(A) of this
+27 section by considering whether those advanced energy technologies are:
+28 (i) Technically feasible;
+29 (ii) Commercially and financially viable; and
+30 (iii) Otherwise beneficial to customers in Arkansas.
+31 (2)(A) A facility using advanced energy technologies that are in
+32 use by a public utility in Arkansas to serve customers, including without
+33 limitation nuclear generation or hydroelectric generation, pumped or run-of-
+34 river, is not subject to subdivision (a)(1)(A) of this section.
+35 (B) A public utility may recover the costs of feasibility
+36 studies and strategic investments in advanced energy technologies that are
+42 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 currently being used or have been used by the public utility in Arkansas to
+2 serve customers through a rider obtained under this subchapter.
+3 (3) As used in this section, “advanced energy technologies”
+4 includes without limitation:
+5 (A) Modular nuclear reactors;
+6 (B) New technologies for nuclear generation technologies;
+7 (C) Hydrogen-fueled generation technologies;
+8 (D) Geothermal generation technologies;
+9 (E) Renewable natural gas technologies;
+10 (F) Hydrogen technologies;
+11 (G) Biomass generation technologies;
+12 (H) Hydroelectric generation technologies; and
+13 (I) Emissions capture and sequestration equipment or
+14 facilities associated with any new or existing major utility facility as
+15 defined in the Utility Facility Environmental and Economic Protection Act, §
+16 23-18-501 et seq., or other electric transmission facilities or natural gas
+17 transmission facilities by a public utility that are:
+18 (i) Required by state law or rule or federal
+19 regulation;
+20 (ii) Paid for in total or in part by a customer or
+21 customers through a special rate contract, a contribution in aid of
+22 construction, or other form of payment; or
+23 (iii) Otherwise found by the commission to be in the
+24 public interest.
+25 (b) A public utility shall monitor and evaluate advancements in
+26 modular nuclear reactors and other new nuclear generation technologies and
+27 evaluate the resources as part of the public utility's resource planning once
+28 those technologies become in the public interest considering without
+29 limitation whether or not those technologies become technically feasible,
+30 commercially and financially viable, and otherwise beneficial to customers in
+31 Arkansas.
+32 (c) For strategic investments approved by the commission, a public
+33 utility may elect to, and upon election may, recover strategic investments in
+34 advanced energy technologies and feasibility studies through a rider under
+35 this section.
+36 (d)(1) Upon election by a public utility, the commission shall
+43 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 authorize a public utility to recover the reasonable and prudently incurred
+2 costs of studying the feasibility of advanced energy technologies, including
+3 the cost of engineering and economic analyses to assess the technical,
+4 financial, and commercial feasibility of implementing and using advanced
+5 energy technologies to serve customers in Arkansas through the rider to
+6 recover strategic investments under this section for feasibility studies of
+7 advanced energy technologies associated with strategic investments that are
+8 approved by the commission.
+9 (2) For all other feasibility studies of advanced energy
+10 technologies, the commission shall authorize a public utility to recover the
+11 reasonable and prudently incurred cost of the feasibility study and shall
+12 determine the form and timing of recovery through rates charged to customers.
+13
+14 23-4-1309. Authorization of special rate contracts.
+15 (a)(1) An investor-owned electric utility or an investor-owned natural
+16 gas utility may enter into a special rate contract to serve a new or existing
+17 customer location in Arkansas.
+18 (2) If the Arkansas Public Service Commission finds that the
+19 special rate contract under subdivision (a)(1) of this section is consistent
+20 with the public interest, the commission shall enter an order approving the
+21 special rate contract within ninety (90) days after an investor-owned
+22 electric utility or an investor-owned natural gas utility files an
+23 application for approval.
+24 (3) If the commission finds that a special rate contract in the
+25 application is inconsistent with the public interest under subdivision (b)(2)
+26 of this section, the commission shall:
+27 (A) Enter an order describing the provisions that are not
+28 consistent with the public interest; and
+29 (B) Provide an opportunity for the investor-owned electric
+30 utility or the investor-owned natural gas utility to file an amended
+31 application to remedy the identified insufficiencies.
+32 (4)(A) If an investor-owned electric utility or an investor-
+33 owned natural gas utility files an amended application remedying those
+34 provisions, the commission shall enter an order approving the special rate
+35 contract in the application within thirty (30) days after the investor-owned
+36 electric utility's or the investor-owned natural gas utility's filing.
+44 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (B) If the commission determines that approving the
+2 special rate contract is inconsistent with the public interest, in its order
+3 denying approval of the special rate contract, the commission shall include a
+4 discussion of:
+5 (i) The basis for the commission's findings; and
+6 (ii) The specific evidence or information provided
+7 by the investor-owned electric utility or the investor-owned natural gas
+8 utility as part of its application upon which the commission relied to reach
+9 that conclusion in its order.
+10 (C)(i) If an investor-owned electric utility or an
+11 investor-owned natural gas utility submits additional evidence or other
+12 information demonstrating that the special rate contract is in the public
+13 interest, the commission shall enter an order approving the special rate
+14 contract within thirty (30) days after its filing unless the commission
+15 determines that approving the special rate contract is inconsistent with the
+16 public interest.
+17 (ii) If the commission determines that approving the
+18 special rate contract is inconsistent with the public interest, in its order
+19 denying approval of the special rate contract, the commission shall include a
+20 discussion of:
+21 (a) The basis for the commission's findings;
+22 and
+23 (b) The specific evidence or information
+24 provided by the investor-owned electric utility or the investor-owned natural
+25 gas utility as part of its application upon which the commission relied to
+26 reach that conclusion in its order.
+27 (iii) The process outlined in this subdivision
+28 (a)(4) may continue until the commission finds that:
+29 (a) Approving the special rate contract is in
+30 the public interest;
+31 (b) The investor-owned electric utility or the
+32 investor-owned natural gas utility withdraws its application; or
+33 (c) The investor-owned electric utility or the
+34 investor-owned natural gas utility appeals the commission's decision under §
+35 23-2-423.
+36 (b)(1) An investor-owned electric utility or an investor-owned natural
+45 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 gas utility shall be authorized to develop and implement rates and other
+2 contract provisions to recover all or part of the cost of any strategic
+3 investments necessary to serve the customer as part of the special rate
+4 contract if the investor-owned electric utility or the investor-owned natural
+5 gas utility demonstrates that doing so is in the public interest.
+6 (2) As part of a special rate contract, the investor-owned
+7 electric utility or the investor-owned natural gas utility is authorized to
+8 set forth customer rates and other contract terms attributable to all or part
+9 of the cost of any strategic investments through various cost recovery
+10 methods, including without limitation:
+11 (A) A contribution in aid of construction;
+12 (B) Any other contribution toward the cost of the
+13 strategic investments;
+14 (C) As part of the customer's monthly rate;
+15 (D) A customer prepayment or other charge;
+16 (E) Prepaid allowance for funds used during construction;
+17 or
+18 (F) As part of a minimum bill provision.
+19 (c) An electric cooperative corporation that is established under the
+20 Electric Cooperative Corporation Act, § 23-18-301 et seq., including any
+21 electric generation and transmission cooperative, may facilitate the recovery
+22 of all or part of the cost in subsections (a) and (b) of this section through
+23 one (1) or more riders under this subchapter.
+24 (d) This section does not alter or diminish the commission's authority
+25 over an electric utility's allocated service territory, including without
+26 limitation where the commission has authorized an electric utility to serve
+27 within a municipality, territorial district, or other geographic area.
+28
+29 23-4-1310. Authorization for alternative methods of financing.
+30 (a) An electric utility or a natural gas utility may use alternative
+31 methods of financing for the purpose of financing strategic investments under
+32 this subchapter.
+33 (b) The alternative methods of financing may include without
+34 limitation:
+35 (1) Sale-leaseback agreements;
+36 (2) Third-party financing or customer financing; or
+46 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (3) Other methods of financing.
+2 (c)(1) The Arkansas Public Service Commission shall not disallow,
+3 impute alternative values, or adjust the financing under this section unless
+4 the commission determines based on substantial evidence that:
+5 (A) The financing is unreasonable;
+6 (B) The costs are not prudently incurred; or
+7 (C) The financing is detrimental to customers.
+8 (2)(A) If an electric utility or a natural gas utility files
+9 additional evidence or other information demonstrating that the financing is
+10 reasonable and in the public interest, the commission shall enter an order
+11 approving the financing within thirty (30) days after its filing if the
+12 commission determines that approving the financing is consistent with the
+13 public interest.
+14 (B) If the commission determines that approving the
+15 financing is inconsistent with the public interest, in its order denying
+16 approval of the financing, the commission shall include a discussion of:
+17 (i) The basis for the commission's findings; and
+18 (ii) The specific evidence or information provided
+19 by the electric utility or the natural gas utility as part of its application
+20 upon which the commission relied to reach that conclusion in its order.
+21 (C)(i) If an electric utility or a natural gas utility
+22 submits additional evidence or other information demonstrating that the
+23 financing is in the public interest, the commission shall enter an order
+24 approving the contract within thirty (30) days after its filing unless the
+25 commission determines that approving the financing is inconsistent with the
+26 public interest.
+27 (ii) If the commission determines that approving the
+28 financing is inconsistent with the public interest, in its order denying
+29 approval of the financing, the commission shall include a discussion of:
+30 (a) The basis for the commission's findings;
+31 and
+32 (b) The specific evidence or information
+33 provided by the electric utility or the natural gas utility as part of its
+34 application upon which the commission relied to reach that conclusion in its
+35 order.
+36 (D) The process outlined in this subdivision (c)(2) may
+47 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 continue until the commission finds that:
+2 (i) Approving the financing is in the public
+3 interest;
+4 (ii) The electric utility or the natural gas utility
+5 withdraws its application; or
+6 (iii) The electric utility or the natural gas
+7 utility appeals the commission's decision under § 23-3-423.
+8
+9 23-4-1311. Rules.
+10 (a) The Arkansas Public Service Commission shall amend its rules as
+11 required to implement and administer this subchapter.
+12 (b) The commission shall initiate a proceeding to establish any new
+13 rules or modify any existing rules necessary to administer this subchapter
+14 and any other applicable exemptions under this subchapter.
+15 (c) The commission shall enter an order approving the rules necessary
+16 to administer this subchapter before March 31, 2026.
+17 (d) An electric public utility or a natural gas public utility shall
+18 be authorized to file an application under this section after March 20, 2025,
+19 before the commission completes any modification to its rules necessary to
+20 carry out this section.
+21
+22 SECTION 17. Arkansas Code § 23-18-104 is amended to read as follows:
+23 23-18-104. Construction of power-generating facilities outside
+24 Arkansas.
+25 (a) Except as provided under subsection (c) of this section, an An
+26 electric public utility subject to the jurisdiction of the Arkansas Public
+27 Service Commission shall not commence construction of any electric generating
+28 power generating facility that is a major utility facility to be located
+29 outside the boundaries of this state without the express written approval of
+30 the commission.
+31 (b)(1) An electric public utility proposing such construction shall
+32 render adequate written notice to the commission of its intent in order that
+33 the commission may conduct any germane inspection, investigation, public
+34 hearing, or take any other action deemed appropriate by the commission.
+35 (2) An electric public utility or natural gas public utility
+36 shall provide notice to the commission of its intent to recover any strategic
+48 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 investments, as defined under § 23-4-1303, subject to the Generating Arkansas
+2 Jobs Act of 2025, § 23-4-1301 et seq., as part of a public utility's notice
+3 under this section or application to construct an electric generation
+4 facility under this subchapter.
+5 (c) Failure on the part of any electric public utility to obtain prior
+6 approval of the commission, as established in this section, shall constitute
+7 grounds for disallowance by the commission of all costs and expenses
+8 associated with the construction and subsequent operation of the facility
+9 when computing the electric public utility's cost of service for purposes of
+10 any rate-making proceedings.
+11 (d)(1) If the commission determines that approving an electric public
+12 utility's application to construct an electric generating facility located
+13 outside of Arkansas that is a major utility facility is consistent with the
+14 public interest, the commission shall enter an order granting approval of the
+15 electric public utility's application within six (6) months after the
+16 electric public utility submits its notice of intent to construct electric
+17 generating facilities under this section.
+18 (2)(A) If the commission determines that granting approval of an
+19 application to construct an electric generating facility located outside of
+20 Arkansas that is a major utility facility is not in the public interest, the
+21 commission shall enter an order.
+22 (B) In the order entered by the commission under
+23 subdivision (d)(2)(A) of this section, the commission shall discuss:
+24 (i) The basis for the commission's determination;
+25 and
+26 (ii) Any evidence or other information submitted by
+27 the electric public utility as part of its notice or application upon which
+28 the commission relied to reach that determination.
+29 (3)(A)(i) If an electric public utility submits additional
+30 evidence or other information demonstrating that the construction of an
+31 electric generating facility located outside of Arkansas that is a major
+32 utility facility is reasonable, necessary, and in the public interest, then
+33 the commission shall enter an order granting its approval within thirty (30)
+34 days after the date of the electric public utility's filing.
+35 (ii)(a) If the commission finds that the
+36 electric public utility's filing fails to comply with this subchapter, the
+49 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 commission shall enter an order.
+2 (b) In the order entered by the commission
+3 under subdivision (d)(3)(A)(ii)(a) of this section, the commission shall
+4 discuss:
+5 (1) The basis for the commission's
+6 findings; and
+7 (2) Any evidence or other information
+8 submitted by the electric public utility as part of its notice or application
+9 that the commission finds did not comply with this subchapter.
+10 (B) The process described in subdivision (d)(2) of this
+11 section and this subdivision (d)(3) may continue until the commission finds
+12 that:
+13 (i) The electric public utility's application
+14 complies with this subchapter;
+15 (ii) The electric public utility withdraws its
+16 application; or
+17 (iii) The electric public utility appeals the
+18 commission's decision under § 23-2-423.
+19 (e) Any electric public utility which does not own in whole or in part
+20 another electric public utility and which is not owned in whole or in part by
+21 a holding company and which derives less than twenty-five percent (25%) of
+22 its total revenues from Arkansas customers is exempt from this section.
+23
+24 SECTION 18. Arkansas Code § 23-18-202(c), concerning exemptions to the
+25 jurisdiction Arkansas Public Service Commission, is repealed.
+26 (c) An approval shall not be required from the commission for
+27 borrowings, loan contracts, notes, mortgages, or guarantees from other public
+28 or private sources that have been approved by a majority of the board of
+29 directors of an electric cooperative corporation formed under the Electric
+30 Cooperative Corporation Act, § 23-18-301 et seq.
+31
+32 SECTION 19. Arkansas Code § 23-18-502(a)(4), concerning the
+33 legislative findings under the Utility Facility Environmental and Economic
+34 Protection Act, is repealed.
+35 (4) Furthermore, it is necessary to reform the certification
+36 process for construction of major utility facilities under this subchapter to
+50 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 expedite the certification process and reduce the regulatory and
+2 administrative burdens associated with the certification process.
+3
+4 SECTION 20. Arkansas Code § 23-18-503(6), concerning the definition of
+5 "gas transmission line" under the Utility Facility Environmental and Economic
+6 Protection Act, is repealed.
+7 (6) "Gas transmission line" means a natural gas pipeline or
+8 connected series of natural gas pipelines, other than a gathering line, that:
+9 (A) Transports gas from a gathering pipeline or natural
+10 gas storage facility to a distribution center or to a large-volume customer
+11 using similar volumes of gas as a distribution center and is not located
+12 downstream from a distribution center;
+13 (B) Has a maximum allowable operating pressure of twenty
+14 percent (20%) or more of specified minimum yield strength;
+15 (C) Transports gas within a storage field; or
+16 (D) Is voluntarily or otherwise designated by the operator
+17 as a transmission pipeline;
+18
+19 SECTION 21. Arkansas Code § 23-18-503(7), concerning the definition of
+20 "major utility facility" under the Utility Facility Environmental and
+21 Economic Protection Act, is amended to read as follows:
+22 (7) "Major utility facility" means:
+23 (A) A single electric generating plant and associated
+24 transportation and storage facilities for fuel and other facilities designed
+25 for or capable of operation at a capacity of fifty megawatts (50 MW) or more;
+26 (B) For the sole purpose of requiring an environmental
+27 impact statement under this subchapter, an electric transmission line and
+28 associated facilities including substations of:
+29 (i) A design voltage of one hundred kilovolts (100
+30 kV) or more and extending a distance of more than ten (10) miles; or
+31 (ii) A design voltage of one hundred seventy
+32 kilovolts (170 kV) or more and extending a distance of more than one (1)
+33 mile; or
+34 (C) A For the sole purpose of requiring an environmental
+35 impact statement under this subchapter, a gas transmission line and
+36 associated facilities designed for or capable of transporting gas at
+51 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 pressures in excess of one hundred twenty-five pounds per square inch (125
+2 psi) and extending a distance of more than five (5) miles one (1) mile except
+3 gas pipelines devoted solely to the gathering of gas from gas wells
+4 constructed within the limits of any gas field as defined by the Oil and Gas
+5 Commission;
+6
+7 SECTION 22. Arkansas Code § 23-18-503(17), concerning the definition
+8 of "strategic investments" under the Utility Facility Environmental and
+9 Economic Protection Act, is repealed.
+10 (17) "Strategic investments" means the same as defined in § 23-4-1303.
+11
+12 SECTION 23. Arkansas Code § 23-18-504(a), concerning exemptions for a
+13 major utility facility under the Utility Facility Environmental and Economic
+14 Protection Act, is amended to read as follows:
+15 (a) This subchapter does not apply to a major utility facility:
+16 (1) That is located outside of Arkansas;
+17 (2) For which, before July 24, 1973, an application for the
+18 approval of the major utility facility was made to any federal, state,
+19 regional, or local governmental agency that possesses the jurisdiction to
+20 consider the matters prescribed for finding and determination in § 23-18-
+21 519(a) and (b);
+22 (3)(2) For which, before July 24, 1973, the Arkansas Public
+23 Service Commission issued a certificate of convenience and necessity or
+24 otherwise approved the construction of the major utility facility;
+25 (4)(3) Over which an agency of the United States Government has
+26 exclusive jurisdiction;
+27 (5)(4) A majority of which is owned by one (1) or more exempt
+28 wholesale generators as defined in § 23-1-101(5);
+29 (6)(5) That is a major utility facility for generating electric
+30 energy, if the majority of the major utility facility is owned by any person,
+31 including without limitation a public utility that will not recover the cost
+32 of the major utility facility in rates subject to regulation by the
+33 commission; or
+34 (7)(6) That is a gas pipeline of less than five (5) miles in
+35 length constructed:
+36 (A) Primarily for serving a single customer or a group of
+52 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 customers that is under common ownership or control;
+2 (B) For use by the customer or group of customers that
+3 have entered into a lease to facilitate the issuance of bonds under Title 14,
+4 Chapter 164 of this Code; and
+5 (C) Entirely on land:
+6 (i) Owned by the customer or group of customers to
+7 be served; or
+8 (ii) Leased by the customer or group of customers to
+9 be served.
+10
+11 SECTION 24. Arkansas Code § 23-18-508(b) and (c), concerning rules of
+12 the Arkansas Public Service Commission, are repealed.
+13 (b) The commission shall:
+14 (1) Initiate a proceeding to modify any existing rules necessary
+15 to administer this subchapter and any other applicable exemptions under this
+16 subchapter; and
+17 (2) Enter an order modifying any existing rules on or before
+18 March 31, 2026.
+19 (c) An electric or natural gas public utility shall be authorized to
+20 file an application under this section after March 20, 2025, before the
+21 commission completes any modification of its rules necessary to carry out
+22 this section.
+23
+24 SECTION 25. Arkansas Code § 23-18-510 is amended to read as follows:
+25 23-18-510. Certificate of environmental compatibility and public need
+26 — Requirement — Exceptions.
+27 (a)(1) Except for persons exempted as provided in subsection (c) of
+28 this section and § 23-18-504(a) and § 23-18-508, a person shall not begin
+29 construction of a major utility facility in the state without first obtaining
+30 a certificate of environmental compatibility and public need for the major
+31 utility facility from the Arkansas Public Service Commission.
+32 (2)(A) The replacement, reconfiguration, or expansion of an
+33 existing transmission facility with a similar facility in substantially the
+34 same location or the rebuilding, upgrading, modernizing, or reconstruction
+35 for the purposes of increasing capacity or reusing a generation or
+36 transmission interconnection shall not constitute construction of a major
+53 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 utility facility if no increase in width of right-of-way is required.
+2 (B) In the instance of a generation facility that would
+3 meet the requirements of subdivision (a)(2)(A) of this section but for an
+4 increase in the width of the right-of-way caused by replacement,
+5 reconfiguration, or expansion of a transmission or related facility, the
+6 commission shall consider the generation facility separately from any
+7 transmission or related facilities to be under separate construction.
+8 (b)(1) An entity, including without limitation a person, public
+9 utility, utility, regional transmission organization, municipality, merchant
+10 transmission provider, merchant generator, or other entity, whether regulated
+11 or not by the commission, shall not begin construction of an electric
+12 transmission line and associated facilities, as described in § 23-18-
+13 503(7)(B), within a national interest electric transmission corridor without
+14 first obtaining a certificate of environmental compatibility and public need
+15 for the facility from the commission.
+16 (2) An electric public utility or a natural gas public utility
+17 shall provide notice to the commission of its intent to construct to recover
+18 any strategic investments, as defined under § 23-4-1303, subject to the
+19 Generating Arkansas Jobs Act of 2025, § 23-4-1301 et seq., as part of a
+20 public utility's application under this subchapter.
+21 (c) This subchapter does not require a certificate of environmental
+22 compatibility and public need or an amendment of such a certificate for:
+23 (1) Reconstruction, alteration, or relocation of a major utility
+24 facility that must be reconstructed, altered, or relocated because of the
+25 requirements of a federal, state, or county governmental body or agency for
+26 purposes of highway transportation, public safety, or air and water quality;
+27 or
+28 (2) An electric transmission line and associated facilities
+29 including substations of a design voltage of one hundred kilovolts (100 kV)
+30 or more to be constructed or operated by a municipal electric utility system
+31 that is located within the territorial limits of the municipal electric
+32 utility system.
+33 (d) An entity granted a certificate of environmental compatibility and
+34 public need pursuant to subsection (b) of this section shall have the right
+35 of eminent domain as provided by Arkansas law for the limited purpose of
+36 constructing the certificated electric transmission line and associated
+54 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 facilities, as described in § 23-18-503(7)(B), to the extent that the
+2 facility is located within a national interest electric transmission
+3 corridor.
+4 (e)(1) Strategic investments in major utility facilities under § 23-
+5 18-503(7)(A) located on the same or adjacent property or in the same rights-
+6 of-way or adjacent rights-of-way by a public utility are exempt from this
+7 subchapter but shall be subject to the requirements of § 23-3-201 et seq.
+8 (2) The purchase of a major utility facility constructed by a
+9 third party for that third party, upon completion of construction or at any
+10 time after completion of construction, by a public utility is exempt from
+11 this subchapter but shall be subject to the requirements of § 23-3-201 et
+12 seq.
+13 (3) Except as provided in this section, this section does not
+14 alter the powers and authority of the commission.
+15
+16 SECTION 26. Arkansas Code § 23-18-513 is amended to read as follows:
+17 23-18-513. Application for certificate — Service or notice of
+18 application.
+19 (a) Each public utility filing an application for a certificate of
+20 environmental compatibility and public need shall provide notice of its
+21 application as the Arkansas Public Service Commission may require be
+22 accompanied by.
+23 (b) Each application submitted under subsection (a) of this section
+24 shall be accompanied by proof of notice of the application to:
+25 (1) Proof of service of a copy of the application on:
+26 (1)(A) The mayor of each municipality;
+27 (2)(B) The county judge;
+28 (3)(C) The chair of the county planning board, if any;
+29 (4)(D) Any head of a governmental agency charged with the
+30 duty of protecting the environment or of planning land use, upon which the
+31 Arkansas Public Service Commission has by rule or order directed that service
+32 be made, in the area in which any portion of such facility is to be located,
+33 both as primarily and as alternatively proposed;
+34 (5)(E) Each member of the General Assembly in whose
+35 district the facility or any alternative location listed in the application
+36 is to be located;
+55 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (6)(F) The office of the Governor; and
+2 (7)(G) The director or other administrative head of the
+3 following state agencies or departments:
+4 (A)(i) Division of Environmental Quality;
+5 (B)(ii) Department of Health;
+6 (C)(iii) Arkansas Economic Development Commission;
+7 (D)(iv) Arkansas Department of Transportation;
+8 (E)(v) Arkansas State Game and Fish Commission;
+9 (F)(vi) Arkansas Natural Heritage Commission;
+10 (G)(vii) Any state agency which may have the
+11 authority to assist in financing the applicant's facility;
+12 (H)(viii) Any other state agency or department which
+13 manages or has jurisdiction over state-owned lands on which all or part of
+14 the proposed utility facility is to be or may be located;
+15 (I)(ix) Department of Finance and Administration;
+16 (J)(x) The office of the Attorney General; and
+17 (K)(xi) Any other state agency or department
+18 designated by Arkansas Public Service Commission rule or order; and
+19 (2) Proof that a copy of the application is available for public
+20 inspection at all public libraries in each county in which the proposed
+21 utility facility is to be or may be located.
+22 (c)(b) The copy of the application shall be accompanied by a notice
+23 specifying the date on or about which the application is to be filed and a
+24 notice that interventions or limited appearances must be filed with the
+25 Arkansas Public Service Commission within thirty (30) days after the date set
+26 forth as the date of filing, unless good cause is shown pursuant to § 23-18-
+27 517.
+28 (d)(1)(c)(1) Each application shall also be accompanied by proof that
+29 written notice specifying the date on or about which the application is to be
+30 filed and the date that interventions or limited appearances must be filed
+31 with the Arkansas Public Service Commission, unless good cause is shown
+32 pursuant to § 23-18-517, has been sent by certified mail to each owner of
+33 real property on the proposed route selected by the public utility on which a
+34 major utility facility is to be located or constructed.
+35 (2) The written notice required by this subsection shall be
+36 directed to the address of the owner of the real property as it appears on
+56 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 the records in the office of the county sheriff or county tax assessor for
+2 the mailing of statements for taxes as provided in § 26-35-705.
+3 (e)(1)(d)(1) Each application shall also be accompanied by proof that
+4 public notice of the application was given to persons residing in
+5 municipalities and counties entitled to receive notice proof of service of
+6 the application under subsection (b)(a)(1) of this section by the publication
+7 in a newspaper having substantial circulation in the municipalities or
+8 counties of:
+9 (A) A summary of the application;
+10 (B) A statement of the date on or about which it is to be
+11 filed; and
+12 (C) A statement that intervention or limited appearances
+13 shall be filed with the Arkansas Public Service Commission within thirty (30)
+14 days after the date stated in the notice, unless good cause is shown under §
+15 23-18-517.
+16 (2)(A) For purposes of this subsection, an environmental impact
+17 statement submitted as an exhibit to the application need not be summarized,
+18 but the published notice shall include a statement that the impact statements
+19 are on file at the office of the Arkansas Public Service Commission and
+20 available for public inspection or are available electronically on the
+21 Arkansas Public Service Commission's website.
+22 (B) The applicant shall also cause copies of the
+23 environmental impact statement to be furnished to at least one (1) of its
+24 local offices, if any, in the counties in which any portion of the major
+25 utility facilities are to be located, both as primarily or as alternatively
+26 proposed, to be there available for public inspection.
+27 (C) The published notice under subdivision (d)(1) of this
+28 section shall contain a statement of the location of the local offices
+29 described in subdivision (d)(2)(B) of this section and the times the impact
+30 statements will be available for public inspection.
+31 (f)(e) Inadvertent failure of service on or notice proof of service of
+32 the application under subsection (b)(a)(1) of this section to any of the
+33 municipalities, counties, governmental agencies, or persons identified in
+34 subsections (b) and (d) (a) and (c) of this section may be cured pursuant to
+35 orders of the Arkansas Public Service Commission designed to afford such
+36 persons adequate notice to enable their effective participation in the
+57 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 proceedings.
+2 (g)(f) In addition, after filing, the Arkansas Public Service
+3 Commission may require the applicant to serve notice of the application or
+4 copies thereof, or both, upon such other persons and file proof thereof, as
+5 the Arkansas Public Service Commission may deem appropriate.
+6 (h)(g) Where any personal service or notice is required in this
+7 section, the service may be made by any officer authorized by law to serve
+8 process, by personal delivery, or by certified mail.
+9
+10 SECTION 27. Arkansas Code § 23-18-516(a)(1), concerning hearings on
+11 applications or amendments, is amended to read as follows:
+12 (a)(1) Upon receipt of an application complying with §§ 23-18-511 —
+13 23-18-513 and § 23-18-532, the Arkansas Public Service Commission shall
+14 promptly fix a date for the commencement of a public hearing thereon, which
+15 date shall be not fewer than forty (40) days nor more than ninety (90) one
+16 hundred eighty (180) days after the receipt of the application, and shall
+17 conclude the proceedings as expeditiously as practicable.
+18
+19 SECTION 28. Arkansas Code § 23-18-517(a), concerning parties to
+20 certification proceedings, is amended to read as follows:
+21 (a) The parties to a certification proceeding shall include:
+22 (1) The applicant; or
+23 (2) Each municipality, county, and government agency or
+24 department or other person entitled to receive service of a copy of the
+25 application under § 23-18-513(a) if it has filed with the Arkansas Public
+26 Service Commission a notice of intervention as a party within thirty (30)
+27 days after service; or
+28 (3) A person residing in a municipality or county that is
+29 entitled to receive service of a copy of the application under § 23-18-513(a)
+30 or any domestic nonprofit corporation formed in whole or in part to promote
+31 conservation or natural beauty, to promote energy conservation, to protect
+32 the environment, personal health, or other biological values, to represent
+33 commercial and industrial groups, or to promote the orderly development of
+34 the areas in which the facility is to be located if the:
+35 (A) Person or organization has an interest that may be
+36 directly affected by the commission's action;
+58 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (B) Interest is not adequately represented by other
+2 parties; and
+3 (C) A person as defined under § 23-1-101(8) Person or
+4 corporation that has petitioned the commission for leave to intervene as a
+5 party within thirty (30) days after the date given in the public notice as
+6 the date of filing the application.
+7
+8 SECTION 29. Arkansas Code § 23-18-519(a)(3), concerning decisions of
+9 the Arkansas Public Service Commission and modifications of applications, is
+10 repealed.
+11 (3)(A) If the commission determines that granting a certificate
+12 of environmental compatibility and public need is in the public interest, it
+13 shall enter an order granting a certificate of environmental compatibility
+14 and public need within six (6) months after the receipt of the application.
+15 (B)(i) If the commission determines that granting a
+16 certificate of environmental compatibility and public need is not in the
+17 public interest, it shall enter an order.
+18 (ii) An order entered under subdivision (a)(3)(B)(i)
+19 of this section shall discuss:
+20 (a) The basis for the commission's findings;
+21 and
+22 (b) Any evidence upon which the commission
+23 relied to reach that conclusion in its order.
+24 (C)(i) If a public utility submits additional evidence
+25 demonstrating that the strategic investments in major utility facilities that
+26 are subject to this subchapter are reasonable, necessary, and in the public
+27 interest, the commission shall enter an order granting the certificate within
+28 thirty (30) days after the date of the public utility's filing unless the
+29 commission finds that the strategic investments subject to this subchapter
+30 are not reasonable, necessary, or in the public interest.
+31 (ii) An order entered under subdivision (a)(3)(C)(i)
+32 of this section shall discuss:
+33 (a) The basis for the commission's findings;
+34 and
+35 (b) Any evidence or other information upon
+36 which the commission relied to reach that conclusion in its order.
+59 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (iii) The process outlined in subdivision (a)(3)(B)
+2 of this section and this subdivision (a)(3)(C) may continue until the
+3 commission finds that:
+4 (a) The strategic investments subject to this
+5 subchapter are reasonable, necessary, and in the public interest;
+6 (b) The public utility withdraws its
+7 application; or
+8 (c) The public utility appeals the
+9 commission's decision under § 23-2-423.
+10
+11 SECTION 30. Arkansas Code § 23-18-521 is amended to read as follows:
+12 23-18-521. Issuance of certificate — Effect.
+13 (a) A certificate to construct and operate a major utility facility
+14 may be issued only under this subchapter unless a certificate is not required
+15 under § 23-18-510(c) or § 23-18-510(e).
+16 (b)(1) A certificate issued under this subchapter to an applicant is
+17 in lieu of and exempts the applicant from the requirements of obtaining a
+18 certificate of convenience and necessity under § 23-3-201 et seq.
+19 (2) A certificate issued under this subchapter entitles the
+20 applicant to a permit under § 23-3-501 et seq. without any further notice or
+21 hearing if the applicant has filed with the Arkansas Public Service
+22 Commission the consent or authorization required by § 23-3-504(7) and paid
+23 the damages stated in § 23-3-501 et seq.
+24 (c) If the applicant is a corporation, before a certificate can be
+25 issued under § 23-18-519, a certified copy of the articles of incorporation
+26 or charter shall be on file with the commission.
+27
+28 SECTION 31. Arkansas Code Title 23, Chapter 18, Subchapter 5, is
+29 amended to add an additional section to read as follows:
+30 23-18-531. Application for certificate — Commentary by state agencies
+31 — Deficiency letters.
+32 (a)(1) Promptly after the filing of an application for a certificate
+33 of environmental compatibility and public need, the staff of the Arkansas
+34 Public Service Commission shall invite comments from all state agencies
+35 entitled to service under § 23-18-513 as to the adequacy of applicant's
+36 statements.
+60 11/13/2026 4:00:37 PM ANS077
+
+SB2
+1 (2) The invitation to comment shall advise the state agencies
+2 that comments are required to be received within sixty (60) days of the date
+3 of mailing or delivery of the comments, unless an agency requests for cause a
+4 longer period for consideration.
+5 (b)(1) Upon review of the comments, if any, if the staff of the
+6 commission shall determine that the applicant failed to include or adequately
+7 develop any relevant environmental or economic aspect of the facility, the
+8 commission shall issue a deficiency letter detailing all such specific
+9 deficiencies in the applicant's statements.
+10 (2) The deficiency letter shall be prepared and served upon the
+11 applicant as promptly as possible and in no event later than twenty (20) days
+12 before the date set under § 23-18-516 for the public hearing.
+13 (3) The applicant shall promptly respond to a deficiency letter,
+14 and the public hearing shall be deferred unless the applicant has responded
+15 to an initial deficiency letter from the commission.
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+61 11/13/2026 4:00:37 PM ANS077

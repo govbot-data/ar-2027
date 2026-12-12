@@ -1,0 +1,245 @@
+Title: 
+Official Title: 
+Source: versions - HB 1012
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1012
+4
+5 By: Representative Gramlich
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO CREATE THE VOLUNTEER HEALTHCARE SERVICES
+10 ACT; AND FOR OTHER PURPOSES.
+11
+12
+Subtitle
+13
+14 TO CREATE THE VOLUNTEER HEALTHCARE
+15 SERVICES ACT.
+16
+17
+18 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+19
+20 SECTION 1. Arkansas Code Title 17, Chapter 80, is amended to add an
+21 additional subchapter to read as follows:
+22 Subchapter 6 — Volunteer Healthcare Services Act
+23
+24 17-80-601. Title.
+25 This subchapter shall be known and may be cited as the "Volunteer
+26 Healthcare Services Act".
+27
+28 17-80-602. Legislative findings and intent.
+29 (a) The General Assembly finds that:
+30 (1) Access to high-quality healthcare services is a concern of
+31 all persons;
+32 (2) Access to high-quality healthcare services is severely
+33 limited for some residents of this state, particularly those who reside in
+34 remote areas, rural areas, or in the inner city;
+35 (3) Physicians and other healthcare professionals have
+36 traditionally worked to ensure broad access to healthcare services; and
+*JMB110*
+11/30/2026 11:27:57 AM JMB110
+
+HB1012
+1 (4) Many healthcare providers from this state and elsewhere are
+2 willing to volunteer their services to address the healthcare needs of
+3 citizens of this state who may otherwise not be able to obtain healthcare
+4 services.
+5 (b) It is the intent of the General Assembly to establish the public
+6 policy of this state to encourage and facilitate voluntary provision of
+7 healthcare services.
+8
+9 17-80-603. Definitions.
+10 As used in this subchapter:
+11 (1) “Free clinic” means a not-for-profit, out-patient,
+12 nonhospital facility in which a healthcare provider engages in the voluntary
+13 provision of healthcare services to patients without charge to the recipient
+14 of the services or to a third party;
+15 (2) “Healthcare provider” means any physician, surgeon, dentist,
+16 nurse, optometrist, or other practitioner of a healthcare discipline whose
+17 professional practice requires licensure or certification under this title or
+18 under a comparable provision of law of another state, territory, district, or
+19 possession of the United States;
+20 (3) “Licensed healthcare provider” means any healthcare provider
+21 holding a current license or certificate issued under:
+22 (A) This title; or
+23 (B) A comparable provision of the law of another state,
+24 territory, district, or possession of the United States;
+25 (4) “Regularly practice” means to practice for more than sixty
+26 (60) days within any ninety-day period;
+27 (5)(A) “Sponsoring organization” means any organization that
+28 organizes or arranges for the voluntary provision of healthcare services and
+29 that registers with the Department of Health as a sponsoring organization in
+30 accordance with § 17-80-606 and charges recipients based on one (1) of the
+31 following criteria:
+32 (i) On a sliding scale according to income;
+33 (ii) A fee at the time of service of no more than
+34 fifty dollars ($50.00); or
+35 (iii) No fee to the recipient.
+36 (B) A "sponsoring organization" may authorize a healthcare
+2 11/30/2026 11:27:57 AM JMB110
+
+HB1012
+1 provider to collect the charges described in subdivision (5)(A)(ii) of this
+2 section on the behalf of the sponsoring organization if the healthcare
+3 provider does not retain any payment and forwards all collections to the
+4 sponsoring organization; and
+5 (6) “Voluntary provision of healthcare services” means the
+6 providing of professional healthcare services by the healthcare provider
+7 either without charge to the recipient of the services or to a third party,
+8 or recipients are charged on a sliding scale according to income.
+9
+10 17-80-604. License requirements.
+11 (a) Notwithstanding any provision of law to the contrary, an
+12 additional license or certificate required under this title is not required
+13 for the voluntary provision of healthcare services by any person who:
+14 (1) Is a duly licensed healthcare provider; or
+15 (2) Lawfully practices under an exception to the licensure or
+16 certification requirements of any state, territory, district, or possession
+17 of the United States if the person does not and will not regularly practice
+18 in this state.
+19 (b) This section does not apply to:
+20 (1) Any person whose license or certificate is suspended or
+21 revoked under disciplinary proceedings in any jurisdiction; or
+22 (2) A licensed healthcare provider who renders healthcare
+23 services outside the scope of practice authorized by the healthcare
+24 provider's licensure, certification, or exception to such licensure or
+25 certification.
+26
+27 17-80-605. Applicability.
+28 When a licensed healthcare provider voluntarily provides healthcare
+29 services under § 17-80-604, the requirements of displaying a license or
+30 certificate shall be satisfied by the presentation for inspection, upon
+31 request, of a photocopy of the applicable license, certificate, or statement
+32 of exemption.
+33
+34 17-80-606. Registration
+35 (a)(1) Before providing volunteer medical services in this state, a
+36 sponsoring organization shall register with the Department of Health by
+3 11/30/2026 11:27:57 AM JMB110
+
+HB1012
+1 submitting a registration fee of fifty dollars ($50.00) and filing a
+2 registration form.
+3 (2) The registration fee shall not apply to any sponsoring
+4 organization when providing volunteer healthcare services in cases of natural
+5 or man-made disasters under the Uniform Emergency Volunteer Health
+6 Practitioners Act, § 12-87-101 et seq.
+7 (3) The registration form shall contain:
+8 (A) The name of the sponsoring organization;
+9 (B) The name of the principal individual who is the
+10 officer or organizational official responsible for the operation of the
+11 sponsoring organization;
+12 (C) The address, including street, city, zip code, and
+13 county, of the sponsoring organization's principal office and the same
+14 address information for each principal or official listed in subdivision
+15 (a)(3)(B) of this section;
+16 (D) Telephone numbers for the principal office of the
+17 sponsoring agency and each principal or official listed in subdivision
+18 (a)(3)(B) of this section; and
+19 (E) Additional information as required by the department.
+20 (4) Upon any change in the information required under
+21 subdivision (a)(3) of this section, the sponsoring organization shall notify
+22 the department in writing of the change within thirty (30) days of its
+23 occurrence.
+24 (b) The sponsoring organization shall:
+25 (1) File a quarterly voluntary services report with the
+26 department during the current quarter that lists all licensed healthcare
+27 providers who provided voluntary healthcare services during the preceding
+28 quarter;
+29 (2) Maintain on file for five (5) years following the date of
+30 healthcare service any additional information, including the date, place, and
+31 type of healthcare services provided;
+32 (3)(A) Maintain a list of healthcare providers associated with
+33 its provision of voluntary healthcare services.
+34 (B) For each healthcare provider, the sponsoring
+35 organization shall maintain a copy of:
+36 (i) A current license, certificate, or statement of
+4 11/30/2026 11:27:57 AM JMB110
+
+HB1012
+1 exemption from licensure or certification; or
+2 (ii) In the event that the healthcare provider is
+3 currently licensed in this state, a copy of the healthcare provider's license
+4 verification obtained from a state-sponsored website;
+5 (4) Maintain records as described under subdivisions (b)(1)-(3)
+6 of this section for a period of at least five (5) years following the
+7 provision of healthcare services; and
+8 (5) Furnish records as described under subdivisions (b)(1)-(3)
+9 of this section upon request to any regulatory board established under this
+10 title.
+11 (c) Compliance with this section shall be prima facie evidence that
+12 the sponsoring organization has exercised due care in its selection of
+13 healthcare providers.
+14 (d)(1) The department may revoke the registration of any sponsoring
+15 organization that fails to comply with the requirements of this section.
+16 (2) If the department revokes a registration under subdivision
+17 (d)(1) of this section, the department shall compile with the Administrative
+18 Procedure Act, § 25-15-201 et seq.
+19
+20 17-80-607. Liability insurance coverage.
+21 A contract of professional liability insurance covering a healthcare
+22 provider in this state issued or renewed on or after September 1, 2027, shall
+23 not exclude coverage to any healthcare provider who engages in the voluntary
+24 provision of healthcare services if the sponsoring organization and the
+25 healthcare provider comply with the requirements of this subchapter.
+26
+27 17-80-608. Immunity for voluntary provision of healthcare services.
+28 (a)(1) A licensed healthcare provider shall not be liable for any
+29 civil damages for any act or omission resulting from the rendering of
+30 healthcare services unless the act or omission was the result of the licensed
+31 healthcare provider's gross negligence or willful misconduct if the licensed
+32 healthcare provider:
+33 (A) Is engaging in the voluntary provision of healthcare
+34 services within the limits of his or her license, certification, or
+35 authorization; and
+36 (B) Delivers healthcare services to any patient of:
+5 11/30/2026 11:27:57 AM JMB110
+
+HB1012
+1 (i) A sponsoring organization; or
+2 (ii) A free clinic.
+3 (2) The licensed healthcare provider who is providing free care
+4 shall not:
+5 (A) Receive compensation of any type, directly or
+6 indirectly, for the free care;
+7 (B) Receive any benefits of any type or any consideration
+8 of any nature from anyone for the free care; or
+9 (C) Be considered part of the licensed healthcare
+10 provider's training or assignment.
+11 (3) The licensed healthcare provider shall act within the scope
+12 of his or her license, certification, or authority.
+13 (4)(A) Except as provided in subdivision (a)(4)(B) of this
+14 section, a licensed healthcare provider providing free health care shall not
+15 engage in activities at a clinic or at the licensed healthcare provider's
+16 office if the activities are performed on behalf of the sponsoring
+17 organization.
+18 (B) A licensed healthcare provider providing free health
+19 care may engage in activities at a clinic or at the licensed healthcare
+20 provider's office if:
+21 (i) The activities are authorized by the appropriate
+22 licensing boards to be performed at the clinic or the licensed healthcare
+23 provider's office; and
+24 (ii) The clinic or the licensed healthcare
+25 provider's office is in compliance with all applicable state laws and rules.
+26 (b) A commissioned or contract medical officer or dentist serving on
+27 active duty in the United States Armed Forces and assigned to duty as a
+28 practicing, commissioned, or contract medical officer or dentist at any
+29 military hospital or medical facility owned and operated by the United States
+30 Government shall be deemed to be a licensed healthcare provider under this
+31 section and may provide the voluntary provision of healthcare services.
+32
+33
+34
+35
+36
+6 11/30/2026 11:27:57 AM JMB110

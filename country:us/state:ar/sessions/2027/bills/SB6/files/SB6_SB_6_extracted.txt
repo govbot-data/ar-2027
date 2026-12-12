@@ -1,0 +1,128 @@
+Title: 
+Official Title: 
+Source: versions - SB 6
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 SENATE BILL 6
+4
+5 By: Senator B. King
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO PROVIDE ADDITIONAL FUNDING FOR COUNTIES
+10 USING CERTAIN STATE TAX REVENUES; TO CREATE THE BRING
+11 IT HOME FUND; TO PROVIDE FOR THE DISTRIBUTION OF
+12 CERTAIN TAX REVENUES TO EACH COUNTY; TO DECLARE AN
+13 EMERGENCY; AND FOR OTHER PURPOSES.
+14
+15
+Subtitle
+16
+17 TO PROVIDE ADDITIONAL FUNDING FOR
+18 COUNTIES USING CERTAIN STATE TAX
+19 REVENUES; TO CREATE THE BRING IT HOME
+20 FUND; AND TO DECLARE AN EMERGENCY.
+21
+22
+23 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+24
+25 SECTION 1. Arkansas Code Title 19, Chapter 27, Subchapter 3, is
+26 amended to add an additional section to read as follows:
+27 19-27-348. Bring It Home Fund.
+28 (a) There is created on the books of the Treasurer of State, the
+29 Auditor of State, and the Chief Fiscal Officer of the State a miscellaneous
+30 fund to be known as the “Bring It Home Fund”.
+31 (b) The fund shall consist of:
+32 (1) Revenues credited to the fund under § 26-52-107; and
+33 (2) Any other funds authorized or provided by law.
+34 (c)(1) The fund shall be used to provide additional funding for
+35 counties as provided in this subsection.
+36 (2) Each fiscal year, when the balance of the fund equals one
+*JLL061*
+11/17/2026 9:11:48 AM JLL061
+
+SB6
+1 hundred fifty million dollars ($150,000,000), the Treasurer of State shall
+2 distribute two million dollars ($2,000,000) to the county treasurer of each
+3 county in the state.
+4 (3) A county shall use the funds distributed under subdivision
+5 (c)(2) of this section each fiscal year as follows:
+6 (A) Seventy-five percent (75%) of the funds distributed to
+7 a county each fiscal year shall be used for one (1) or more of the following:
+8 (i) Infrastructure projects within the county,
+9 including without limitation county roads and infrastructure for water
+10 services and sewer services;
+11 (ii) Equipment for the county;
+12 (iii) A law enforcement agency for the county; and
+13 (iv) Debt service for debts of the county; and
+14 (B) Twenty-five percent (25%) of the funds distributed to
+15 a county each fiscal year shall be used to support one (1) or more of the
+16 following:
+17 (i) Any of the purposes listed in subdivision
+18 (c)(3)(A) of this section;
+19 (ii) A fire department or fire protection district
+20 that serves the county;
+21 (iii) A nonprofit organization described in 26
+22 U.S.C. § 501(c)(3), as it existed on January 1, 2027, and located in the
+23 county; and
+24 (iv) A community project that benefits the county.
+25
+26 SECTION 2. Arkansas Code § 26-52-107 is amended to read as follows:
+27 26-52-107. Disposition of taxes, interest, and penalties.
+28 All taxes, interest, penalties, and costs received by the Secretary of
+29 the Department of Finance and Administration under the provisions of this
+30 chapter shall be general revenues and shall be deposited into the State
+31 Treasury as follows:
+32 (1) The first one hundred fifty million dollars ($150,000,000)
+33 in each fiscal year to the credit of the Bring It Home Fund; and
+34 (2)(A) The remainder to the credit of the State Apportionment
+35 Fund.
+36 (B) The Treasurer of State shall allocate and transfer the
+2 11/17/2026 9:11:48 AM JLL061
+
+SB6
+1 same any amounts under subdivision (2)(A) of this section to the various
+2 State Treasury funds participating in general revenues in the respective
+3 proportions to each as provided by, and to be used for the respective
+4 purposes set forth in, the Revenue Stabilization Law, § 19-20-101 et seq.
+5
+6 SECTION 3. EMERGENCY CLAUSE. It is found and determined by the
+7 General Assembly of the State of Arkansas that counties in the state are
+8 struggling financially because of the increasingly high costs of goods and
+9 services; that counties need additional funds to provide essential
+10 infrastructure and services to the residents of this state; and that this act
+11 is necessary because there is an urgent need to increase funding for counties
+12 to enable counties to operate and provide essential infrastructure and
+13 services to the residents of this state. Therefore, an emergency is declared
+14 to exist, and this act being necessary for the preservation of the public
+15 peace, health, and safety shall become effective on July 1, 2027.
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+3 11/17/2026 9:11:48 AM JLL061

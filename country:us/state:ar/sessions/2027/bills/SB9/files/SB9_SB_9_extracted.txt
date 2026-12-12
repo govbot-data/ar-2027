@@ -1,0 +1,986 @@
+Title: 
+Official Title: 
+Source: versions - SB 9
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 SENATE BILL 9
+4
+5 By: Senator B. King
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO TERMINATE THE ARKANSAS HEALTH AND
+10 OPPORTUNITY FOR ME PROGRAM; TO TRANSFER ALL
+11 BENEFICIARIES IN THE ARKANSAS HEALTH AND OPPORTUNITY
+12 FOR ME PROGRAM TO THE TRADITIONAL ARKANSAS MEDICAID
+13 PROGRAM; TO REPEAL THE ARKANSAS HEALTH AND
+14 OPPORTUNITY FOR ME ACT OF 2021; AND FOR OTHER
+15 PURPOSES.
+16
+17
+Subtitle
+18
+19 TO TERMINATE THE ARKANSAS HEALTH AND
+20 OPPORTUNITY FOR ME PROGRAM; AND TO
+21 TRANSFER ALL BENEFICIARIES IN THE
+22 ARKANSAS HEALTH AND OPPORTUNITY FOR ME
+23 PROGRAM TO THE TRADITIONAL ARKANSAS
+24 MEDICAID PROGRAM.
+25
+26
+27 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+28
+29 SECTION 1. DO NOT CODIFY. Legislative intent.
+30 It is the intent of the General Assembly to:
+31 (1) Repeal the Arkansas Health and Opportunity for Me Program;
+32 (2) Amend various sections of the Arkansas Code to end
+33 Arkansas's participation in the Arkansas Health and Opportunity for Me
+34 Program; and
+35 (3) Instruct the Governor to submit a waiver to:
+36 (A) Transfer all individuals enrolled and participating in
+*JMB103*
+11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 the Arkansas Health and Opportunity for Me Program to the traditional
+2 Arkansas Medicaid program on and after January 1, 2028; and
+3 (B) Terminate the Arkansas Health and Opportunity for Me
+4 Program on December 31, 2027.
+5
+6 SECTION 2. DO NOT CODIFY. Arkansas Health and Opportunity for Me
+7 Program — Notification of termination — Transfer of enrollees to the Arkansas
+8 Medicaid Program.
+9 (a) The Department of Human Services shall:
+10 (1) Notify all persons enrolled in the Arkansas Health and
+11 Opportunity for Me Program as of the effective date of this act that the
+12 Arkansas Health and Opportunity for Me Program ended on December 31, 2027;
+13 (2) Inform a new enrollee in the Arkansas Health and Opportunity
+14 for Me Program after the effective date of this act that the Arkansas Health
+15 and Opportunity for Me Program ended on December 31, 2027; and
+16 (3) Transfer all persons enrolled in the Arkansas Health and
+17 Opportunity for Me Program or any person who enrolled in the Arkansas Health
+18 and Opportunity for Me Program after December 31, 2027, to coverage under the
+19 traditional Arkansas Medicaid Program on January 1, 2028.
+20 (b) The department may prohibit new enrollees in the Arkansas Health
+21 and Opportunity for Me Program to begin the transition period before the
+22 termination date of December 31, 2027.
+23 (c) On the effective date of this act, the department shall submit any
+24 Medicaid state plan amendments and federal waivers necessary to eliminate the
+25 eligibility in the Arkansas Health and Opportunity for Me Program after
+26 December 31, 2028.
+27 (d) This section does not prohibit the payment of expenses incurred
+28 before December 31, 2027, by persons participating in the Arkansas Health and
+29 Opportunity for Me Program.
+30
+31 SECTION 3. Arkansas Code § 19-26-319 is repealed.
+32 19-26-319. Arkansas Health and Opportunity for Me Program Trust Fund.
+33 (a) There is created on the books of the Treasurer of State, the
+34 Auditor of State, and the Chief Fiscal Officer of the State a trust fund to
+35 be known as the “Arkansas Health and Opportunity for Me Program Trust Fund”.
+36 (b) The fund shall consist of:
+2 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 (1) Moneys saved and accrued under the Arkansas Health and
+2 Opportunity for Me Act of 2021, § 23-61-1001 et seq., including without
+3 limitation:
+4 (A) Increases in premium tax collections; and
+5 (B) Other spending reductions resulting from the Arkansas
+6 Health and Opportunity for Me Act of 2021, § 23-61-1001 et seq.; and
+7 (2) Other revenues and funds authorized by law.
+8 (c) The Department of Human Services shall use the fund to pay for
+9 future obligations under the Arkansas Health and Opportunity for Me Program
+10 created by the Arkansas Health and Opportunity for Me Act of 2021, § 23-61-
+11 1001 et seq.
+12
+13 SECTION 4. Arkansas Code § 23-61-803(h), concerning the Arkansas
+14 Health Insurance Marketplace, is amended to read as follows:
+15 (h) The State Insurance Department and any eligible entity under
+16 subdivision (e)(2) of this section shall provide claims and other plan and
+17 enrollment data to the Department of Human Services upon request to:
+18 (1) Facilitate facilitate compliance with reporting requirements
+19 under state and federal law; and
+20 (2) Assess the performance of the Arkansas Health and
+21 Opportunity for Me Program established by the Arkansas Health and Opportunity
+22 for Me Act of 2021, § 23-61-1001 et seq., including without limitation the
+23 program's quality, cost, and consumer access.
+24
+25 SECTION 5. Arkansas Code Title 23, Chapter 61, Subchapter 10, is
+26 repealed.
+27 Subchapter 10 — Arkansas Health and Opportunity for Me Act of 2021
+28
+29 23-61-1001. Title.
+30 This subchapter shall be known and may be cited as the “Arkansas Health
+31 and Opportunity for Me Act of 2021”.
+32
+33 23-61-1002. Legislative intent.
+34 Notwithstanding any general or specific laws to the contrary, it is the
+35 intent of the General Assembly for the Arkansas Health and Opportunity for Me
+36 Program to be a fiscally sustainable, cost-effective, and opportunity-driven
+3 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 program that:
+2 (1) Achieves comprehensive and innovative healthcare reform that
+3 reduces the rate of growth in state and federal obligations for providing
+4 healthcare coverage to low-income adults in Arkansas;
+5 (2) Reduces the maternal and infant mortality rates in the state
+6 through initiatives that promote healthy outcomes for eligible women with
+7 high-risk pregnancies;
+8 (3) Promotes the health, welfare, and stability of mothers and
+9 their infants after birth through hospital-based community bridge
+10 organizations;
+11 (4) Encourages personal responsibility for individuals to
+12 demonstrate that they value healthcare coverage and understand their roles
+13 and obligations in maintaining private insurance coverage;
+14 (5) Increases opportunities for full-time work and attainment of
+15 economic independence, especially for previously incarcerated individuals, to
+16 reduce long-term poverty that is associated with additional risk for disease
+17 and premature death;
+18 (6) Addresses health-related social needs of Arkansans in rural
+19 counties through hospital-based community bridge organizations and reduces
+20 the additional risk for disease and premature death associated with living in
+21 a rural county;
+22 (7) Strengthens the financial stability of the critical access
+23 hospitals and other small, rural hospitals;
+24 (8) Fills gaps in the continuum of care for individuals in need
+25 of services for serious mental illness and substance use disorders; and
+26 (9) Recognizes that rebates are an important instrument to
+27 ensure affordability and access to pharmaceutical products by eligible
+28 individuals and to maximize the use of rebates when available to ensure the
+29 fiscal sustainability of the program.
+30
+31 23-61-1003. Definitions.
+32 As used in this subchapter:
+33 (1) “Acute care hospital” means a hospital that:
+34 (A) Is licensed by the Department of Health under § 20-9-
+35 201 et seq., as a general hospital or a surgery and general medical care
+36 hospital; and
+4 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 (B) Is enrolled as a provider with the Arkansas Medicaid
+2 Program;
+3 (2) “Birthing hospital” means a hospital in this state or in a
+4 border state that:
+5 (A) Is licensed as a general hospital;
+6 (B) Provides obstetrics services; and
+7 (C) Is enrolled as a provider with the Arkansas Medicaid
+8 Program;
+9 (3) “Community bridge organization” means a hospital, federally
+10 qualified health center, or another organization that is authorized by the
+11 Department of Human Services to participate in the economic independence
+12 initiative or the health improvement initiative to:
+13 (A) Screen and refer Arkansans to resources available in
+14 their communities to address health-related social needs; and
+15 (B) Assist eligible individuals identified as target
+16 populations most at risk of disease and premature death and who need a higher
+17 level of intervention to improve their health outcomes and succeed in meeting
+18 their long-term goals to achieve independence, including economic
+19 independence;
+20 (4) “Cost sharing” means the portion of the cost of a covered
+21 medical service that is required to be paid by or on behalf of an eligible
+22 individual;
+23 (5) “Critical access hospital” means an acute care hospital that
+24 is:
+25 (A) Designated by the Centers for Medicare & Medicaid
+26 Services as a critical access hospital; and
+27 (B) Is enrolled as a provider in the Arkansas Medicaid
+28 Program;
+29 (6) “Economic independence initiative” means an initiative
+30 developed by the Department of Human Services that is designed to promote
+31 economic stability by encouraging participation of program participants to
+32 engage in full-time, full-year work, and to demonstrate the value of
+33 enrollment in an individual qualified health insurance plan through
+34 incentives and disincentives;
+35 (7) “Eligible individual” means an individual who is in the
+36 eligibility category created by section 1902(a)(10)(A)(i)(VIII) of the Social
+5 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 Security Act, 42 U.S.C. § 1396a, as existing on January 1, 2025;
+2 (8) “Employer health insurance coverage” means a health
+3 insurance benefit plan offered by an employer or, as authorized by this
+4 subchapter, an employer self-funded insurance plan governed by the Employee
+5 Retirement Income Security Act of 1974, Pub. L. No. 93-406, as amended;
+6 (9) “Federally qualified health center” means an entity as
+7 defined by 42 C.F.R. § 405.2401, as existing on January 1, 2025, that has
+8 entered into an agreement with the Centers for Medicare & Medicaid Services
+9 to meet Medicare program requirements under 42 C.F.R. § 405.2434, as existing
+10 on January 1, 2025;
+11 (10) “Health improvement initiative” means an initiative
+12 developed by an individual qualified health insurance plan or the Department
+13 of Human Services that is designed to encourage the participation of eligible
+14 individuals in health assessments and wellness programs, including fitness
+15 programs and smoking or tobacco cessation programs;
+16 (11) “Health insurance benefit plan” means a policy, contract,
+17 certificate, or agreement offered or issued by a health insurer to provide,
+18 deliver, arrange for, pay for, or reimburse any of the costs of healthcare
+19 services, but not including excepted benefits as defined under 42 U.S.C. §
+20 300gg-91(c), as it existed on January 1, 2025;
+21 (12) “Health insurance marketplace” means the applicable
+22 entities that were designed to help individuals, families, and businesses in
+23 Arkansas shop for and select health insurance benefit plans in a way that
+24 permits comparison of available plans based upon price, benefits, services,
+25 and quality, and refers to either:
+26 (A) The Arkansas Health Insurance Marketplace created
+27 under the Arkansas Health Insurance Marketplace Act, § 23-61-801 et seq., or
+28 a successor entity; or
+29 (B) The federal health insurance marketplace or federal
+30 health benefit exchange created under the Patient Protection and Affordable
+31 Care Act, Pub. L. No. 111-148;
+32 (13) “Health insurer” means an insurer authorized by the State
+33 Insurance Department to provide health insurance or a health insurance
+34 benefit plan in the State of Arkansas, including without limitation:
+35 (A) An insurance company;
+36 (B) A medical services plan;
+6 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 (C) A hospital plan;
+2 (D) A hospital medical service corporation;
+3 (E) A health maintenance organization;
+4 (F) A fraternal benefits society;
+5 (G) Any other entity providing health insurance or a
+6 health insurance benefit plan subject to state insurance regulation; or
+7 (H) A risk-based provider organization licensed by the
+8 Insurance Commissioner under § 20-77-2704;
+9 (14) “Healthcare coverage” means coverage provided under this
+10 subchapter through either an individual qualified health insurance plan, a
+11 risk-based provider organization, employer health insurance coverage, or the
+12 fee-for-service Arkansas Medicaid Program;
+13 (15) “Individual qualified health insurance plan” means an
+14 individual health insurance benefit plan offered by a health insurer that
+15 participates in the health insurance marketplace to provide coverage in
+16 Arkansas that covers only essential health benefits as defined by Arkansas
+17 rule and 45 C.F.R. § 156.110 and any federal insurance regulations, as they
+18 existed on January 1, 2025;
+19 (16) “Medical-loss ratio” means the percentage of premium income
+20 that health insurers spend on medical care and quality improvement as opposed
+21 to administration, marketing, and, if applicable, profit;
+22 (17) “Member” means a program participant who is enrolled in an
+23 individual qualified health insurance plan;
+24 (18)(A) “Pharmacy rebate” means a discount, other price
+25 concession, or a payment that is:
+26 (i) Based on utilization of a prescription drug; and
+27 (ii) Paid by a manufacturer or third party, directly
+28 or indirectly, to a pharmacy benefits manager, pharmacy services
+29 administrative organization, or pharmacy after a claim has been processed and
+30 paid at a pharmacy.
+31 (B) “Pharmacy rebate” includes without limitation
+32 incentives, disbursements, and reasonable estimates of a volume-based
+33 discount;
+34 (19) “Premium” means:
+35 (A) A monthly fee that is required to be paid by or on
+36 behalf of an eligible individual to maintain some or all health insurance
+7 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 benefits; and
+2 (B) The amount paid by the Department of Human Services to
+3 a health insurer on behalf of a program participant for cost-sharing
+4 obligations in excess of or other than the program participant's cost-sharing
+5 obligations;
+6 (20) “Program participant” means an eligible individual who:
+7 (A) Is at least nineteen (19) years of age and no more
+8 than sixty-four (64) years of age with an income that meets the income
+9 eligibility standards established by rule of the Department of Human
+10 Services;
+11 (B) Is authenticated to be a United States citizen or
+12 documented qualified alien according to the Personal Responsibility and Work
+13 Opportunity Reconciliation Act of 1996, Pub. L. No. 104-193;
+14 (C) Is not eligible for Medicare or advanced premium tax
+15 credits through the health insurance marketplace; and
+16 (D) Is not determined by the Department of Human Services
+17 to be medically frail or eligible for services through a risk-based provider
+18 organization;
+19 (21) “Risk-based provider organization” means the same as
+20 defined in § 20-77-2703; and
+21 (22) “Small rural hospital” means a critical access hospital or
+22 a general hospital that:
+23 (A) Is located in a rural area;
+24 (B) Has fifty (50) or fewer staffed beds; and
+25 (C) Is enrolled as a provider in the Arkansas Medicaid
+26 Program.
+27
+28 23-61-1004. Administration.
+29 (a)(1) The Department of Human Services, in coordination with the
+30 State Insurance Department and other state agencies, as necessary, shall:
+31 (A) Provide healthcare coverage under this subchapter to
+32 eligible individuals;
+33 (B) Create and administer the Arkansas Health and
+34 Opportunity for Me Program by:
+35 (i) Applying for any federal waivers, Medicaid state
+36 plan amendments, or other authority necessary to implement the Arkansas
+8 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 Health and Opportunity for Me Program in a manner consistent with this
+2 subchapter; and
+3 (ii) Administering the Arkansas Health and
+4 Opportunity for Me Program as approved by the Centers for Medicare & Medicaid
+5 Services;
+6 (C)(i) Administer the economic independence initiative
+7 designed to reduce the short-term effects of the work penalty and the long-
+8 term effects of poverty on health outcomes among program participants through
+9 incentives and disincentives.
+10 (ii) The Department of Human Services shall align
+11 the economic independence initiative with other state-administered work-
+12 related programs to the extent practicable;
+13 (D) Screen, refer, and assist eligible individuals through
+14 community bridge organizations under agreements with the Department of Human
+15 Services;
+16 (E) Offer incentives to promote personal responsibility,
+17 individual health, and economic independence through individual qualified
+18 health insurance plans and community bridge organizations; and
+19 (F) Seek a waiver to reduce the period of retroactive
+20 eligibility for an eligible individual under this subchapter to thirty (30)
+21 days before the date of the application.
+22 (2) The Governor shall request the assistance and involvement of
+23 other state agencies that he or she deems necessary for the implementation of
+24 the Arkansas Health and Opportunity for Me Program.
+25 (b) Healthcare coverage under this subchapter shall be provided
+26 through enrollment in:
+27 (1) An individual qualified health insurance plan through a
+28 health insurer;
+29 (2) A risk-based provider organization;
+30 (3) An employer-sponsored health insurance coverage; or
+31 (4) The fee-for-service Arkansas Medicaid Program.
+32 (c) Annually, the Department of Human Services shall develop
+33 purchasing guidelines that:
+34 (1) Describe which individual qualified health insurance plans
+35 are suitable for purchase in the next demonstration year, including without
+36 limitation:
+9 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 (A) The level of the plan;
+2 (B) The amounts of allowable premiums;
+3 (C) Cost sharing;
+4 (D) Auto-assignment methodology; and
+5 (E) The total per-member-per-month enrollment range; and
+6 (2) Ensure that:
+7 (A) Payments to an individual qualified health insurance
+8 plan do not exceed budget neutrality limitations in each demonstration year;
+9 (B) The total payments to all of the individual qualified
+10 health insurance plans offered by the health insurers for eligible
+11 individuals combined do not exceed budget targets for the Arkansas Health and
+12 Opportunity for Me Program in each demonstration year that the Department of
+13 Human Services may achieve by:
+14 (i) Setting in advance an enrollment range to
+15 represent the minimum and a maximum total monthly number of enrollees into
+16 all individual qualified health insurance plans no later than April 30 of
+17 each demonstration year in order for the individual qualified health
+18 insurance plans to file rates for the following demonstration year;
+19 (ii) Temporarily suspending auto-assignment into the
+20 individual qualified health insurance plans at any time in a demonstration
+21 year if necessary, to remain within the enrollment range and budget targets
+22 for the demonstration year; and
+23 (iii) Developing a methodology for random auto-
+24 assignment of program participants into the individual qualified health
+25 insurance plans after a suspension period has ended;
+26 (C) Individual qualified health insurance plans meet and
+27 report quality and performance measurement targets set by the Department of
+28 Human Services; and
+29 (D) At least two (2) individual qualified health insurance
+30 plans are offered in each county in the state.
+31 (d)(1) The Department of Human Services, the State Insurance
+32 Department, and each of the individual qualified health insurance plans shall
+33 enter into a memorandum of understanding that shall specify, consistent with
+34 this subchapter, the duties and obligations of each party in the operation of
+35 the Arkansas Health and Opportunity for Me Program, including provisions
+36 necessary to effectuate the purchasing guidelines and reporting requirements,
+10 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 at least thirty (30) calendar days before the annual open enrollment period.
+2 (2) If a memorandum of understanding is not fully executed with
+3 a health insurer by January 1 of each new demonstration year, the Department
+4 of Human Services shall suspend auto-assignment of new members to the health
+5 insurers until the first day of the month after the new memorandum of
+6 understanding is fully executed.
+7 (3) The memorandum of understanding shall include financial
+8 sanctions determined appropriate by the Department of Human Services that may
+9 be applied if the Department of Human Services determines that an individual
+10 qualified health insurance plan has not met the quality and performance
+11 measurement targets or any other condition of the memorandum of
+12 understanding.
+13 (4)(A) If the Department of Human Services determines that the
+14 individual qualified health insurance plans have not met the quality and
+15 health performance targets for two (2) years, the Department of Human
+16 Services shall develop additional reforms to achieve the quality and health
+17 performance targets.
+18 (B) If legislative action is required to implement the
+19 additional reforms described in subdivision (d)(4)(A) of this section, the
+20 Department of Human Services may take the action to the Legislative Council
+21 or the Executive Subcommittee of the Legislative Council for immediate
+22 action.
+23 (e) The Department of Human Services shall:
+24 (1) Adopt premiums and cost-sharing levels for individuals
+25 enrolled in the Arkansas Health and Opportunity for Me Program, not to exceed
+26 aggregate limits under 42 C.F.R. § 447.56;
+27 (2)(A) Establish and maintain a process for premium payments,
+28 advanced cost-sharing reduction payments, and reconciliation payments to
+29 health insurers.
+30 (B) The process described in subdivision (e)(2)(A) of this
+31 section shall attribute any unpaid member liabilities as solely the financial
+32 obligation of the individual member.
+33 (C) The Department of Human Services shall not include any
+34 unpaid individual member obligation in any payment or financial
+35 reconciliation with health insurers or in a future premium rate.
+36 (D) The Department of Human Services shall establish and
+11 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 maintain a process for tracking all pharmacy rebates obtained by
+2 participating health plans from pharmaceutical companies and ensure that an
+3 amount equal to the pharmacy rebates is remitted to this state on a quarterly
+4 basis; and
+5 (3)(A) Calculate a total per-member-per-month amount for each
+6 individual qualified health insurance plan based on all payments made by the
+7 Department of Human Services on behalf of an individual enrolled in the
+8 individual qualified health insurance plan.
+9 (B)(i) The amount described in subdivision (e)(3)(A) of
+10 this section shall include premium payments, advanced cost-sharing reduction
+11 payments for services provided to covered individuals during the
+12 demonstration year, and any other payments accruing to the budget neutrality
+13 target for plan-enrolled individuals made during the demonstration year and
+14 the member months for each demonstration year.
+15 (ii) The total per-member-per-month upper limit is
+16 the budget neutrality per-member-per-month limit established in the approved
+17 demonstration for each demonstration year.
+18 (C) If the Department of Human Services calculates that
+19 the total per-member-per-month limit for an individual qualified health
+20 insurance plan for that demonstration year exceeds the budget neutrality per-
+21 member-per-month limit for that demonstration year, the Department of Human
+22 Services shall not make any additional reconciliation payments to the health
+23 insurer for that individual qualified health insurance plan.
+24 (D) If the Department of Human Services determines that
+25 the budget neutrality limit has been exceeded, the Department of Human
+26 Services shall recover the excess funds from the health insurer for that
+27 individual qualified health insurance plan.
+28 (f)(1) If the federal medical assistance percentages for the Arkansas
+29 Health and Opportunity for Me Program are reduced to below ninety percent
+30 (90%), the Department of Human Services shall present to the Centers for
+31 Medicare & Medicaid Services a plan within thirty (30) days of the reduction
+32 to terminate the Arkansas Health and Opportunity for Me Program and
+33 transition eligible individuals out of the Arkansas Health and Opportunity
+34 for Me Program within one hundred twenty (120) days of the reduction.
+35 (2) An eligible individual shall maintain coverage during the
+36 process to implement the plan to terminate the Arkansas Health and
+12 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 Opportunity for Me Program and the transition of eligible individuals out of
+2 the Arkansas Health and Opportunity for Me Program.
+3 (g)(1) A health insurer that is providing an individual qualified
+4 health insurance plan or employer health insurance coverage for an eligible
+5 individual shall submit claims and enrollment data to the Department of Human
+6 Services to facilitate reporting required under this subchapter or other
+7 state or federally required reporting or evaluation activities.
+8 (2) A health insurer may utilize existing mechanisms with
+9 supplemental enrollment information to fulfill requirements under this
+10 subchapter, including without limitation the state's all-payer claims
+11 database established under the Arkansas Healthcare Transparency Initiative
+12 Act of 2015, § 23-61-901 et seq., for claims and enrollment data submission.
+13 (3) A health insurer shall seek all available pharmacy rebates
+14 from pharmaceutical companies for products covered through qualified health
+15 plans participating in the Arkansas Health and Opportunity for Me Program.
+16 (h)(1) The Governor shall request a block grant under relevant federal
+17 law and regulations for the funding of the Arkansas Medicaid Program as soon
+18 as practical if the federal law or regulations change to allow the approval
+19 of a block grant for this purpose.
+20 (2)(A) The Governor shall request a waiver under relevant
+21 federal law and regulations for a work requirement as a condition of
+22 maintaining coverage in the Arkansas Medicaid Program as soon as practical if
+23 the federal law or regulations change to allow the approval of a waiver for
+24 this purpose.
+25 (B) An eligible individual enrolled in the Arkansas Health
+26 and Opportunity for Me Program shall:
+27 (i) Comply with any and all federal and state work
+28 requirements under the Arkansas Medicaid Program, including providing
+29 required information to demonstrate compliance; and
+30 (ii) Be exempt from the work requirement under this
+31 section if the eligible individual:
+32 (a) Volunteers twenty (20) hours or more per
+33 week as determined by the Department of Human Services;
+34 (b) Meets any combination of working and
+35 participating in a work program for a total of twenty (20) hours or more per
+36 week as determined by the Department of Human Services;
+13 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 (c) Participates and complies with the
+2 requirements of a workfare program;
+3 (d) Receives unemployment compensation and
+4 complies with work requirements that are a part of the unemployment
+5 compensation system;
+6 (e) Participates in a drug addiction or
+7 alcoholic treatment or rehabilitation program;
+8 (f) Provides care for a dependent child who:
+9 (1) Has a serious medical condition or a
+10 disability; or
+11 (2) Is under six (6) years of age; or
+12 (g) Is at least one (1) of the following:
+13 (1) Medically certified as physically or
+14 mentally unfit for employment;
+15 (2) Pregnant;
+16 (3) Under nineteen (19) years of age; or
+17 (4) Over fifty-nine (59) years of age.
+18 (C)(i) An individual who is not exempt under subdivision
+19 (h)(2)(B) of this section and who refuses to cooperate and declines to make
+20 efforts to comply with the work requirements under this section shall have
+21 coverage under the Arkansas Health and Opportunity for Me Program suspended
+22 for the remainder of the plan year.
+23 (ii) An individual who has coverage suspended under
+24 subdivision (h)(2)(C)(i) of this section may regain active coverage under the
+25 Arkansas Health and Opportunity for Me Program if he or she cooperates and
+26 demonstrates a clear intention to comply with the work requirements under
+27 this section.
+28 (iii) The Department of Human Services shall not
+29 make monthly premium payments or advanced cost-sharing reduction payments to
+30 a health insurer during a period of suspended coverage of the individual
+31 under this subdivision (h)(2)(C).
+32
+33 23-61-1005. Requirements for eligible individuals.
+34 (a) An eligible individual is responsible for all applicable cost-
+35 sharing and premium payment requirements as determined by the Department of
+36 Human Services.
+14 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 (b) An eligible individual may participate in a health improvement
+2 initiative, as developed and implemented by either the eligible individual's
+3 individual qualified health insurance plan or the department.
+4 (c)(1)(A) An eligible individual who is determined by the department
+5 to meet the eligibility criteria for a risk-based provider organization due
+6 to serious mental illness or substance use disorder shall be enrolled in a
+7 risk-based provider organization under criteria established by the
+8 department.
+9 (B) An eligible individual who is enrolled in a risk-based
+10 provider organization is exempt from the requirements of subsections (a) and
+11 (b) of this section.
+12 (2)(A) An eligible individual who is determined by the
+13 department to be medically frail shall receive healthcare coverage through
+14 the fee-for-service Arkansas Medicaid Program.
+15 (B) An eligible individual who is enrolled in the fee-for-
+16 service Arkansas Medicaid Program is exempt from the requirements of
+17 subsection (a) of this section.
+18 (d) An eligible individual shall receive notice that:
+19 (1) The Arkansas Health and Opportunity for Me Program is not a
+20 perpetual federal or state right or a guaranteed entitlement;
+21 (2) The Arkansas Health and Opportunity for Me Program is
+22 subject to cancellation upon appropriate notice;
+23 (3) Enrollment in an individual qualified health insurance plan
+24 is not a right; and
+25 (4) If the individual chooses not to participate or fails to
+26 meet participation goals in the economic independence initiative, the
+27 individual may lose incentives provided through enrollment in an individual
+28 qualified health insurance plan or be unenrolled from the individual
+29 qualified health insurance plan after notification by the department.
+30
+31 23-61-1006. Requirements for program participants.
+32 (a) The economic independence initiative applies to all program
+33 participants in accordance with the implementation schedule of the Department
+34 of Human Services.
+35 (b) Incentives established by the department for participation in the
+36 economic independence initiative and the health improvement initiative may
+15 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 include, without limitation, the waiver of premium payments and cost-sharing
+2 requirements as determined by the department for participation in one (1) or
+3 more initiatives.
+4 (c) Failure by a program participant to meet the cost-sharing and
+5 premium payment requirement under § 23-61-1005(a) may result in the accrual
+6 of a personal debt to the health insurer or provider.
+7 (d)(1)(A) Failure by the program participant to meet the initiative
+8 participation requirements of subsection (b) of this section may result in:
+9 (i) Being unenrolled from the individual qualified
+10 health insurance plan; or
+11 (ii) The loss of incentives, as defined by the
+12 department.
+13 (B) However, an individual who is unenrolled shall not
+14 lose Medicaid healthcare coverage based solely on disenrollment from the
+15 individual qualified health insurance plan.
+16 (2) The department shall develop and notify program participants
+17 of the criteria for restoring eligibility for incentive benefits that were
+18 removed as a result of the program participants' failure to meet the
+19 initiative participation requirements of subsection (b) of this section.
+20 (3)(A) A program participant who also meets the criteria of a
+21 community bridge organization target population may qualify for additional
+22 incentives by successfully completing the economic independence initiative
+23 provided through a community bridge organization.
+24 (B) If successfully completing the initiative results in
+25 an increase in the program participant's income that exceeds the program's
+26 financial eligibility limits, a program participant may receive, for a
+27 specified period of time, financial assistance to pay:
+28 (i) The individual's share of employer-sponsored
+29 health insurance coverage not to exceed a limit determined by the department;
+30 or
+31 (ii) A share of the individual's cost-sharing
+32 obligation, as determined by the department, if the individual enrolls in a
+33 health insurance benefit plan offered through the Arkansas Health Insurance
+34 Marketplace.
+35
+36 23-61-1007. Insurance standards for individual qualified health
+16 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 insurance plans.
+2 (a) Insurance coverage for a member enrolled in an individual
+3 qualified health insurance plan shall be obtained, at a minimum, through
+4 silver-level metallic plans as provided in 42 U.S.C. § 18022(d) and 42 U.S.C.
+5 § 18071, as they existed on January 1, 2025, that restrict out-of-pocket
+6 costs to amounts that do not exceed applicable out-of-pocket cost
+7 limitations.
+8 (b) As provided under § 23-61-1004(e)(2), health insurers shall track
+9 the applicable premium payments and cost sharing collected from members to
+10 ensure that the total amount of an individual's payments for premiums and
+11 cost sharing does not exceed the aggregate cap imposed by 42 C.F.R. § 447.56.
+12 (c) All health benefit plans purchased by the Department of Human
+13 Services shall:
+14 (1) Conform to the requirements of this section and applicable
+15 insurance rules;
+16 (2) Be certified by the State Insurance Department;
+17 (3)(A) Maintain a medical-loss ratio of at least eighty-five
+18 percent (85%) for an individual qualified health insurance plan as permitted
+19 under 45 C.F.R. § 158.211, as it existed on January 1, 2025, or rebate the
+20 difference between the health insurer's actual medical-loss ratio and eighty-
+21 five percent (85%) to the Department of Human Services for members.
+22 (B) However, the Department of Human Services may approve
+23 up to one percent (1%) of revenues as community investments and as benefit
+24 expenses in calculating the medical-loss ratio of a plan in accordance with
+25 45 C.F.R. § 158.150;
+26 (4) Develop:
+27 (A) An annual quality assessment and performance
+28 improvement strategic plan to be approved by the Department of Human Services
+29 that aligns with federal quality improvement initiatives and quality and
+30 reporting requirements of the Department of Human Services; and
+31 (B) Targeted initiatives based on requirements established
+32 by the Department of Human Services in consultation with the Department of
+33 Health; and
+34 (5) Make reports to the Department of Human Services regarding
+35 quality and performance metrics in a manner and frequency established by a
+36 memorandum of understanding.
+17 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 (d) A health insurer offering individual qualified health insurance
+2 plans for members shall participate in the Arkansas Patient-Centered Medical
+3 Home Program, including:
+4 (1) Attributing enrollees in individual qualified health
+5 insurance plans, including members, to a primary care physician;
+6 (2) Providing financial support to patient-centered medical
+7 homes to meet practice transformation milestones; and
+8 (3) Supplying clinical performance data to patient-centered
+9 medical homes, including data to enable patient-centered medical homes to
+10 assess the relative cost and quality of healthcare providers to whom patient-
+11 centered medical homes refer patients.
+12 (e)(1) Each individual qualified health insurance plan shall provide
+13 for a health improvement initiative, subject to the review and approval of
+14 the Department of Human Services, to provide incentives to its enrolled
+15 members to participate in one (1) or more health improvement initiatives as
+16 defined in § 23-61-1003(9).
+17 (2)(A) The Department of Human Services shall work with health
+18 insurers offering individual qualified health insurance plans to ensure the
+19 economic independence initiative offered by the health insurer includes a
+20 robust outreach and communications effort which targets specific health,
+21 education, training, employment, and other opportunities appropriate for its
+22 enrolled members.
+23 (B) The outreach and communications effort shall recognize
+24 that enrolled members receive information from multiple channels, including
+25 without limitation:
+26 (i) Community service organizations;
+27 (ii) Local community outreach partners;
+28 (iii) Email;
+29 (iv) Radio;
+30 (v) Religious organizations;
+31 (vi) Social media;
+32 (vii) Television;
+33 (viii) Text message; and
+34 (ix) Traditional methods such as newspaper or mail.
+35 (f) On or before January 1, 2022, the State Insurance Department and
+36 the Department of Human Services may implement through certification
+18 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 requirements or rule, or both, the applicable provisions of this section.
+2
+3 23-61-1008. [Expired.]
+4
+5 23-61-1009. Sunset.
+6 This subchapter expires December 31, 2031.
+7
+8 23-61-1010. Community bridge organizations.
+9 (a) The Department of Human Services shall develop requirements and
+10 qualifications for community bridge organizations to provide assistance to
+11 one (1) or more of the following target populations:
+12 (1) Individuals who become pregnant with a high-risk pregnancy
+13 and the child, throughout the pregnancy and up to twenty-four (24) months
+14 after birth;
+15 (2) Individuals in rural areas of the state in need of treatment
+16 for serious mental illness or substance use disorder;
+17 (3) Individuals who are young adults most at risk of poor health
+18 due to long-term poverty and who meet criteria established by the Department
+19 of Human Services, including without limitation the following:
+20 (A) An individual between nineteen (19) and twenty-four
+21 (24) years of age who has been previously placed under the supervision of
+22 the:
+23 (i) Division of Youth Services; or
+24 (ii) Department of Corrections;
+25 (B) An individual between nineteen (19) and twenty-seven
+26 (27) years of age who has been previously placed under the supervision of the
+27 Division of Children and Family Services; or
+28 (C) An individual between nineteen (19) and thirty (30)
+29 years of age who is a veteran; and
+30 (4) Any other target populations identified by the Department of
+31 Human Services.
+32 (b)(1) Each community bridge organization shall be administered by a
+33 hospital under conditions established by the Department of Human Services.
+34 (2) A hospital is eligible to serve eligible individuals under
+35 subdivision (a)(1) of this section if the hospital:
+36 (A) Is a birthing hospital;
+19 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 (B) Provides or contracts with a qualified entity for the
+2 provision of a federally recognized evidence-based home visitation model to a
+3 woman during pregnancy and to the woman and child for a period of up to
+4 twenty-four (24) months after birth; and
+5 (C) Meets any additional criteria established by the
+6 Department of Human Services.
+7 (3)(A) A hospital is eligible to serve eligible individuals
+8 under subdivision (a)(2) of this section if the hospital:
+9 (i) Is a small rural hospital;
+10 (ii) Screens all Arkansans who seek services at the
+11 hospital for health-related social needs;
+12 (iii) Refers Arkansans identified as having health-
+13 related social needs for social services available in the community;
+14 (iv) Employs local qualified staff to assist
+15 eligible individuals in need of treatment for serious mental illness or
+16 substance use disorder in accessing medical treatment from healthcare
+17 professionals and supports to meet health-related social needs;
+18 (v) Enrolls with the Arkansas Medicaid Program as an
+19 acute crisis unit provider; and
+20 (vi) Meets any additional criteria established by
+21 the Department of Human Services.
+22 (B) The hospital may use funding available through the
+23 Department of Human Services to improve the hospital's ability to deliver
+24 care through coordination with other healthcare professionals and with the
+25 local emergency response system that may include training of personnel and
+26 improvements in equipment to support the delivery of medical services through
+27 telemedicine.
+28 (4) A hospital is eligible to serve eligible individuals under
+29 subdivision (a)(3) of this section if the hospital:
+30 (A) Is an acute care hospital;
+31 (B) Administers or contracts for the administration of
+32 programs using proven models, as defined by the Department of Human Services,
+33 to provide employment, training, education, or other social supports; and
+34 (C) Meets any additional criteria established by the
+35 Department of Human Services.
+36 (c) An individual is not required or entitled to enroll in a community
+20 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 bridge organization as a condition of Medicaid eligibility.
+2 (d) A hospital is not:
+3 (1) Required to apply to become a community bridge organization;
+4 or
+5 (2) Entitled to be selected as a community bridge organization.
+6
+7 23-61-1011. Health and Economic Outcomes Accountability Oversight
+8 Advisory Panel.
+9 (a) There is created the Health and Economic Outcomes Accountability
+10 Oversight Advisory Panel.
+11 (b) The advisory panel shall be composed of the following members:
+12 (1) The following members of the General Assembly:
+13 (A) The Chair of the Senate Committee on Public Health,
+14 Welfare, and Labor;
+15 (B) The Chair of the House Committee on Public Health,
+16 Welfare, and Labor;
+17 (C) The Chair of the Senate Committee on Education;
+18 (D) The Chair of the House Committee on Education;
+19 (E) The Chair of the Senate Committee on Insurance and
+20 Commerce;
+21 (F) The Chair of the House Committee on Insurance and
+22 Commerce;
+23 (G) An at-large member of the Senate appointed by the
+24 President Pro Tempore of the Senate;
+25 (H) An at-large member of the House of Representatives
+26 appointed by the Speaker of the House of Representatives;
+27 (I) An at-large member of the Senate appointed by the
+28 minority leader of the Senate; and
+29 (J) An at-large member of the House of Representatives
+30 appointed by the minority leader of the House of Representatives;
+31 (2) The Secretary of the Department of Human Services;
+32 (3) The Arkansas Surgeon General;
+33 (4) The Insurance Commissioner;
+34 (5) The heads of the following executive branch agencies or
+35 their designees:
+36 (A) Department of Health;
+21 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 (B) Department of Education;
+2 (C) Department of Corrections;
+3 (D) Department of Commerce; and
+4 (E) Department of Finance and Administration;
+5 (6) The Executive Director of the Arkansas Minority Health
+6 Commission; and
+7 (7)(A) Three (3) community members who represent health,
+8 business, or education and who have demonstrated a commitment to improving
+9 the health and welfare of Arkansans, appointed as follows:
+10 (i) One (1) member shall be appointed by and serve
+11 at the will of the Governor;
+12 (ii) One (1) member shall be appointed by and serve
+13 at the will of the President Pro Tempore of the Senate; and
+14 (iii) One (1) member shall be appointed by and serve
+15 at the will of the Speaker of the House of Representatives.
+16 (B) Members serving under subdivision (b)(7)(A) of this
+17 section may receive mileage reimbursement.
+18 (c)(1) The Secretary of the Department of Human Services and one (1)
+19 legislative member shall serve as the cochairs of the Health and Economic
+20 Outcomes Accountability Oversight Advisory Panel and shall convene meetings
+21 quarterly of the advisory panel.
+22 (2) The legislative member who serves as the cochair shall be
+23 selected by majority vote of all legislative members serving on the advisory
+24 panel.
+25 (d)(1) The advisory panel shall review, make nonbinding
+26 recommendations, and provide advice concerning the proposed quality
+27 performance targets presented by the Department of Human Services for each
+28 participating individual qualified health insurance plan.
+29 (2) The advisory panel shall deliver all nonbinding
+30 recommendations to the Secretary of the Department of Human Services.
+31 (3)(A) The Secretary of the Department of Human Services, in
+32 consultation with the State Medicaid Director, shall determine all quality
+33 performance targets for each participating individual qualified health
+34 insurance plan.
+35 (B) The Secretary of the Department of Human Services may
+36 consider the nonbinding recommendations of the advisory panel when
+22 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 determining quality performance targets for each participating individual
+2 qualified health insurance plan.
+3 (e) The advisory panel shall review:
+4 (1) The annual quality assessment and performance improvement
+5 strategic plan for each participating individual qualified health insurance
+6 plan;
+7 (2) Financial performance of the Arkansas Health and Opportunity
+8 for Me Program against the budget neutrality targets in each demonstration
+9 year;
+10 (3) Quarterly reports prepared by the Department of Human
+11 Services, in consultation with the Department of Commerce, on progress
+12 towards meeting economic independence outcomes and health improvement
+13 outcomes, including without limitation:
+14 (A) Community bridge organization outcomes;
+15 (B) Individual qualified health insurance plan health
+16 improvement outcomes;
+17 (C) Economic independence initiative outcomes; and
+18 (D) Any sanctions or penalties assessed on participating
+19 individual qualified health insurance plans;
+20 (4) Quarterly reports prepared by the Department of Human
+21 Services on the Arkansas Health and Opportunity for Me Program, including
+22 without limitation:
+23 (A) Eligibility and enrollment;
+24 (B) Utilization;
+25 (C) Premium and cost-sharing reduction costs; and
+26 (D) Health insurer participation and competition; and
+27 (5) Any other topics as requested by the Secretary of the
+28 Department of Human Services.
+29 (f)(1) The advisory panel may furnish advice, gather information, make
+30 recommendations, and publish reports.
+31 (2) However, the advisory panel shall not administer any portion
+32 of the Arkansas Health and Opportunity for Me Program or set policy.
+33 (g) The Department of Human Services shall provide administrative
+34 support necessary for the advisory panel to perform its duties.
+35 (h) The Department of Human Services shall produce and submit a
+36 quarterly report incorporating the advisory panel's recommendations to the
+23 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 President Pro Tempore of the Senate, the Speaker of the House of
+2 Representatives, and the public on the progress in health and economic
+3 improvement resulting from the Arkansas Health and Opportunity for Me
+4 Program, including without limitation:
+5 (1) Eligibility and enrollment;
+6 (2) Participation in and the impact of the economic independence
+7 initiative and the health improvement initiative of the eligible individuals,
+8 health insurers, and community bridge organizations;
+9 (3) Utilization of medical services;
+10 (4) Premium and cost-sharing reduction costs; and
+11 (5) Health insurer participation and completion.
+12
+13 23-61-1012. Rules.
+14 The Department of Human Services shall adopt rules necessary to
+15 implement this subchapter.
+16
+17 SECTION 6. Arkansas Code § 26-57-604(a)(1)(B)(ii), concerning the
+18 allowance of a credit to be applied against the insurance premium tax, is
+19 amended to read as follows:
+20 (ii) However, the credit shall not be applied as an
+21 offset against the premium tax on collections resulting from an eligible
+22 individual insured under the Arkansas Health and Opportunity for Me Act of
+23 2021, § 23-61-1001 et seq., the Arkansas Health Insurance Marketplace Act, §
+24 23-61-801 et seq., or individual qualified health insurance plans, including
+25 without limitation stand-alone dental plans, issued through the health
+26 insurance marketplace as defined by § 23-61-1003.
+27
+28 SECTION 7. Arkansas Code § 26-57-610(b)(2), concerning the disposition
+29 of the insurance premium tax, is amended to read as follows:
+30 (2) The taxes based on premiums collected under the Arkansas
+31 Health and Opportunity for Me Act of 2021, § 23-61-1001 et seq., the Arkansas
+32 Health Insurance Marketplace Act, § 23-61-801 et seq., or individual
+33 qualified health insurance plans, including without limitation stand-alone
+34 dental plans, issued through the health insurance marketplace as defined by §
+35 23-61-1003 shall be:
+36 (A) At the time of deposit, separately Separately
+24 11/18/2026 12:39:04 PM JMB103
+
+SB9
+1 certified by the commissioner to the Treasurer of State at the time of
+2 deposit for classification and distribution under this section; and
+3 (B) Transferred to the Arkansas Health and Opportunity for
+4 Me Program Trust Fund and used as required by the Arkansas Health and
+5 Opportunity for Me Program Trust Fund;
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+25 11/18/2026 12:39:04 PM JMB103
