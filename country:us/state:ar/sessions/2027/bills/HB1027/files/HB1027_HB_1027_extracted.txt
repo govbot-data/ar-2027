@@ -1,0 +1,169 @@
+Title: 
+Official Title: 
+Source: versions - HB 1027
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1027
+4
+5 By: Representative Cozart
+6 By: Senator Hill
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO AMEND THE LAW CONCERNING STATE-MANDATED
+10 MINIMUM MOTOR VEHICLE LIABILITY INSURANCE COVERAGE
+11 REQUIREMENTS; TO RAISE THE MINIMUM LIMITS OF PROOF OF
+12 FINANCIAL RESPONSIBILITY TO OPERATE A MOTOR VEHICLE;
+13 TO RAISE THE MINIMUM LIMITS FOR MOTOR VEHICLE
+14 LIABILITY INSURANCE; AND FOR OTHER PURPOSES.
+15
+16
+Subtitle
+17
+18 TO AMEND THE LAW CONCERNING STATE-
+19 MANDATED MINIMUM MOTOR VEHICLE LIABILITY
+20 INSURANCE COVERAGE REQUIREMENTS.
+21
+22
+23 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+24
+25 SECTION 1. Arkansas Code § 27-19-603(a)(1), concerning the amount of
+26 security required to be deposited, is amended to read as follows:
+27 (a)(1) Within thirty (30) days after an accident has occurred, and
+28 provided the accident has been reported to the Office of Driver Services
+29 within thirty (30) days, the Office of Driver Services shall determine the
+30 amount of security which shall be deposited to satisfy any judgment for
+31 damages resulting from the accident as may be recovered against each driver
+32 or owner based on an amount equal to the minimum limits specified in § 27-19-
+33 605. The amount of security required to be deposited shall be:
+34 (A) If the accident resulted in bodily injury or death to
+35 one (1) person, twenty-five thousand dollars ($25,000) fifty thousand dollars
+36 ($50,000);
+*ANS160*
+12/14/2026 3:37:42 PM ANS160
+
+HB1027
+1 (B) If the accident resulted in bodily injury or death to
+2 two (2) or more persons in any one (1) accident, fifty thousand dollars
+3 ($50,000);
+4 (C) If the accident resulted in the injury to or the
+5 destruction of property of others in any one (1) accident, twenty-five
+6 thousand dollars ($25,000) fifty thousand dollars ($50,000); or
+7 (D) If the accident resulted in both bodily injury or
+8 death and in the destruction of property, a combination of the amounts
+9 specified in subdivisions (a)(1)(A)-(C) of this section.
+10
+11 SECTION 2. Arkansas Code § 27-19-605(a), concerning the amount of bond
+12 required, is amended to read as follows:
+13 (a) A policy or bond shall not be effective under § 27-19-604 unless
+14 issued by an insurance company or surety company authorized or eligible to do
+15 business in this state except as provided in subsection (b) of this section,
+16 nor unless the policy or bond is subject, if the accident resulted in bodily
+17 injury or death, to a limit, exclusive of interest and costs, of not less
+18 than twenty-five thousand dollars ($25,000) fifty thousand dollars ($50,000)
+19 because of bodily injury or death of one (1) person in any one (1) accident
+20 and subject to said limit for one (1) person, to a limit of not less than
+21 fifty thousand dollars ($50,000) because of bodily injury or death of two (2)
+22 or more persons in any one (1) accident, and if the accident has resulted in
+23 injury to or destruction of property, to a limit of not less than twenty-five
+24 thousand dollars ($25,000) fifty thousand dollars ($50,000) because of injury
+25 to or destruction of property of others in any one (1) accident.
+26
+27 SECTION 3. Arkansas Code § 27-19-701(2), concerning the definition of
+28 "proof of financial responsibility for the future", is amended to read as
+29 follows:
+30 (2)(A) "Proof of financial responsibility for the future" means
+31 proof of ability to respond in damages for liability, on account of accidents
+32 occurring subsequently to the effective date of the proof, arising out of the
+33 ownership, maintenance, or use of a vehicle of a type subject to registration
+34 under the laws of this state, in the amount of twenty-five thousand dollars
+35 ($25,000) fifty thousand dollars ($50,000) because of bodily injury to or
+36 death of one (1) person in any one (1) accident, and subject to the limit for
+2 12/14/2026 3:37:42 PM ANS160
+
+HB1027
+1 one (1) person, in the amount of fifty thousand dollars ($50,000) because of
+2 bodily injury to or death of two (2) or more persons in any one (1) accident,
+3 and in the amount of twenty-five thousand dollars ($25,000) fifty thousand
+4 dollars ($50,000) because of injury to or destruction of property of others
+5 in any one (1) accident.
+6
+7 SECTION 4. Arkansas Code § 27-19-709(a), concerning the satisfaction
+8 of judgments, is amended to read as follows:
+9 (a) Judgments shall, for the purpose of this chapter only, be deemed
+10 satisfied when:
+11 (1) Twenty-five thousand dollars ($25,000) Fifty thousand
+12 dollars ($50,000) has been credited upon any judgment or judgments rendered
+13 in excess of that amount because of bodily injury to or death of one (1)
+14 person as the result of any one (1) accident;
+15 (2) Subject to a limit of twenty-five thousand dollars ($25,000)
+16 because of bodily injury to or death of one (1) person, the sum of fifty
+17 thousand dollars ($50,000) has been credited upon any judgment or judgments
+18 rendered in excess of that amount because of bodily injury to or death of two
+19 (2) or more persons as the result of any one (1) accident; or
+20 (3) Twenty-five thousand dollars ($25,000) Fifty thousand
+21 dollars ($50,000) has been credited upon any judgment or judgments rendered
+22 in excess of that amount because of injury to or destruction of property of
+23 others as a result of any one (1) accident.
+24
+25 SECTION 5. Arkansas Code § 27-19-713(b), concerning the requirements
+26 for a motor vehicle owner's policy of liability insurance, is amended to read
+27 as follows:
+28 (b) Owner's Policy. The owner's policy of liability insurance shall:
+29 (1) Designate by explicit description or by appropriate
+30 reference all vehicles with respect to which coverage is to be granted; and
+31 (2) Insure the person named therein and any other person, as
+32 insured, using any vehicle or vehicles with the express or implied permission
+33 of the named insured, against loss from the liability imposed by law for
+34 damages arising out of the ownership, maintenance, or use of the vehicle or
+35 vehicles within the United States or Canada, subject to limits exclusive of
+36 interest and costs, with respect to each vehicle, as follows: twenty-five
+3 12/14/2026 3:37:42 PM ANS160
+
+HB1027
+1 thousand dollars ($25,000) fifty thousand dollars ($50,000) because of bodily
+2 injury to or death of one (1) person in any one (1) accident and, subject to
+3 said limit for one (1) person; fifty thousand dollars ($50,000) because of
+4 bodily injury to or death of two (2) or more persons in any one (1) accident;
+5 and twenty-five thousand dollars ($25,000) fifty thousand dollars ($50,000)
+6 because of injury to or destruction of property of others in any one (1)
+7 accident.
+8
+9 SECTION 6. Arkansas Code § 27-22-104(b), concerning minimum coverage
+10 amounts of motor vehicle insurance required, is amended to read as follows:
+11 (b) The policy shall provide at a minimum the following coverage:
+12 (1) Not less than twenty-five thousand dollars ($25,000) fifty
+13 thousand dollars ($50,000) for bodily injury or death of one (1) person in
+14 any one (1) accident;
+15 (2) Not less than fifty thousand dollars ($50,000) for bodily
+16 injury or death of two (2) or more persons in any one (1) accident; and
+17 (3) If the accident results in damage to or destruction of
+18 property, not less than twenty-five thousand dollars ($25,000) fifty thousand
+19 dollars ($50,000) for the damage to or destruction of property of others in
+20 any one (1) accident.
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+4 12/14/2026 3:37:42 PM ANS160

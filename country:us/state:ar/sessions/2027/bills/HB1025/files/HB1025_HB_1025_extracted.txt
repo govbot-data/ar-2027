@@ -1,0 +1,1027 @@
+Title: 
+Official Title: 
+Source: versions - HB 1025
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1025
+4
+5 By: Representatives Vaught, Painter
+6 By: Senator Hill
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO TRANSFER THE PRACTICE AND REGULATION OF
+10 VETERINARY MEDICINE TO THE ARKANSAS VETERINARY
+11 MEDICAL EXAMINING COMMITTEE; TO ESTABLISH THE
+12 ARKANSAS VETERINARY MEDICAL EXAMINING COMMITTEE; TO
+13 CLARIFY TELETRIAGE IN VETERINARY MEDICINE; TO MODIFY
+14 THE COMPLAINT PROCESS RELATED TO VETERINARY MEDICINE;
+15 TO REQUIRE THE ARKANSAS VETERINARY MEDICAL EXAMINING
+16 COMMITTEE TO REVIEW AND APPROVE COLLABORATIVE
+17 PRACTICE AGREEMENTS; TO UPDATE TERMINOLOGY RELATING
+18 TO VETERINARY MEDICINE; TO DECLARE AN EMERGENCY; AND
+19 FOR OTHER PURPOSES.
+20
+21
+Subtitle
+22
+23 TO TRANSFER THE PRACTICE AND REGULATION
+24 OF VETERINARY MEDICINE TO THE ARKANSAS
+25 VETERINARY MEDICAL EXAMINING COMMITTEE;
+26 TO MAKE CHANGES TO THE ARKANSAS
+27 VETERINARY MEDICAL PRACTICE ACT; AND TO
+28 DECLARE AN EMERGENCY.
+29
+30 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+31
+32 SECTION 1. DO NOT CODIFY. Transfer of the powers and duties related
+33 to the practice and regulation of veterinary medicine from the Arkansas Board
+34 of Animal Health to the Arkansas Veterinary Medical Examining Committee.
+35 (a) The powers and duties relating to the practice and regulation of
+36 veterinary medicine under the Arkansas Veterinary Medical Practice Act, § 17-
+*JMB055*
+12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 101-101 et seq., shall be transferred by a departmental transfer from the
+2 Arkansas Board of Animal Health to the Arkansas Veterinary Medical Examining
+3 Committee on July 1, 2027.
+4 (b) The statutory authority, powers, duties, functions, records,
+5 personnel, property, contracts, and unexpended balances of appropriations,
+6 allocations, or other funds of the board relating to the practice and
+7 regulation of veterinary medicine are transferred to the committee on July 1,
+8 2027.
+9 (c)(1) The transfer does not affect the orders, rules, regulations,
+10 directives, or standards made or promulgated by the board before the
+11 effective date of this act.
+12 (2) The orders, rules, regulations, directives, or standards
+13 under subdivision (c)(1) of this section shall continue with full force and
+14 effect until amended or repealed under authority given by law.
+15 (d) The board shall grant access to and provide all information
+16 requested by the committee to accomplish the transfer of the powers and
+17 duties relating to the practice and regulation of veterinary medicine.
+18 (e) The transfer does not affect the powers and duties of the board
+19 related to livestock and poultry matters.
+20
+21 SECTION 2. Arkansas Code Title 2, Chapter 33, Subchapter 1, is amended
+22 to add an additional section to read as follows:
+23 2-33-108. Arkansas Veterinary Medical Examining Committee.
+24 (a)(1) There is created the Arkansas Veterinary Medical Examining
+25 Committee within the Department of Agriculture.
+26 (2) The committee shall report to the Secretary of the
+27 Department of Agriculture.
+28 (b) The committee shall consist of eight (8) members who are
+29 practicing licensed veterinarians with primary practices in this state
+30 appointed as follows:
+31 (1)(A) Three (3) members appointed by the Governor.
+32 (B) One (1) of the three (3) members appointed by the
+33 Governor shall be a veterinarian who practices with mixed animals as defined
+34 in § 17-101-102;
+35 (2)(A) Two (2) members appointed by the President Pro Tempore of
+36 the Senate.
+2 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 (B) One (1) of the two (2) members appointed by the
+2 President Pro Tempore of the Senate shall be a veterinarian who practices
+3 with mixed animals as defined in § 17-101-102;
+4 (3)(A) Two (2) members appointed by the Speaker of the House of
+5 Representatives.
+6 (B) One (1) of the two (2) members appointed by the
+7 Speaker of the House of Representatives shall be a veterinarian who practices
+8 with mixed animals as defined in § 17-101-102; and
+9 (4) The State Veterinarian serving as a non-voting member.
+10 (c)(1) Members appointed after the initial appointments shall serve
+11 five-year terms.
+12 (2)(A) A member shall not be appointed to serve for more than
+13 two (2) consecutive full terms.
+14 (B) A term of a member that is less than five (5) years
+15 shall not be considered a full term.
+16 (d) Vacancies on the committee shall be filled in the same manner as
+17 the original appointment within thirty (30) days of the vacancy.
+18 (e)(1) The committee shall annually select by majority vote one (1) of
+19 its members to service as chair.
+20 (2) The committee shall hold regular meetings at least quarterly
+21 and shall have the power to call and hold special meetings at such times and
+22 places as it deems necessary.
+23 (f) A majority of the committee shall be a quorum for the transaction
+24 of any business.
+25 (g)(1) Members of the committee shall receive no pay for their
+26 services.
+27 (2) Members of the committee may receive expense reimbursement
+28 and stipends in accordance with § 25-16-901 et seq.
+29 (h) The Governor may remove any member of the committee for
+30 misconduct, incompetency, or neglect of duty, or for any malfeasance while
+31 serving on the committee.
+32 (i) The Arkansas Board of Animal Health and the Department of
+33 Agriculture shall provide staff for the committee.
+34
+35 SECTION 3. Arkansas Code § 2-40-801(1), concerning the definition of
+36 "accredited veterinarian" relating to equine infectious anemia, is amended to
+3 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 read as follows:
+2 (1) “Accredited veterinarian” means a veterinarian licensed by
+3 the Arkansas Board of Animal Health Arkansas Veterinary Medical Examining
+4 Committee and approved by the United States Animal and Plant Health
+5 Inspection Service to perform functions required for state or cooperative
+6 state and federal animal disease control and eradication programs;
+7
+8 SECTION 4. Arkansas Code § 17-101-102(10), concerning the definition
+9 of "licensed veterinarian" within the Arkansas Veterinary Medical Practice
+10 Act, is amended to read as follows:
+11 (10) “Licensed veterinarian” means a person who is validly and
+12 currently licensed to practice veterinary medicine in this state as a general
+13 practitioner or in a specialty area as the Arkansas Board of Animal Health
+14 Arkansas Veterinary Medical Examining Committee may by rule provide;
+15
+16 SECTION 5. Arkansas Code § 17-101-102(14), concerning the definition
+17 of "specialized veterinary technology" within the Arkansas Veterinary Medical
+18 Practice Act, is amended to read as follows:
+19 (14) “Specialized veterinary technology” means the performance
+20 of all aspects of medical care, services, diagnosis, prognosis, and the
+21 administration of appliances and prescribed drugs, medications, and treatment
+22 of an animal patient within their scope of practice and under the direct
+23 supervision, indirect supervision, or immediate supervision of a
+24 collaborating veterinarian;
+25
+26 SECTION 6. Arkansas Code § 17-101-102(22)(B), concerning the
+27 definition of "veterinary technology" within the Arkansas Veterinary Medical
+28 Practice Act, is amended to read as follows:
+29 (B) “Veterinary technology” does not include diagnosis,
+30 prognosis, surgery, or the prescription of appliances, drugs, medications, or
+31 treatment unless otherwise determined by the Arkansas Board of Animal Health
+32 committee.
+33
+34 SECTION 7. Arkansas Code § 17-101-102(23), concerning the definition
+35 of "veterinary telemedicine" within the Arkansas Veterinary Medical Practice
+36 Act, is amended to read as follows:
+4 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 (23)(A) “Veterinary telemedicine” means the practice of
+2 veterinary medicine in which the animal patient care, treatment, and services
+3 are provided by electronic communication, including telephone and audiovisual
+4 technology, consistent with the veterinarian's professional judgment, whose
+5 primary practice is within the continental United States.
+6 (B) “Veterinary telemedicine” includes providing:
+7 (i) Health information, opinion, guidance, or
+8 recommendation that is not specific to a particular animal; or
+9 (ii) A timely assessment and decision as to whether
+10 to immediately refer an animal patient to a veterinarian for emergency or
+11 urgent care.
+12
+13 SECTION 8. Arkansas Code § 17-101-102, concerning definitions used
+14 under the Arkansas Veterinary Medical Practice Act, is amended to add
+15 additional subdivisions to read as follows:
+16 (24) "Mixed animal" means small animals and large animals;
+17 (25) "Teeth floater" means an individual practitioner who is
+18 engaged in equine teeth floating and licensed under this chapter; and
+19 (26) "Teletriage" means the safe, appropriate, and timely
+20 assessment and management of animal patients via electronic consultation with
+21 the animal's owners by a veterinarian, veterinary technician, veterinary
+22 technologist, or veterinary technician specialist.
+23
+24 SECTION 9. Arkansas Code § 17-101-104 is amended to read as follows:
+25 17-101-104. Veterinary telemedicine standards — Teletriage.
+26 (a) Only a licensed veterinarian whose primary practice is within the
+27 continental United States shall provide veterinary telemedicine to an animal
+28 patient located in this state.
+29 (b) In an emergency or urgent situation, a licensed veterinarian may
+30 provide veterinary telemedicine without previously establishing a
+31 veterinarian-client-patient relationship if the licensed veterinarian
+32 establishes a veterinarian-client-patient relationship within:
+33 (1) Seven (7) calendar days after providing the veterinary
+34 telemedicine services for a small animal; or
+35 (2) Twenty-one (21) calendar days after providing the veterinary
+36 telemedicine services for a large animal.
+5 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 (c)(1) In assessing an animal patient's condition electronically
+2 through teletriage, the veterinarian, veterinary technician, veterinary
+3 technologist, or veterinary technician specialist shall determine the urgency
+4 and the need for immediate referral to another veterinarian based on the
+5 report of history and clinical signs including visual information if
+6 applicable.
+7 (2) A diagnosis shall not be rendered through teletriage.
+8
+9 SECTION 10. Arkansas Code § 17-101-203 is amended to read as follows:
+10 17-101-203. Powers and duties.
+11 The Arkansas Board of Animal Health Arkansas Veterinary Medical
+12 Examining Committee shall have the power to:
+13 (1) Examine and determine the qualifications and fitness of
+14 applicants for a license to practice general veterinary medicine or any
+15 specialty area thereof, and the certification of veterinary technicians in
+16 Arkansas, and issue, renew, deny, suspend, or revoke licenses or
+17 certificates, or otherwise discipline veterinarians or veterinary
+18 technicians;
+19 (2) Subpoena witnesses and take testimony bearing on the records
+20 of applicants for permits or for licenses to practice veterinary medicine in
+21 the State of Arkansas;
+22 (3) Establish annually a schedule of license and permit fees
+23 based on the board's committee's financial requirements for the ensuing year;
+24 (4) Conduct investigations into matters brought before the board
+25 committee and proceed on the board's committee's own motion to a hearing or
+26 other disciplinary action;
+27 (5)(A) Promulgate and enforce rules necessary to establish
+28 recognized standards for the practice of veterinary medicine and to carry out
+29 the provisions of this chapter.
+30 (B) The board committee shall make available to interested
+31 members of the public copies of this chapter and all rules promulgated by the
+32 board committee;
+33 (6) Examine and evaluate qualifications of education, skill, and
+34 experience for certification of a person as a veterinary technician and for
+35 annual registration of employment;
+36 (7) Regulate all veterinarians in a corporate practice and
+6 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 prevent corporate or noncorporate holdings from being sold to, directed by,
+2 or controlled by a nonveterinarian;
+3 (8)(A) Hold hearings on all matters properly brought before the
+4 board committee and, in connection thereto, administer oaths, receive
+5 evidence, make the necessary determinations, and enter orders consistent with
+6 the findings.
+7 (B) The board committee may require by subpoena the
+8 attendance and testimony of witnesses and the production of papers, records,
+9 or other documentary evidence and board committee depositions;
+10 (9) Bring proceedings in the courts for the enforcement of this
+11 chapter or any rules made under this chapter; and
+12 (10) Promulgate rules:
+13 (A) Limiting the amount of Schedule II narcotics that may
+14 be prescribed and dispensed by licensees of the board committee; and
+15 (B) Outlining the use of telehealth, teletriage, and
+16 telemedicine in the practice of veterinary medicine.
+17
+18 SECTION 11. Arkansas Code Title 17, Chapter 101, Subchapter 2, is
+19 amended to add an additional section to read as follows:
+20 17-101-206. Complaints and investigations.
+21 (a) Any person may file a complaint with the Arkansas Veterinary
+22 Medical Examining Committee against any person having a license to practice
+23 veterinary medicine in this state alleging that the licensee:
+24 (1) Failed to have the necessary qualifications as set out under
+25 this chapter; or
+26 (2) Committed any of the offenses described as unprofessional
+27 conduct in this chapter.
+28 (b) A complaint is not required to be notarized to be investigated by
+29 the committee.
+30 (c) If the committee finds a probable violation of this chapter or the
+31 rules of the committee, the committee shall review the complaint and issue an
+32 order and notice of hearing to the licensee as provided under the Arkansas
+33 Administrative Procedure Act, § 25-15-201 et seq.
+34 (d)(1) The committee shall enforce this chapter through inspectors of
+35 the Department of Agriculture that meet qualifications established by rule of
+36 the committee.
+7 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 (2) The committee shall establish qualifications for inspectors
+2 who inspect veterinarians and veterinary practices related to:
+3 (A) Small animals;
+4 (B) Large animals, with consultation from the Arkansas
+5 Board of Animal Health; and
+6 (C) Mixed animals.
+7 (3) An inspector under this section shall conduct oversight
+8 activities authorized by law, including without limitation audits,
+9 investigations, inspections, licensure, or disciplinary actions, civil,
+10 administrative, or criminal proceedings or actions, or other activities
+11 necessary for appropriate oversight of the regulated activities, and may
+12 enter any veterinary practice or any other facility engaging in activities
+13 regulated by the committee to enforce this chapter.
+14 (e) The committee may issue sanctions and penalties for a person who
+15 files malicious, excessive, or frivolous complaints.
+16 (f) This section shall not deprive any person of his or her rights
+17 without a full, fair, and impartial hearing.
+18
+19 SECTION 12. Arkansas Code § 17-101-301(b)(4), concerning the
+20 applications and qualifications for licensure of veterinarians, is amended to
+21 read as follows:
+22 (4) Be accompanied by a nonrefundable application fee
+23 established by the Arkansas Board of Animal Health Arkansas Veterinary
+24 Medical Examining Committee; and
+25
+26 SECTION 13. Arkansas Code § 17-101-301(b)(5)(D), concerning the
+27 applications and qualifications for licensure of veterinarians, is amended to
+28 read as follows:
+29 (D) An Educational Commission for Foreign Veterinary
+30 Graduates Certificate or an equivalent program approved by the Arkansas Board
+31 of Animal Health committee, if applicable; and
+32
+33 SECTION 14. Arkansas Code § 17-101-301(c)(1), concerning the
+34 applications and qualifications for licensure of veterinarians, is amended to
+35 read as follows:
+36 (c)(1) The Arkansas Board of Animal Health committee by rule may
+8 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 require that all applicants for licensure by examination complete a
+2 preceptorship program during their senior year under the supervision of a
+3 veterinarian licensed and in good standing in any state, territory, or
+4 district of the United States.
+5
+6 SECTION 15. Arkansas Code § 17-101-302(a)-(c), concerning the
+7 examinations for licensure of veterinarians, are amended to read as follows:
+8 (a)(1) The Arkansas Board of Animal Health Arkansas Veterinary Medical
+9 Examining Committee, at such times as it may designate, shall conduct an
+10 examination of applicants for license to practice veterinary medicine in the
+11 State of Arkansas.
+12 (2) All examinations shall be:
+13 (A) In writing, supplemented by oral interviews and
+14 practical examinations as the Arkansas Board of Animal Health committee may
+15 deem necessary; and
+16 (B) So conducted as to ensure absolute impartiality in
+17 grading.
+18 (b) The Arkansas Board of Animal Health committee hereby adopts the
+19 National Board Examination and the Clinical Competency Test, or the North
+20 American Veterinary Licensing Examination, or its future equivalent, as a
+21 basis for licensure in the State of Arkansas, along with a written
+22 examination conducted by the Department of Agriculture.
+23 (c) The Arkansas Board of Animal Health committee requires that all
+24 applicants for licensure to practice veterinary medicine in the State of
+25 Arkansas shall pass the National Board Examination and the Clinical
+26 Competency Test, or the North American Veterinary Licensing Examination, or
+27 its future equivalent, in addition to any and all state examinations, written
+28 examinations, oral interviews, and practical demonstrations as the Arkansas
+29 Board of Animal Health committee may request or require.
+30
+31 SECTION 16. Arkansas Code § 17-101-302(d)(4), concerning the
+32 examinations for licensure of veterinarians, is amended to read as follows:
+33 (4) Rules and regulations of the Arkansas Board of Animal Health
+34 committee, the United States Department of Agriculture, the United States
+35 Animal and Plant Health Inspection Service, and rabies control.
+36
+9 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 SECTION 17. Arkansas Code § 17-101-303 - 17-101-305 are amended to
+2 read as follows:
+3 17-101-303. License without examination or license by endorsement.
+4 (a) The Department of Agriculture Arkansas Veterinary Medical
+5 Examining Committee, at its discretion, may issue a license without written
+6 examination to any qualified applicant who furnishes satisfactory evidence
+7 that he or she is a veterinarian and has:
+8 (1) For the five (5) years before filing his or her application,
+9 been a practicing veterinarian and licensed in a state, territory, or
+10 district of the United States having license requirements at the time the
+11 applicant was first licensed which are substantially equivalent to the
+12 requirements of this chapter;
+13 (2) Qualified as a diplomate of a specialty board approved by
+14 the American Veterinary Medical Association;
+15 (3) Been awarded a postgraduate degree in veterinary medicine;
+16 or
+17 (4) Been recognized as an expert in the veterinary profession.
+18 (b) At its discretion, the department committee may examine, orally or
+19 practically, any person applying for a license under this section, provided
+20 that the applicant has had no disciplinary proceedings pending or completed
+21 in another jurisdiction.
+22
+23 17-101-304. Veterinarians — Temporary permit.
+24 (a) The Director of the Arkansas Board of Animal Health Chair of the
+25 Arkansas Veterinary Medical Examining Committee or his or her designee may
+26 issue without examination a temporary permit to practice veterinary medicine
+27 in this state to a qualified applicant for a license pending examination and
+28 provided that the temporary permit shall expire the day after the notice or
+29 results of the first examination given after the permit is issued.
+30 (b) A temporary permit may be revoked by majority vote of the Arkansas
+31 Board of Animal Health Arkansas Veterinary Medical Examining Committee.
+32
+33 17-101-305. Veterinarians — Denial, suspension, or revocation of
+34 license.
+35 (a) Upon written complaint by any person or on the Arkansas Board of
+36 Animal Health's Arkansas Veterinary Medical Examining Committee's own motion
+10 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 and after notice and hearing as prescribed in the Arkansas Administrative
+2 Procedure Act, § 25-15-201 et seq., the board committee may deny, suspend for
+3 a definite period, or revoke the license of any veterinarian, or impose a
+4 civil penalty for:
+5 (1) Fraud, misrepresentation, or deception in obtaining a
+6 license or permit;
+7 (2) Adjudication of insanity;
+8 (3) Use of advertising or solicitation which is false,
+9 misleading, or otherwise deemed unprofessional under rules promulgated by the
+10 board committee;
+11 (4)(A) Conviction of a felony listed under § 17-3-102.
+12 (B) A copy of the record of conviction certified by the
+13 clerk of the court entering the conviction shall be conclusive evidence;
+14 (5) Incompetence, gross negligence, or other malpractice in the
+15 practice of veterinary medicine;
+16 (6) Having professional association with or employing any person
+17 practicing veterinary medicine unlawfully;
+18 (7) Fraud or dishonesty in the application or reporting of any
+19 test for disease in animals;
+20 (8) Failure to maintain professional premises and equipment in a
+21 clean and sanitary condition in compliance with rules promulgated by the
+22 board committee;
+23 (9) Dishonesty or gross negligence in the inspection of
+24 foodstuffs or in the issuance of health or inspection certificates;
+25 (10) Cruelty to animals;
+26 (11) Unprofessional conduct by violation of a rule promulgated
+27 by the board committee under this chapter;
+28 (12) Being unable to practice as a veterinarian with reasonable
+29 skill and safety to patients because of illness, the use of drugs, alcohol,
+30 narcotics, or chemicals, or as a result of any mental or physical condition;
+31 (13) Revocation, suspension, surrender, or other disciplinary
+32 sanction of a license to practice veterinary medicine by another state,
+33 territory, or district of the United States on grounds other than nonpayment
+34 of a registration fee or suspension of privileges by any other regulatory
+35 agency including the failure to report any such adverse action to the board
+36 committee within sixty (60) days of the final action;
+11 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 (14) The use, prescription, or sale of any veterinary
+2 prescription drug or the prescription of an extra-label use of any over-the-
+3 counter drug in the absence of a valid veterinarian-client-patient
+4 relationship;
+5 (15) Overtreating patients or charging for services which did
+6 not occur unless the services were contracted for in advance or for services
+7 which were not rendered or documented in the patient's records or charging
+8 for services which were not consented to by the owner of the patient or the
+9 owner's agent;
+10 (16)(A) Failing to furnish details of a patient's medical
+11 records to another treating veterinarian, hospital, clinic, owner, or owner's
+12 agent upon proper request or waiver by the owner or owner's agent or failing
+13 to comply with any other law relating to medical records.
+14 (B) However, X-rays prepared by the licensed veterinarian
+15 shall remain the property of the veterinarian and shall be returned upon
+16 request or as otherwise agreed between the veterinarian and client;
+17 (17) Failure of any applicant or licensee to cooperate with the
+18 board committee during any investigation, if the investigation does not
+19 concern the applicant or licensee;
+20 (18) Failure to comply with any subpoena or subpoena duces tecum
+21 from the board committee, or an order of the board committee;
+22 (19) Failure to timely pay license or registration renewal fees
+23 as specified in § 17-101-309;
+24 (20) Violating a probation agreement with the board committee or
+25 any other licensing authority of this state, another state or territory of
+26 the United States, or a federal agency; or
+27 (21) Violating any informal consent agreement for discipline
+28 entered into by an applicant or licensee with the board committee or any
+29 other licensing authority of this state, another state or territory of the
+30 United States, or a federal agency.
+31 (b) At the discretion of the board committee, any person whose license
+32 is suspended or revoked by the board committee under this section may be
+33 relicensed or reinstated by the board committee at any time upon written
+34 application to the board committee showing cause to justify relicensing or
+35 reinstatement.
+36 (c)(1) Upon suspension or revocation of a license, the actual license
+12 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 certificate must be surrendered to the board committee within thirty (30)
+2 days of the board's committee's order unless the action is appealed and a
+3 stay is issued.
+4 (2) If the board committee prevails upon appeal or the stay is
+5 lifted, the license certificate shall be surrendered within ten (10) days of
+6 the final order of the court.
+7
+8 SECTION 18. Arkansas Code § 17-101-306(a), concerning certification
+9 for veterinary technicians, veterinary technologists, and veterinary
+10 technician specialists, is amended to read as follows:
+11 (a) A person shall not assist in the practice of veterinary medicine
+12 as a veterinary technician or veterinary technologist without first applying
+13 for and obtaining a certification from the Arkansas Board of Animal Health
+14 Arkansas Veterinary Medical Examining Committee and having his or her
+15 employment with a licensed veterinarian registered with the Arkansas Board of
+16 Animal Health committee.
+17
+18 SECTION 19. Arkansas Code § 17-101-306(b)(2), concerning certification
+19 for veterinary technicians, veterinary technologists, and veterinary
+20 technician specialists, is amended to read as follows:
+21 (2) The application for certification as a veterinary technician
+22 or veterinary technologist in the State of Arkansas shall be written, signed
+23 by the applicant, and submitted to the department at least thirty (30) days
+24 before the examination, including without limitation the information set
+25 forth in this subdivision (b)(2), and the application shall be accompanied by
+26 a nonrefundable application fee established by the Arkansas Board of Animal
+27 Health committee:
+28 (A) A current photograph of the applicant;
+29 (B)(i) A copy of the applicant's diploma or its equivalent
+30 from a college-level program accredited by the American Veterinary Medical
+31 Association federally accredited program.
+32 (ii) If the applicant has not graduated at the time
+33 of application, an affidavit from the program certifying the applicant's
+34 ability to graduate may be accepted with a copy of the diploma or its
+35 equivalent submitted upon availability;
+36 (C) A certified copy of college transcripts;
+13 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 (D) A passing score on the National Board Examination or
+2 Veterinary Technician National Examination, or future equivalent, reported
+3 through the American Association of Veterinary State Boards or its successor;
+4 and
+5 (E) A letter of recommendation signed by a veterinarian
+6 who is licensed in this state or another state, territory, or district of the
+7 United States and notarized.
+8
+9 SECTION 20. Arkansas Code § 17-101-306(b)(3)(D) and (E), concerning
+10 certification for veterinary technicians, veterinary technologists, and
+11 veterinary technician specialists, are amended to read as follows:
+12 (D) Submits a completed application, including without
+13 limitation a letter of recommendation that is:
+14 (i) Signed by a veterinarian;
+15 (ii) Notarized by a notary public; and
+16 (iii) Accompanied by a nonrefundable application fee
+17 established by the Arkansas Board of Animal Health committee; and
+18 (E) Signs a statement attesting that he or she has read
+19 and understands this chapter and the rules adopted by the Arkansas Board of
+20 Animal Health committee governing the practice of veterinary medicine in
+21 Arkansas.
+22
+23 SECTION 21. Arkansas Code § 17-101-306(e), concerning certification
+24 for veterinary technicians, veterinary technologists, and veterinary
+25 technician specialists, is amended to read as follows:
+26 (e) The Arkansas Board of Animal Health committee shall promulgate
+27 rules to establish the appropriate level of supervision under which a
+28 veterinary technician or veterinary technologist can perform veterinary
+29 technology.
+30
+31 SECTION 22. Arkansas Code § 17-101-307(a), concerning the licensure
+32 requirement under the Arkansas Veterinary Medical Practice Act, is amended to
+33 read as follows:
+34 (a) No person may practice veterinary medicine in this state who is
+35 not a licensed veterinarian or the holder of a valid temporary permit issued
+36 by the Arkansas Board of Animal Health Arkansas Veterinary Medical Examining
+14 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 Committee.
+2
+3 SECTION 23. Arkansas Code § 17-101-307(b)(1), concerning the
+4 exemptions to licensure under the Arkansas Veterinary Medical Practice Act,
+5 is amended to read as follows:
+6 (1) Employees of the United States Government or state
+7 government or employees of local government who are certified by an agency
+8 approved by the board committee to perform euthanasia from performing their
+9 official duties;
+10
+11 SECTION 24. Arkansas Code § 17-101-307(b)(9)(A), concerning the
+12 exemptions to licensure under the Arkansas Veterinary Medical Practice Act,
+13 is amended to read as follows:
+14 (9)(A) Any act, task, or function performed by a veterinary
+15 technician or veterinary technologist at the direction of and under the
+16 supervision of a licensed veterinarian, when:
+17 (i) The veterinary technician or veterinary
+18 technologist is certified by the board committee as being qualified by
+19 training or experience to function as an assistant to a veterinarian;
+20 (ii) The act, task, or function is performed at the
+21 direction of and under the supervision of a licensed veterinarian in
+22 accordance with rules promulgated by the board committee; and
+23 (iii) The services of the veterinary technician or
+24 veterinary technologist are limited to assisting the veterinarian in the
+25 particular fields for which he or she has been trained and certified.
+26
+27 SECTION 25. Arkansas Code § 17-101-308 and 17-101-309 are amended to
+28 read as follows:
+29 17-101-308. Veterinary technicians — Denial, suspension, or revocation
+30 of certificate.
+31 (a) The Arkansas Board of Animal Health Arkansas Veterinary Medical
+32 Examining Committee may deny or suspend any registration or deny or revoke
+33 any certificate of qualification upon the grounds that the applicant or
+34 veterinary technician is guilty of:
+35 (1) Soliciting patients for any practitioner of the veterinary
+36 healing arts;
+15 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 (2) Soliciting or receiving any form of compensation from any
+2 person other than his or her registered employer for performing as a
+3 veterinary technician;
+4 (3) Willfully or negligently divulging a professional secret or
+5 discussing a veterinarian's diagnosis or treatment without the express
+6 permission of the veterinarian;
+7 (4)(A) Any offense punishable by incarceration in the Division
+8 of Correction or federal prison.
+9 (B) A copy of the record of conviction, certified by the
+10 clerk of the court entering the conviction, shall be conclusive evidence;
+11 (5) Being unable to practice as a veterinary technician with
+12 reasonable skill and safety to patients because of illness, the use of drugs,
+13 alcohol, narcotics, or chemicals, or as a result of any mental or physical
+14 condition;
+15 (6) Fraud or misrepresentation in applying for or procuring:
+16 (A) A certificate of qualification to perform as a
+17 veterinary technician in Arkansas; or
+18 (B) An annual registration;
+19 (7) Impersonating another person registered as a veterinary
+20 technician or allowing any person to use his or her certificate of
+21 qualification or registration;
+22 (8) Aiding or abetting the practice of veterinary medicine by a
+23 person not licensed by the board committee;
+24 (9) Gross negligence in the performance of duties, tasks, or
+25 functions assigned to him or her by a licensed veterinarian;
+26 (10) Manifesting incapacity or incompetence to perform as a
+27 veterinary technician; or
+28 (11) Conduct unbecoming a person registered as a veterinary
+29 technician or detrimental to the best interests of the public.
+30 (b) At the discretion of the board committee, any person whose
+31 certificate of qualification is suspended or revoked by the board committee
+32 under this section may be recertified or reinstated by the board committee at
+33 any time upon written application to the board committee showing cause to
+34 justify recertification or reinstatement.
+35
+36 17-101-309. License, certificate, and registration renewal —
+16 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 Reinstatement.
+2 (a)(1) All licenses, certificates, and registrations expire on March
+3 31 each year and may be renewed by payment of the annual renewal fee
+4 established by rule of the Arkansas Board of Animal Health Arkansas
+5 Veterinary Medical Examining Committee.
+6 (2) Not later than March 1 each year, the Department of
+7 Agriculture shall provide notice to each licensed veterinarian, veterinary
+8 technician, and veterinary technologist, and veterinary technician specialist
+9 that his or her license or certificate will expire on March 31 and shall
+10 provide a renewal application form.
+11 (b)(1) Any person may reinstate an expired license or certificate
+12 within five (5) years of its expiration by making application to the
+13 department for renewal and paying the current renewal fee along with all
+14 delinquent renewal fees.
+15 (2) After five (5) years have elapsed since the date of
+16 expiration, a license or certificate may not be renewed, and the holder must
+17 apply for a new license or certificate and take the required examinations.
+18 (c) The board committee may provide by rule for waiver of payment of
+19 any renewal fee of a licensed veterinarian, veterinary technician, or
+20 veterinary technologist, or veterinary technician specialist during any
+21 period when he or she is on active duty with any branch of the United States
+22 Armed Forces for not to exceed three (3) years or for the duration of a
+23 national emergency, whichever is longer.
+24 (d) The board committee may provide by rule for waiver of payment of
+25 any renewal fee of a licensed veterinarian or veterinary technician during
+26 any period when he or she is a member of the Arkansas National Guard called
+27 into state active duty.
+28
+29 SECTION 26. Arkansas Code § 17-101-310(a)(2) and (3), concerning
+30 continuing education requirements for veterinarians, veterinary technicians,
+31 veterinary technologists, or veterinary technician specialists, are amended
+32 to read as follows:
+33 (2) The postgraduate study or attendance at an institution or at
+34 an educational session approved by the Arkansas Board of Animal Health
+35 Arkansas Veterinary Medical Examining Committee shall be considered
+36 equivalent to continuing education requirements.
+17 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 (3) The board committee shall have the right, for good cause
+2 shown, to prescribe the type and character of postgraduate study to be done
+3 by any licensed veterinarian in order to comply with the requirements of this
+4 chapter.
+5
+6 SECTION 27. Arkansas Code § 17-101-310(b), concerning continuing
+7 education requirements for veterinarians, veterinary technicians, veterinary
+8 technologists, or veterinary technician specialists, is amended to read as
+9 follows:
+10 (b) The board committee shall excuse licentiates or certificate
+11 holders, as a group or as individuals, from the annual educational
+12 requirements in any of the following instances:
+13 (1) When no educational program meeting the requirements
+14 approved by the board committee is conducted within the state;
+15 (2) When an affidavit is submitted to the board committee
+16 evidencing that the licensee, for good cause assigned, was prevented from
+17 attending an educational program at the proper time;
+18 (3) In the event of an unusual emergency; or
+19 (4) If that person holds an inactive license or certificate.
+20
+21 SECTION 28. Arkansas Code § 17-101-311 is amended to read as follows:
+22 17-101-311. Civil penalty — Appeals and disposition of funds.
+23 (a)(1) Whenever the Arkansas Board of Animal Health Arkansas
+24 Veterinary Medical Examining Committee determines that any provision of this
+25 chapter or any rule promulgated by the board committee under this chapter has
+26 been violated, the board committee may impose a civil penalty not to exceed
+27 five thousand dollars ($5,000) per violation.
+28 (2) The board committee may file an action in the Pulaski County
+29 Circuit Court to collect any civil penalty not paid within thirty (30) days
+30 of service of the order assessing the civil penalty, unless the circuit court
+31 enters a stay of the board's committee's order.
+32 (3) If the board committee prevails in the action, the defendant
+33 shall be directed to pay reasonable attorney's fees and costs incurred by the
+34 board committee in prosecuting the action in addition to the civil penalty.
+35 (b) Any person aggrieved by the action of the board committee imposing
+36 civil penalties may appeal the decision in the manner and under the procedure
+18 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 prescribed in the Arkansas Administrative Procedure Act, § 25-15-201 et seq.,
+2 for appeals from administrative decisions.
+3 (c)(1) All funds derived from civil penalties imposed by the board
+4 committee shall be deposited into one (1) or more depositories qualifying for
+5 the deposit of public funds.
+6 (2) The funds shall be used by the board committee for
+7 administering the provisions of this chapter.
+8
+9 SECTION 29. Arkansas Code § 17-101-312(e), concerning injunctions and
+10 penalties for the unlawful practice of veterinary medicine, is amended to
+11 read as follows:
+12 (e) In addition to the penalties provided in this section, the
+13 Arkansas Board of Animal Health Arkansas Veterinary Medical Examining
+14 Committee may institute legal proceedings to enjoin the violation of the
+15 provisions of this chapter or the rules of the board committee in any court
+16 of competent jurisdiction, and the court may grant a temporary or permanent
+17 injunction restraining the violation thereof.
+18
+19 SECTION 30. Arkansas Code § 17-101-314(a)(1)(A), concerning penalties
+20 for practicing without a license under the Arkansas Veterinary Medical
+21 Practice Act, is amended to read as follows:
+22 (a)(1)(A) If upon review of a complaint the Arkansas Board of Animal
+23 Health Arkansas Veterinary Medical Examining Committee has probable cause to
+24 believe that a veterinarian or an unlicensed person acting as a veterinarian
+25 has violated the provisions of this chapter, the board committee may issue a
+26 citation to the veterinarian or unlicensed person, as provided in this
+27 section.
+28
+29 SECTION 31. Arkansas Code § 17-101-314(b)(2), concerning penalties for
+30 practicing without a license under the Arkansas Veterinary Medical Practice
+31 Act, is amended to read as follows:
+32 (2) Upon receipt of the request, a hearing on the matter shall
+33 be scheduled before the board committee.
+34
+35 SECTION 32. Arkansas Code § 17-101-314(d), concerning penalties for
+36 practicing without a license under the Arkansas Veterinary Medical Practice
+19 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 Act, is amended to read as follows:
+2 (d) In addition to the penalties provided in this section, the board
+3 committee may institute legal proceedings to enjoin the violation of the
+4 provisions of this chapter or the rules of the board committee in any court
+5 of competent jurisdiction, and the court may grant a temporary or permanent
+6 injunction restraining the violation thereof.
+7
+8 SECTION 33. Arkansas Code § 17-101-315 - 17-101-317 are amended to
+9 read as follows:
+10 17-101-315. Equine teeth floating.
+11 (a) The Arkansas Board of Animal Health Arkansas Veterinary Medical
+12 Examining Committee may enforce board committee rule or policy regarding
+13 equine teeth floating by either investigating or prosecuting an individual
+14 practitioner engaged in equine teeth floating a teeth floater.
+15 (b)(1) Before engaging in the practice of equine teeth floating in the
+16 state, an individual practitioner a teeth floater shall present to the board
+17 committee signed letters of recommendation from two (2) clients who have
+18 previously employed the individual practitioner teeth floater and who bear
+19 witness to the individual practitioner's teeth floater's ability to perform
+20 equine teeth floating.
+21 (2) The letters of recommendation under subdivision (b)(1) of
+22 this section shall be presented to the board committee before providing
+23 service to a client or performing any procedure on any animal.
+24
+25 17-101-316. Livestock embryo transfer or transplant and livestock
+26 pregnancy determination.
+27 (a) The Arkansas Board of Animal Health Arkansas Veterinary Medical
+28 Examining Committee under a board committee rule or policy may investigate an
+29 individual technician who engages in both:
+30 (1) Livestock embryo transfer or transplant; and
+31 (2) Livestock pregnancy determination.
+32 (b) Before engaging in livestock embryo transfer or transplant and
+33 livestock pregnancy determination in the state, an individual technician
+34 shall obtain a certification from the board committee.
+35 (c)(1) An applicant for certification shall submit the following
+36 information to the Department of Agriculture committee with an application
+20 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 and application fee of one thousand dollars ($1,000):
+2 (A)(i) One (1) letter from a licensed veterinarian who has
+3 witnessed the applicant's ability to perform livestock embryo transfer or
+4 transplant and livestock pregnancy determination on at least three (3)
+5 occasions within six (6) consecutive months.
+6 (ii) The letter described in subdivision
+7 (c)(1)(A)(i) of this section shall include the dates that the veterinarian
+8 spent with the applicant and an endorsement certifying that the applicant is
+9 proficient in the following areas:
+10 (a) Basic knowledge, skills, and abilities
+11 required to proficiently extract, grade, freeze, thaw, and transfer livestock
+12 embryos; and
+13 (b) The ability to properly use ultrasound
+14 equipment in determining pregnancy status with at least ninety percent (90%)
+15 accuracy beginning at sixty (60) days of pregnancy and with at least ninety
+16 percent (90%) accuracy when identifying trimester;
+17 (B) A record of successfully completing a qualified course
+18 taught by a livestock reproduction specialist on both livestock embryo
+19 transfer and livestock pregnancy determination;
+20 (C) Proof that the applicant has at least fifty percent
+21 (50%) financial interest in livestock management equipment, including without
+22 limitation ultrasound equipment, microscope, embryo freezer, and other
+23 required transfer tools; and
+24 (D) Proof of membership in either the International Embryo
+25 Technology Society or the American Embryo Transfer Association.
+26 (2) The department committee shall approve or deny certification
+27 within thirty (30) days of receiving an application.
+28 (d)(1) A certification under this section expires after two (2) years.
+29 (2) An individual technician shall submit a renewal application
+30 and renewal application fee of two hundred fifty dollars ($250) to the board
+31 committee along with a record of completion of a continuing education course
+32 on bovine reproduction within the United States or Canada.
+33 (3) The department committee shall approve or deny
+34 recertification within thirty (30) days of receiving a renewal application.
+35 (e) An embryo transfer technician may only administer to livestock
+36 prescription drugs that have been prescribed by a licensed veterinarian who
+21 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 has a valid veterinarian-client-patient relationship.
+2
+3 17-101-317. Veterinary technologist and veterinary technician
+4 specialist — Grounds for denial, suspension, or revocation.
+5 (a) Upon written complaint by any person or on the Arkansas Board of
+6 Animal Health's Arkansas Veterinary Medical Examining Committee's own motion
+7 and after notice and hearing as prescribed in the Arkansas Administrative
+8 Procedure Act, § 25-15-201 et seq., the board committee may suspend any
+9 certification or revoke any certificate of qualification of the applicant,
+10 veterinary technologist, or veterinary technician specialist for the
+11 following conduct:
+12 (1) Solicitation of patients on behalf of a veterinarian or
+13 veterinary technician;
+14 (2) Solicitation or receiving any form of compensation from any
+15 person other than his or her registered employer for his or her employment;
+16 (3) Willful or negligent disclosure of a professional secret or
+17 discussing a veterinarian's diagnosis or treatment without the express
+18 permission of the veterinarian;
+19 (4)(A) Any offense punishable by incarceration in the Division
+20 of Correction or federal prison.
+21 (B) A copy of the record of conviction, certified by the
+22 clerk of the court entering the conviction, shall be evidence;
+23 (5) Inability to practice as a veterinary technologist or a
+24 veterinary technician specialist with reasonable skill and safety to patients
+25 due to illness, the use of drugs, alcohol, narcotics, or chemicals, or as a
+26 result of any mental or physical condition;
+27 (6) Fraud or misrepresentation in applying for or procuring:
+28 (A) A certificate of qualification to perform as a
+29 veterinary technologist or veterinary technician specialist in Arkansas; or
+30 (B) An annual employment registration;
+31 (7) Impersonation of another person registered as a veterinary
+32 technologist or veterinary technician specialist or authorization of any
+33 person to use his or her certificate of qualification or registration;
+34 (8) Aiding or abetting the practice of veterinary medicine by a
+35 person not licensed by the board committee;
+36 (9) Incompetence, gross negligence, or other malpractice in the
+22 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 performance of duties, tasks, or functions assigned to him or her by a
+2 licensed veterinarian;
+3 (10) Incapacity or incompetence to perform as a veterinary
+4 technologist or veterinary technician specialist;
+5 (11) Cruelty to animals;
+6 (12) Failure:
+7 (A) Of any applicant or licensee to cooperate with the
+8 Department of Agriculture committee during any investigation, if the
+9 investigation does not concern the applicant or licensee;
+10 (B) To comply with any subpoena or subpoena duces tecum
+11 from the board committee or an order of the board committee; or
+12 (C) To timely pay certification or renewal fees; or
+13 (13) Unprofessional conduct or conduct that is detrimental to the
+14 best interests of the public.
+15 (b) At the discretion of the board committee, a person whose
+16 certificate of qualification is suspended or revoked by the board committee
+17 under this section may be:
+18 (1) Recertified or reinstated by the board committee at any time
+19 upon written application to the board committee showing cause to justify
+20 recertification or reinstatement; and
+21 (2) Subject to civil penalties under § 17-101-311 as determined
+22 by the board committee.
+23
+24 SECTION 34. Arkansas Code § 17-101-318(a) and (b), concerning
+25 restricted licenses of veterinarians, are amended to read as follows:
+26 (a) The Director of the Arkansas Board of Animal Health Chair of the
+27 Arkansas Veterinary Medical Examining Committee or his or her designee may
+28 issue a restricted license to a person who has graduated from an accredited
+29 or approved college of veterinary medicine but has not passed the North
+30 American Veterinary Licensing Examination, or its future equivalent, to
+31 engage in the practice of veterinary medicine under the direct supervision of
+32 a licensed veterinarian.
+33 (b) A restricted license shall be issued by the Arkansas Board of
+34 Animal Health Arkansas Veterinary Medical Examining Committee upon the
+35 receipt of the following:
+36 (1) A completed application as described in § 17-101-301 and the
+23 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 application fee established by the board committee, if not previously
+2 submitted during the applicant's final year of veterinary school;
+3 (2) A restricted license fee established by the board committee;
+4 (3) A letter of recommendation from the supervising licensed
+5 veterinarian; and
+6 (4) Written confirmation that the applicant is scheduled to take
+7 the next available North American Veterinary Licensing Examination, or its
+8 future equivalent.
+9
+10 SECTION 35. Arkansas Code § 17-101-318(c)(1), concerning restricted
+11 licenses of veterinarians, is amended to read as follows:
+12 (1) The restricted license fee established by the board
+13 committee;
+14
+15 SECTION 36. Arkansas Code § 17-101-319(a), concerning certification
+16 for veterinary technician specialists, is amended to read as follows:
+17 (a)(1) The Arkansas Board of Animal Health Arkansas Veterinary Medical
+18 Examining Committee shall issue additional certifications for a veterinary
+19 technician specialist.
+20 (2) For an applicant seeking certification as a veterinary
+21 technician specialist, the board committee may require:
+22 (A) An initial application and an initial application fee
+23 as determined by the board committee;
+24 (B) A renewal application and a renewal application fee as
+25 determined by the board committee; and
+26 (C) Any other relevant information determined by the board
+27 committee.
+28
+29 SECTION 37. Arkansas Code § 17-101-319(e), concerning certification
+30 for veterinary technician specialists, is amended to read as follows:
+31 (e) A person shall not use or assume the title “certified veterinary
+32 technician specialist”, “veterinary technician specialist”, “VTS”, or “CVTS”
+33 or use any words, letters, abbreviations, or insignia indicating or implying
+34 that the person holds a veterinary technician specialist certification unless
+35 the person is certified by the board committee.
+36
+24 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 SECTION 38. Arkansas Code § 17-101-320(a)(1), concerning the
+2 collaborative practice agreement between a veterinary technician specialist
+3 and a veterinarian, is amended to add an additional subdivision to read as
+4 follows:
+5 (C) A veterinarian shall submit each collaborative
+6 practice agreement to the Arkansas Veterinary Medical Examining Committee for
+7 review and approval.
+8
+9 SECTION 39. Arkansas Code § 17-101-320(a)(3) and (4), concerning the
+10 collaborative practice agreement between a veterinary technician specialist
+11 and a veterinarian, are amended to read as follows:
+12 (3) If a collaborative practice results in complaints of
+13 violations of this chapter, the Arkansas Board of Animal Health committee may
+14 review the role of the collaborating veterinarian or the veterinary
+15 technician specialist in the collaborative practice to determine if the
+16 collaborating veterinarian or the veterinary technician specialist is unable
+17 to manage his or her responsibilities under the collaborative practice
+18 agreement without an adverse effect on the quality of care of the animal
+19 patient.
+20 (4) A veterinary technician specialist shall notify the
+21 Department of Agriculture committee in writing within seven (7) days
+22 following the termination of a collaborative practice agreement.
+23
+24 SECTION 40. Arkansas Code § 17-101-320(c) concerning the collaborative
+25 practice agreement between a veterinary technician specialist and a
+26 veterinarian, is amended to read as follows:
+27 (c) The veterinary technician specialist shall keep accurate records
+28 in accordance with the rules of the Arkansas Board of Animal Health
+29 committee, including without limitation the medical history, physical
+30 examination, other evaluations and consultations, treatment plan objective,
+31 informed consent noted in the animal patient's record, treatment,
+32 prescriptions, and medications given, agreements regarding the animal
+33 patient, and periodic reviews.
+34
+35 SECTION 41. Arkansas Code § 19-43-223(c)(1), concerning the funds
+36 within the Veterinary Examiners Fund, is amended to read as follows:
+25 12/01/2026 10:51:22 AM JMB055
+
+HB1025
+1 (1) For the operation, maintenance, and improvement of the
+2 Arkansas Board of Animal Health Arkansas Veterinary Medical Examining
+3 Committee in exercising the powers, functions, and duties as set out in the
+4 Arkansas Veterinary Medical Practice Act, § 17-101-101 et seq.; and
+5
+6 SECTION 42. Arkansas Code § 25-16-903, concerning stipend not to
+7 exceed sixty dollars ($60.00) per day for certain state entities, is amended
+8 to add an additional subdivision to read as follows:
+9 (64) Arkansas Veterinary Medical Examining Committee.
+10
+11 SECTION 43. DO NOT CODIFY. Initial appointments and meeting.
+12 (a) The Governor shall call the first meeting of the newly appointed
+13 Arkansas Veterinary Medical Examining Committee within thirty (30) days of
+14 the effective date of this act.
+15 (b) At the first meeting of the newly appointed committee, the members
+16 of the committee shall draw lots so that:
+17 (1) Two (2) members serves a term of one (1) year;
+18 (2) Three (3) members serve a term of three (3) years; and
+19 (3) Two (2) members serve a term of five (5) years.
+20
+21 SECTION 44. EMERGENCY CLAUSE. It is found and determined by the
+22 General Assembly of the State of Arkansas that the practice and regulation of
+23 veterinary medicine preserves the public peace, health, and safety by
+24 protecting the lives and property of persons in this state; that this act
+25 provides for the transfer of the practice and regulation of veterinary
+26 medicine to the Arkansas Veterinary Medicine Examining Committee; and that
+27 this act should become effective on July 1, 2027, to coincide with the
+28 appropriation bills so that the practice and regulation of veterinary
+29 medicine continues to provide its vital services as the transition is
+30 implemented and does not experience any issues with funding under the
+31 transfer. Therefore, an emergency is declared to exist, and this act being
+32 necessary for the preservation of the public peace, health, and safety shall
+33 become effective on July 1, 2027.
+34
+35
+36
+26 12/01/2026 10:51:22 AM JMB055

@@ -1,0 +1,169 @@
+Title: 
+Official Title: 
+Source: versions - HB 1024
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1024
+4
+5 By: Representative Steimel
+6 By: Senator J. Wooldridge
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO AMEND THE LAW CONCERNING PROPERTY TAXES; TO
+10 EXEMPT CERTAIN PROPERTY FROM TAXATION; TO EXEMPT THE
+11 HOMESTEAD OF PERSONS AGED SIXTY-FIVE OR OLDER FROM
+12 PROPERTY TAX IN CERTAIN CIRCUMSTANCES; AND FOR OTHER
+13 PURPOSES.
+14
+15
+Subtitle
+16
+17 TO AMEND THE LAW CONCERNING PROPERTY
+18 TAXES; TO EXEMPT CERTAIN PROPERTY FROM
+19 TAXATION; AND TO EXEMPT THE HOMESTEAD OF
+20 PERSONS AGED SIXTY-FIVE OR OLDER FROM
+21 PROPERTY TAX IN CERTAIN CIRCUMSTANCES.
+22
+23
+24 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+25
+26 SECTION 1. Arkansas Code Title 26, Chapter 3, Subchapter 3, is amended
+27 to add an additional section to read as follows:
+28 26-3-312. Homestead of persons sixty-five years of age or older —
+29 Definitions.
+30 (a) As used in this section:
+31 (1) "Eligible taxpayer" means a person sixty-five (65) years of
+32 age or older who is a citizen and resident of the state; and
+33 (2)(A) “Homestead” means the dwelling of an eligible taxpayer
+34 that is used as his or her principal place of residence with the contiguous
+35 land, excluding all land valued as agricultural land, pasture land, or
+36 timberland.
+*AHF082*
+12/14/2026 8:57:59 AM AHF082
+
+HB1024
+1 (B) "Homestead" does not include a dwelling owned by a
+2 limited liability company.
+3 (b)(1) The first five hundred thousand dollars ($500,000) in appraised
+4 value of a homestead is exempt from property tax.
+5 (2) An eligible taxpayer receiving the exemption provided under
+6 this section shall pay property tax on any amount over five hundred thousand
+7 dollars ($500,000) in assessed value of the eligible taxpayer's homestead.
+8 (3)(A) If an eligible taxpayer receiving the exemption provided
+9 under this section purchases or sells a homestead subject to the exemption,
+10 the exemption provided under this section shall be prorated to the date of
+11 the sale or purchase of the homestead.
+12 (B) Upon request of an eligible taxpayer receiving the
+13 exemption provided under this section, the county assessor of the county in
+14 which the homestead is located shall record any entries necessary to effect
+15 the proration provided for under subdivision (b)(3)(A) of this section.
+16 (c)(1) Each county assessor is annually responsible for:
+17 (A) Identifying every eligible taxpayer in the county; and
+18 (B) Providing to every eligible taxpayer in the county the
+19 exemption provided under this section.
+20 (2) An eligible taxpayer who has previously received the
+21 exemption provided under this section shall notify the county assessor if
+22 there is a change in the property description, ownership, use, or occupancy
+23 of the homestead for which the eligible taxpayer received an exemption under
+24 this section in the immediately preceding assessment year.
+25 (3) An eligible taxpayer receiving the exemption provided under
+26 this section who changes his or her homestead shall inform the county
+27 assessor of the county in which the new homestead is located.
+28 (d) A person evading or violating this section or attempting to secure
+29 benefits under this section to which he or she is not entitled is guilty of a
+30 violation and upon conviction shall be fined not less than one hundred
+31 dollars ($100) nor more than one thousand dollars ($1,000).
+32 (e) An eligible taxpayer receiving the exemption provided under this
+33 section is not entitled to claim the property tax credit authorized under §
+34 26-26-1118.
+35 (f)(1) If a county assessor has declared a person eligible to receive
+36 the exemption provided under this section, the person is exempt under this
+2 12/14/2026 8:57:59 AM AHF082
+
+HB1024
+1 section from the date the person's eligibility is established regardless of
+2 the date the lien for the property taxes attached.
+3 (2) After a person has been declared eligible to receive the
+4 exemption provided under this section, the exemption applies to his or her
+5 homestead regardless of where the homestead is located in the state.
+6 (3) Upon request by a county in which a person is eligible
+7 receive an exemption for his or her homestead under this section, the county
+8 assessor of a county in which the person previously received an exemption
+9 under this section shall provide the information or documentation necessary
+10 to demonstrate that the person received eligibility for the exemption
+11 provided under this section in a county in which the person previously
+12 claimed a homestead.
+13 (g)(1) A property tax statement sent to a taxpayer shall notify the
+14 taxpayer of the property tax relief provided under this section.
+15 (2) The notification required under subdivision (g)(1) of this
+16 section shall:
+17 (A) Be printed in bold font or highlighted, or both, on
+18 the property tax statement or included as an insert with the property tax
+19 statement; and
+20 (B) Clearly state the requirements for a taxpayer to be
+21 eligible for the exemption provided under this section.
+22 (h) If a county collector determines that an exemption was erroneous
+23 under this section, the county collector:
+24 (1) Shall remove the exemption from the property; and
+25 (2) May levy up to three (3) years of the property taxes that
+26 should have been paid on the property plus any applicable penalties,
+27 interest, and costs and collect the taxes, penalties, interest, and costs
+28 from the taxpayer who received the erroneous exemption.
+29
+30 SECTION 2. Arkansas Code § 26-26-1124(e)(1), concerning property tax
+31 relief for persons disabled or more than sixty-five years of age, is amended
+32 to read as follows:
+33 (e)(1) A property tax statement sent to a taxpayer shall notify the
+34 taxpayer of the property tax relief provided under this section, § 26-3-312,
+35 and Arkansas Constitution, Amendment 79.
+36
+3 12/14/2026 8:57:59 AM AHF082
+
+HB1024
+1 SECTION 3. Arkansas Code § 26-26-1124, concerning property tax relief
+2 for persons disabled or more than sixty-five years of age, is amended to add
+3 an additional subsection to read as follows:
+4 (f) A person eligible to claim the exemption provided under § 26-3-312
+5 may also claim the property tax relief provided under this section.
+6
+7 SECTION 4. Arkansas Code § 26-27-317(a)(3), concerning applications
+8 for adjustment of the county assessor's assessment on a property owner's
+9 property, is amended to read as follows:
+10 (3) The county equalization board does not have jurisdiction
+11 over and shall not accept or consider a petition or letter under subdivision
+12 (a)(1) of this section for the adjustment of the:
+13 (A) County assessor's determination of a property's tax-
+14 exempt status under Arkansas Constitution, Article 16, § 5(b);
+15 (B) Valuation of agricultural land, pasture land, or
+16 timberland derived by the guidelines and methods set forth by the Assessment
+17 Coordination Division under § 26-26-407;
+18 (C) Valuation of producing mineral rights in accordance
+19 with the directions and methods established by the division under § 26-26-
+20 1110; or
+21 (D) County assessor's determination of whether a property
+22 qualifies for the homestead property tax relief provided for a person who is
+23 disabled or a person sixty-five (65) years of age or older under Arkansas
+24 Constitution, Amendment 79, and § 26-26-1124.; or
+25 (E) County assessor's or county collector's determination
+26 of whether a property qualifies for the property tax exemption provided under
+27 § 26-3-312.
+28
+29 SECTION 5. EFFECTIVE DATE. Sections 1-4 of this act are effective for
+30 assessment years beginning on or after January 1, 2027.
+31
+32
+33
+34
+35
+36
+4 12/14/2026 8:57:59 AM AHF082

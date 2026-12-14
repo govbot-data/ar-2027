@@ -1,0 +1,169 @@
+Title: 
+Official Title: 
+Source: versions - SB 12
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 SENATE BILL 12
+4
+5 By: Senator J. Wooldridge
+6 By: Representative Steimel
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO AMEND THE LAW CONCERNING MEDICARE
+10 SUPPLEMENT POLICIES; TO AMEND THE MEDICARE SUPPLEMENT
+11 INSURANCE MINIMUM STANDARDS ACT; TO CREATE AN ANNUAL
+12 GUARANTEED-ISSUE "BIRTHDAY RULE" ENROLLMENT RIGHT FOR
+13 CERTAIN MEDICARE SUPPLEMENT POLICYHOLDERS; AND FOR
+14 OTHER PURPOSES.
+15
+16
+Subtitle
+17
+18 TO AMEND THE LAW CONCERNING MEDICARE
+19 SUPPLEMENT POLICIES; TO AMEND THE
+20 MEDICARE SUPPLEMENT INSURANCE MINIMUM
+21 STANDARDS ACT; AND TO CREATE AN ANNUAL
+22 GUARANTEED-ISSUE "BIRTHDAY RULE"
+23 ENROLLMENT RIGHT.
+24
+25 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+26
+27 SECTION 1. DO NOT CODIFY. Title.
+28 This act shall be known and may be cited as the "Arkansas Medigap
+29 Consumer Protection and Guaranteed-Issue Act of 2027".
+30
+31 SECTION 2. Arkansas Code Title 23, Chapter 79, Subchapter 4, is
+32 amended to add an additional section to read as follows:
+33 23-79-411. Open enrollment period for Medicare supplement policies —
+34 Definitions — Rules.
+35 (a) As used in this section:
+36 (1) "Birthday" means the month and day of birth of an
+*ANS039*
+12/11/2026 1:51:41 PM ANS039
+
+SB12
+1 individual;
+2 (2) "Birthday rule period" means the sixty-three (63) day period
+3 that:
+4 (A) Begins on and includes the individual’s birthday; and
+5 (B) Continues for sixty-two (62) additional consecutive
+6 calendar days;
+7 (3) "Eligible individual" means an individual who, on the
+8 individual’s birthday, is:
+9 (A) Enrolled in Medicare Part A and Medicare Part B; and
+10 (B) Covered under a Medicare supplement policy or
+11 certificate that is in force; and
+12 (4) "Same or lesser benefits" means benefits that are:
+13 (A) The same as, actuarially equivalent to, or less than
+14 the benefits provided under the eligible individual’s existing Medicare
+15 supplement policy or certificate; and
+16 (B) Determined using the standardized Medicare supplement
+17 benefit plans and any equivalence guidance adopted by rule of the Insurance
+18 Commissioner.
+19 (b) Notwithstanding any other provision of law, during the birthday
+20 rule period an eligible individual may apply to replace the eligible
+21 individual’s existing Medicare supplement policy or certificate with another
+22 Medicare supplement policy or certificate that offers the same or lesser
+23 benefits.
+24 (c) For an application submitted during the birthday rule period under
+25 subsection (b) of this section, an issuer shall:
+26 (1) Offer coverage to an eligible individual on a guaranteed-
+27 issue basis;
+28 (2) Not deny or condition issuance of coverage based on health
+29 status, medical history, claims experience, genetic information, disability,
+30 or any other underwriting factor; and
+31 (3) Not impose a preexisting condition limitation or waiting
+32 period for coverage issued under this section.
+33 (d) An eligible individual may exercise the right under this section:
+34 (1) With the eligible individual’s current issuer or any other
+35 issuer; and
+36 (2) Without any requirement that the eligible individual
+2 12/11/2026 1:51:41 PM ANS039
+
+SB12
+1 maintain coverage with the same issuer or an affiliate of the same issuer.
+2 (e) An eligible individual is not required, as a condition of
+3 eligibility under this section, to:
+4 (1) Experience a gap in coverage;
+5 (2) Avoid a gap in coverage or maintain continuous coverage;
+6 (3) Terminate the eligible individual’s existing Medicare
+7 supplement policy before applying for replacement coverage; or
+8 (4) Satisfy any additional condition or requirement not stated
+9 in this section.
+10 (f)(1) An issuer shall allow an eligible individual who applies during
+11 the birthday rule period to request an effective date for the replacement
+12 Medicare supplement policy or certificate that is:
+13 (A) No earlier than the first day of the month following
+14 the date the issuer receives the application; and
+15 (B) Consistent with the issuer’s standard administrative
+16 processing rules, if those rules do not operate to defeat the guaranteed-
+17 issue right created by this section.
+18 (2) The eligible individual may request termination of the
+19 existing Medicare supplement policy or certificate to be effective on the
+20 same date the replacement coverage becomes effective.
+21 (g)(1) The commissioner may promulgate rules to implement this
+22 section.
+23 (2) The promulgation of rules by the commissioner under
+24 subdivision (g)(1) of this section may include without limitation rules that
+25 establish:
+26 (A) Reasonable standards to determine same or lesser
+27 benefits across standardized Medicare supplement benefit plans, including
+28 plans that are no longer marketed but remain in force;
+29 (B) Orderly replacement coverage and consumer disclosures
+30 consistent with this subchapter;
+31 (C) Issuer notice requirements under subsection (h) of
+32 this section, including timing, form, and delivery;
+33 (D) Reasonable processing standards and time frames for
+34 applications submitted under this section;
+35 (E) Requirements for record retention, reporting, and
+36 auditing necessary to verify compliance; and
+3 12/11/2026 1:51:41 PM ANS039
+
+SB12
+1 (F) Procedures for enforcement and penalties under
+2 subsection (i) of this section.
+3 (h)(1) An issuer shall provide written notice to each eligible
+4 individual insured under a Medicare supplement policy or certificate issued
+5 by the issuer of the rights provided under this section.
+6 (2) The notice under subdivision (h)(1) of this section shall:
+7 (A) Be provided not less than thirty (30) days before the
+8 eligible individual’s birthday and include the dates of the birthday rule
+9 period; and
+10 (B) Include a statement that an eligible individual may:
+11 (i) Apply for a replacement Medicare supplement
+12 policy or certificate with the same or lesser benefits on a guaranteed-issue
+13 basis without medical underwriting; and
+14 (ii) Change issuers.
+15 (3) The commissioner may adopt rules establishing the form and
+16 minimum content of the notice under subdivision (h)(1) of this section and
+17 permitting electronic delivery of the notice upon consumer consent.
+18 (i)(1) A violation of this section or a rule adopted under this
+19 section is subject to enforcement by the commissioner under the Arkansas
+20 Insurance Code.
+21 (2)(A) In addition to any other remedies available by law, after
+22 notice and opportunity for hearing, the commissioner may impose a civil
+23 penalty of not less than fifty thousand dollars ($50,000) per affected
+24 consumer for each violation of this section.
+25 (B) Each affected consumer constitutes a separate
+26 violation of this section.
+27 (3) After notice and opportunity for hearing, the commissioner
+28 may suspend or revoke an issuer’s authority to transact insurance business in
+29 this state for a willful or repeated violation of this section or a rule
+30 adopted under this section.
+31
+32 SECTION 3. DO NOT CODIFY. EFFECTIVE DATE.
+33 This act is effective on and after January 1, 2028.
+34
+35
+36
+4 12/11/2026 1:51:41 PM ANS039
