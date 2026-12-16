@@ -1,0 +1,52 @@
+Title: 
+Official Title: 
+Source: versions - HB 1029
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1029
+4
+5 By: Representative J. Richardson
+6 By: Senator D. Wallace
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO AMEND THE ARKANSAS CODE TO INCLUDE GENETIC
+10 COUNSELING IN THE DEFINITION OF "GENETIC TESTING FOR
+11 AN INHERITED GENE MUTATION" AS THE DEFINITION APPLIES
+12 TO REQUIRED INSURANCE COVERAGE FOR TESTING FOR THAT
+13 CONDITION; AND FOR OTHER PURPOSES.
+14
+15
+Subtitle
+16
+17 TO INCLUDE GENETIC COUNSELING IN THE
+18 DEFINITION OF "GENETIC TESTING FOR AN
+19 INHERITED GENE MUTATION" AS THE
+20 DEFINITION APPLIES TO REQUIRED INSURANCE
+21 COVERAGE FOR TESTING FOR THAT CONDITION.
+22
+23 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+24
+25 SECTION 1. Arkansas Code § 23-79-3501(3), concerning the definition of
+26 "genetic testing for an inherited gene mutation" as the definition applies to
+27 required insurance coverage for testing for that condition, is amended to
+28 read as follows:
+29 (3)(A) “Genetic testing for an inherited gene mutation” means
+30 testing for an inherited gene mutation associated with an increased risk of
+31 cancer.
+32 (B) "Genetic testing for an inherited gene mutation"
+33 includes genetic counseling services provided by a licensed genetic counselor
+34 or other healthcare provider who is appropriately trained and qualified in
+35 cancer genetics within the scope of practice of the licensed genetic
+36 counselor or other healthcare provider;
+*ANS064*
+12/15/2026 10:38:19 AM ANS064

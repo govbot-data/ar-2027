@@ -1,0 +1,208 @@
+Title: 
+Official Title: 
+Source: versions - HB 1028
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1028
+4
+5 By: Representative Dalby
+6 By: Senator A. Clark
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO PROHIBIT COLLECTION OF RETIREMENT BENEFITS
+10 BY JUDGES WHO HAVE BEEN CONVICTED OF A PUBLIC TRUST
+11 CRIME; AND FOR OTHER PURPOSES.
+12
+13
+Subtitle
+14
+15 TO PROHIBIT COLLECTION OF RETIREMENT
+16 BENEFITS BY JUDGES WHO HAVE BEEN
+17 CONVICTED OF A PUBLIC TRUST CRIME.
+18
+19
+20 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+21
+22 SECTION 1. Arkansas Code Title 24, Chapter 4, Subchapter 7, is amended
+23 to add an additional section to read as follows:
+24 24-4-753. Forfeiture of retirement benefits in connection with public
+25 trust crime while holding office as district judge.
+26 (a) As used in this section:
+27 (1)(A) "Benefit" means a monthly payment made to a retirant or
+28 the beneficiary of a member or retirant by the Arkansas Public Employees'
+29 Retirement System.
+30 (B) "Benefit" does not include employee contributions to
+31 the Arkansas Public Employees' Retirement System;
+32 (2) "Member" means a person who is included in the membership of
+33 the Arkansas Public Employees' Retirement System;
+34 (3) "Public trust crime" means a crime described in Arkansas
+35 Constitution, Article 5, § 9; and
+36 (4) "Retirant" means a member who retires with a benefit payable
+*MBM025*
+12/15/2026 8:08:54 AM MBM025
+
+HB1028
+1 from funds of the Arkansas Public Employees' Retirement System.
+2 (b)(1) A member, retirant, or beneficiary forfeits his or her right to
+3 benefit payments under the Arkansas Public Employees' Retirement System if
+4 the member or retirant pleads guilty or nolo contendere to or is found guilty
+5 of a public trust crime occurring while the member or retirant held office as
+6 a district judge in this state.
+7 (2) In the event a member or retirant forfeits his or her right
+8 to benefits under subdivision (b)(1) of this section, he or she:
+9 (A) Shall be entitled to a refund of all contributions
+10 paid by him or her into the Arkansas Public Employees' Retirement System; and
+11 (B) Is not entitled to any interest accumulated from his
+12 or her contributions to the Arkansas Public Employees' Retirement System.
+13 (3)(A) If the Arkansas Public Employees' Retirement System finds
+14 that a member, retirant, or beneficiary has forfeited his or her right to
+15 benefit payments from the Arkansas Public Employees' Retirement System under
+16 subdivision (b)(1) of this section, the Arkansas Public Employees' Retirement
+17 System shall:
+18 (i) Not make benefit payments to the member,
+19 retirant, or beneficiary; and
+20 (ii) Refund the employee contributions that were
+21 made by the member or retirant to the Arkansas Public Employees' Retirement
+22 System to:
+23 (a) The member or retirant; or
+24 (b) If deceased, the estate of the member or
+25 retirant if the member or retirant does not have a contingent beneficiary who
+26 may receive benefit payments under this chapter.
+27 (B) If a retirant is already receiving benefits, then his
+28 or her employee contributions, less benefits received by the retirant through
+29 the Arkansas Public Employees' Retirement System, shall be refunded to him or
+30 her in full.
+31 (4)(A) The Arkansas Public Employees' Retirement System may make
+32 the refund of employee contributions to a member or retirant by a:
+33
+34 (i) Lump-sum payment to the member or retirant; or
+35 (ii) Series of monthly payments to the member or
+36 retirant in amounts equal to the amount the individual paid in to the
+2 12/15/2026 8:08:54 AM MBM025
+
+HB1028
+1 retirement system.
+2 (B) The Arkansas Public Employees' Retirement System shall
+3 make the refund of employee contributions to the estate of a member or
+4 retirant by a lump-sum payment to the estate of the member or retirant.
+5 (C) Payments made under subdivision (b)(4)(A) of this
+6 section shall cease when the member or retirant is fully reimbursed for his
+7 or her employee contributions paid in to the Arkansas Public Employees'
+8 Retirement System.
+9 (c)(1) If a member, retirant, or beneficiary appeals his or her
+10 conviction for an offense described under subdivision (b)(1) of this section,
+11 benefit payments shall not be paid to the member, retirant, or beneficiary
+12 unless the appeal results in a reversal of the conviction.
+13 (2)(A) If the conviction of a member, retirant, or beneficiary
+14 for an offense described under subdivision (b)(1) of this section is
+15 reversed, the Arkansas Public Employees' Retirement System may make benefit
+16 payments to the member, retirant, or beneficiary upon repayment of
+17 accumulated contributions to the Arkansas Public Employees' Retirement
+18 System.
+19 (B) If the conviction of a member, retirant, or
+20 beneficiary for an offense described under subdivision (b)(1) of this section
+21 is affirmed, the Arkansas Public Employees' Retirement System shall not make
+22 benefit payments in excess of the refund of contributions described in
+23 subdivision (b)(3) of this section to the member, retirant, or beneficiary.
+24
+25 SECTION 2. Arkansas Code Title 24, Chapter 8, Subchapter 2, is amended
+26 to add an additional section to read as follows:
+27 24-8-231. Forfeiture of retirement benefits in connection with public
+28 trust crime.
+29 (a) As used in this section:
+30 (1)(A) "Benefit" means a monthly payment made to a retirant or
+31 the beneficiary of a member or retirant by the Arkansas Judicial Retirement
+32 System.
+33 (B) "Benefit" does not include employee contributions to
+34 the Arkansas Judicial Retirement System;
+35 (2) "Judicial office" means the following offices, whether
+36 elected or appointed:
+3 12/15/2026 8:08:54 AM MBM025
+
+HB1028
+1 (A) Justice of the Supreme Court;
+2 (B) Judge of the Court of Appeals; or
+3 (C) Circuit judge;
+4 (3) "Member" means a person who is included in the membership of
+5 the Arkansas Judicial Retirement System;
+6 (4) "Public trust crime" means a crime described in Arkansas
+7 Constitution, Article 5, § 9; and
+8 (5) "Retirant" means a member who retires with a benefit payable
+9 from funds of the Arkansas Judicial Retirement System.
+10 (b)(1) A member, retirant, or beneficiary forfeits his or her right to
+11 benefit payments under the Arkansas Judicial Retirement System if the member
+12 or retirant pleads guilty or nolo contendere to or is found guilty of a
+13 public trust crime occurring while the member or retirant held judicial
+14 office in this state.
+15 (2) In the event a member or retirant forfeits his or her right
+16 to benefits under subdivision (b)(1) of this section, he or she:
+17 (A) Shall be entitled to a refund of all contributions
+18 paid by him or her into the Arkansas Judicial Retirement System; and
+19 (B) Is not entitled to any interest accumulated from his
+20 or her contributions to the Arkansas Judicial Retirement System.
+21 (3)(A) If the Arkansas Judicial Retirement System finds that a
+22 member, retirant, or beneficiary has forfeited his or her right to benefit
+23 payments from the Arkansas Judicial Retirement System under subdivision
+24 (b)(1) of this section, the Arkansas Judicial Retirement System shall:
+25 (i) Not make benefit payments to the member,
+26 retirant, or beneficiary; and
+27 (ii) Refund the employee contributions that were
+28 made by the member or retirant to the Arkansas Judicial Retirement System to:
+29 (a) The member or retirant; or
+30 (b) If deceased, the estate of the member or
+31 retirant if the member or retirant does not have a contingent beneficiary who
+32 may receive benefit payments under this chapter.
+33 (B) If a retirant is already receiving benefits, then his
+34 or her employee contributions, less benefits received by the retirant through
+35 the Arkansas Judicial Retirement System, shall be refunded to him or her in
+36 full.
+4 12/15/2026 8:08:54 AM MBM025
+
+HB1028
+1 (4)(A) The Arkansas Judicial Retirement System may make the
+2 refund of employee contributions to a member or retirant by a:
+3 (i) Lump-sum payment to the member or retirant; or
+4 (ii) Series of monthly payments to the member or
+5 retirant in amounts equal to the amount the individual paid in to the
+6 retirement system.
+7 (B) The Arkansas Judicial Retirement System shall make the
+8 refund of employee contributions to the estate of a member or retirant by a
+9 lump-sum payment to the estate of the member or retirant.
+10 (C) Payments made under subdivision (b)(4)(A) of this
+11 section shall cease when the member or retirant is fully reimbursed for his
+12 or her employee contributions paid in to the Arkansas Judicial Retirement
+13 System.
+14 (c)(1) If a member, retirant, or beneficiary appeals his or her
+15 conviction for an offense described under subdivision (b)(1) of this section,
+16 benefit payments shall not be paid to the member, retirant, or beneficiary
+17 unless the appeal results in a reversal of the conviction.
+18 (2)(A) If the conviction of a member, retirant, or beneficiary
+19 for an offense described under subdivision (b)(1) of this section is
+20 reversed, the Arkansas Judicial Retirement System may make benefit payments
+21 to the member, retirant, or beneficiary upon repayment of accumulated
+22 contributions to the Arkansas Judicial Retirement System.
+23 (B) If the conviction of a member, retirant, or
+24 beneficiary for an offense described under subdivision (b)(1) of this section
+25 is affirmed, the Arkansas Judicial Retirement System shall not make benefit
+26 payments in excess of the refund of contributions described in subdivision
+27 (b)(3) of this section to the member, retirant, or beneficiary.
+28
+29 SECTION 3. DO NOT CODIFY. RETROACTIVE APPLICATION OF ACT. This act
+30 shall be construed to apply retroactively.
+31
+32
+33
+34
+35
+36
+5 12/15/2026 8:08:54 AM MBM025

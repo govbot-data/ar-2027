@@ -1,0 +1,52 @@
+Title: 
+Official Title: 
+Source: versions - SB 13
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 SENATE BILL 13
+4
+5 By: Senator Shephard
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO ESTABLISH ENHANCED PUBLIC NOTIFICATION
+10 REQUIREMENTS FOR PROPOSED DATA CENTERS AND EXPANSIONS
+11 OF EXISTING DATA CENTERS; TO PROVIDE OPPORTUNITIES
+12 FOR PUBLIC INPUT; AND FOR OTHER PURPOSES.
+13
+14
+Subtitle
+15
+16 TO ESTABLISH ENHANCED PUBLIC
+17 NOTIFICATION REQUIREMENTS FOR DATA
+18 CENTERS; AND TO PROVIDE OPPORTUNITIES
+19 FOR PUBLIC INPUT.
+20
+21
+22 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+23
+24 SECTION 1. The purpose of this act is to establish enhanced public
+25 notification requirements for proposed data centers and expansions of
+26 existing data centers and to provide affected residents and local governments
+27 with timely notice and meaningful opportunities for public input.
+28
+29
+30
+31
+32
+33
+34
+35
+36
+*SSS086*
+12/15/2026 9:32:41 AM SSS086
