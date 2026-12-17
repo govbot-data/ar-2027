@@ -1,0 +1,130 @@
+Title: 
+Official Title: 
+Source: versions - HB 1030
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1030
+4
+5 By: Representative A. Collins
+6 By: Senator J. Boyd
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO ESTABLISH THE MEDICAID REIMBURSEMENT RATE
+10 REVIEW ACT OF 2027; TO PROVIDE FOR ANNUAL MEDICAID
+11 REIMBURSEMENT RATE REVIEWS OF MEDICAID REIMBURSEMENT
+12 RATES AND METHODOLOGIES; TO DECLARE AN EMERGENCY; AND
+13 FOR OTHER PURPOSES.
+14
+15
+Subtitle
+16
+17 TO ESTABLISH THE MEDICAID REIMBURSEMENT
+18 RATE REVIEW ACT OF 2027; TO PROVIDE FOR
+19 ANNUAL MEDICAID REIMBURSEMENT RATE
+20 REVIEWS OF MEDICAID REIMBURSEMENT RATES
+21 AND METHODOLOGIES; AND TO DECLARE AN
+22 EMERGENCY.
+23
+24
+25 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+26
+27 SECTION 1. Arkansas Code Title 20, Chapter 77, is amended to add an
+28 additional subchapter to read as follows:
+29 Subchapter 30 — Medicaid Reimbursement Rate Review Act of 2027
+30
+31 20-77-3001. Title.
+32 This subchapter shall be known and may be cited as the “Medicaid
+33 Reimbursement Rate Review Act of 2027".
+34
+35 20-77-3002. Reimbursement rate review.
+36 (a) The Department of Human Services shall establish a systematic
+*JMB152*
+12/16/2026 2:37:41 PM JMB152
+
+HB1030
+1 approach to review Medicaid reimbursement rates for all types of Medicaid
+2 providers on a regular, periodic schedule.
+3 (b) The Medicaid reimbursement rate review shall:
+4 (1) Ensure that Medicaid reimbursement rates under the service
+5 categories reported to the Centers for Medicare & Medicaid Services by the
+6 department are reviewed at least once every four (4) years;
+7 (2) Consider the availability and access to care in each
+8 geographic region of the state;
+9 (3) Reward efficiency and quality of care; and
+10 (4) Ensure substantiality of the overall state healthcare system
+11 by attracting a sufficient number of providers to deliver quality services.
+12 (c)(1) If the Medicaid reimbursement rate review results in a rate
+13 that is lower than the corresponding Medicare reimbursement rate for the
+14 state, then the department shall seek approval for the reimbursement rate
+15 from the Legislative Council before setting or implementing the reimbursement
+16 rate.
+17 (2) If the Legislative Council does not approve the
+18 reimbursement rate under subdivision (c)(1) of this section, the department
+19 shall set the reimbursement rate at the corresponding Medicare rate.
+20 (d) The department may require the submission of cost reports,
+21 Medicaid provider surveys, and other materials and data in order to complete
+22 the Medicaid reimbursement rate review.
+23 (e) In advance of any Medicaid reimbursement rate review, the
+24 department shall report the Medicaid provider types to be reviewed in a
+25 quarterly report to:
+26 (1) The Legislative Council;
+27 (2) The Bureau of Legislative Research; and
+28 (3) Arkansas Legislative Audit.
+29
+30 SECTION 2. EMERGENCY CLAUSE. It is found and determined by the
+31 General Assembly of the State of Arkansas that increases in the minimum wage
+32 have put Medicaid providers at risk of being unable to continue to provide
+33 healthcare services with current Medicaid reimbursement rates; that a
+34 reimbursement rate review in response to the increases in the minimum wage
+35 should be implemented as soon as possible in order to allow Medicaid
+36 providers to continue to provide services to Medicaid beneficiaries; that
+2 12/16/2026 2:37:41 PM JMB152
+
+HB1030
+1 this act requires the Department of Human Services to implement a
+2 reimbursement rate review methodology and procedure; that this act requires
+3 the department to establish a Medicaid reimbursement rate review; that the
+4 establishment of the Medicaid reimbursement rate review may require the
+5 department to promulgate rules or submit a state plan amendment or waiver, or
+6 both; and that this act is immediately necessary because the department needs
+7 to be able to promulgate rules or submit a state plan amendment request or
+8 waiver request, or both, at the earliest possible date to ensure certainty in
+9 the reimbursement rates of the Arkansas Medicaid Program. Therefore, an
+10 emergency is declared to exist, and this act being immediately necessary for
+11 the preservation of the public peace, health, and safety shall become
+12 effective on:
+13 (1) The date of its approval by the Governor;
+14 (2) If the bill is neither approved nor vetoed by the Governor,
+15 the expiration of the period of time during which the Governor may veto the
+16 bill; or
+17 (3) If the bill is vetoed by the Governor and the veto is
+18 overridden, the date the last house overrides the veto.
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+3 12/16/2026 2:37:41 PM JMB152
