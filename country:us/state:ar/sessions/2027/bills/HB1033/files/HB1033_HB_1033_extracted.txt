@@ -1,0 +1,169 @@
+Title: 
+Official Title: 
+Source: versions - HB 1033
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1033
+4
+5 By: Representative Ray
+6 By: Senator J. Dotson
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO AMEND THE LAW CONCERNING THE NET OPERATING
+10 LOSS INCOME TAX DEDUCTION; TO INCREASE THE CARRY-
+11 FORWARD PERIOD FOR THE NET OPERATING LOSS INCOME TAX
+12 DEDUCTION; AND FOR OTHER PURPOSES.
+13
+14
+Subtitle
+15
+16 TO AMEND THE LAW CONCERNING THE NET
+17 OPERATING LOSS INCOME TAX DEDUCTION; AND
+18 TO INCREASE THE CARRY-FORWARD PERIOD FOR
+19 THE NET OPERATING LOSS INCOME TAX
+20 DEDUCTION.
+21
+22
+23 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+24
+25 SECTION 1. DO NOT CODIFY. Legislative findings.
+26 The General Assembly finds that:
+27 (1) The state's income tax laws should be amended to modernize
+28 and simplify the tax code, increase Arkansas's competitiveness, create jobs,
+29 and ensure fairness to all taxpayers;
+30 (2) Net operating loss carry-forward provisions promote tax
+31 neutrality by reducing tax burdens on businesses with cyclical income streams
+32 or exposure to economic downturns, regardless of size or age;
+33 (3) Longer net operating loss carry-forward provisions promote
+34 longevity and facilitate future growth in start-up businesses, expansion of
+35 existing operations, and new facility locations; and
+36 (4) Federal net operating losses are carried forward
+*JLL095*
+12/17/2026 7:55:38 AM JLL095
+
+HB1033
+1 indefinitely up to eighty percent (80%) in one (1) year, and many states
+2 conform to the federal law or provide uncapped twenty-year carry-forward
+3 periods, while Arkansas is in the minority with a ten-year carry-forward
+4 period.
+5
+6 SECTION 2. Arkansas Code § 15-4-2404(a), concerning the net operating
+7 loss deduction carry-forward period for certain steel manufacturers, is
+8 amended to read as follows:
+9 (a) Taxpayers qualified for the benefits of this subchapter and
+10 entitled to a net operating loss deduction as provided in § 26-51-427 may
+11 carry forward that deduction to the next-succeeding taxable year following
+12 the year of the net operating loss and annually thereafter for a total period
+13 of ten (10) twenty (20) years or until the net operating loss has been
+14 exhausted, whichever is earlier.
+15
+16 SECTION 3. Arkansas Code § 26-51-427(1)(C)(i), concerning the carry-
+17 forward period for the income tax deduction for net operating loss, is
+18 amended to read as follows:
+19 (C)(i) For net operating losses occurring in taxable years
+20 beginning on or after January 1, 2020, the net operating loss may be carried
+21 over to the next succeeding taxable year and annually thereafter for the
+22 following number of years next succeeding the tax year of the net operating
+23 loss or until the net operating loss has been exhausted or absorbed by the
+24 taxable income of a succeeding year, whichever is earlier:
+25 (a) For net operating losses occurring in the
+26 tax year beginning January 1, 2020, a total period of eight (8) years; and
+27 (b) For net operating losses occurring in tax
+28 years beginning on or after January 1, 2021, a total period of ten (10)
+29 years; and
+30 (c) For net operating losses occurring in tax
+31 years beginning on or after January 1, 2027, a total period of twenty (20)
+32 years.
+33
+34 SECTION 4. Arkansas Code § 26-51-427(1)(E)(ii), concerning the carry-
+35 forward period for the income tax deduction for net operating loss, is
+36 amended to read as follows:
+2 12/17/2026 7:55:38 AM JLL095
+
+HB1033
+1 (ii) In the case of a qualified medical company, a
+2 net operating loss for any taxable year shall be a net operating loss
+3 carryover to each of the fifteen (15) twenty (20) taxable years following the
+4 taxable year of the loss.
+5
+6 SECTION 5. Arkansas Code § 26-51-427(1)(E)(iv), concerning the carry-
+7 forward period for the income tax deduction for net operating loss, is
+8 amended to read as follows:
+9 (iv) The net operating loss provisions stated in
+10 this subdivision (1)(E), which resulted from the operation of a qualified
+11 medical company, are effective for taxable years beginning on and after
+12 January 1, 1987 2027;
+13
+14 SECTION 6. Arkansas Code § 26-51-1203(a), concerning the carry-forward
+15 period for the net operating loss deduction for certain steel mills, is
+16 amended to read as follows:
+17 (a) Taxpayers qualified under § 26-51-1202(a) and (b), entitled to a
+18 net operating loss deduction as provided in § 26-51-427, may carry forward
+19 that deduction to the next succeeding taxable year following the year of the
+20 net operating loss and annually thereafter for a total period of ten (10)
+21 twenty (20) years or until the net operating loss has been exhausted,
+22 whichever is earlier.
+23
+24 SECTION 7. Arkansas Code § 26-51-1213(a), concerning the carry-forward
+25 period for the net operating loss deduction for certain steel mills, is
+26 amended to read as follows:
+27 (a) Taxpayers qualified under § 26-51-1212(2) and entitled to a net
+28 operating loss deduction as provided in § 26-51-427 may carry forward that
+29 deduction to the next-succeeding taxable year following the year of such net
+30 operating loss and annually thereafter for a total period of ten (10) twenty
+31 (20) years or until such net operating loss has been exhausted, whichever is
+32 earlier.
+33
+34 SECTION 8. Arkansas Code § 26-52-913 is amended to read as follows:
+35 26-52-913. Net operating loss deduction — Carry forward.
+36 Taxpayers qualified under § 26-52-912(2) and entitled to a net
+3 12/17/2026 7:55:38 AM JLL095
+
+HB1033
+1 operating loss deduction as provided in § 26-51-427 may carry forward that
+2 deduction to the next-succeeding taxable year following the year of the net
+3 operating loss and annually thereafter for a total period of ten (10) twenty
+4 (20) years or until the net operating loss has been exhausted, whichever is
+5 earlier. The net operating loss deduction must be carried forward in the
+6 order named above.
+7
+8 SECTION 9. EFFECTIVE DATE. Sections 1–8 of this act are effective for
+9 tax years beginning on or after January 1, 2027.
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+4 12/17/2026 7:55:38 AM JLL095
