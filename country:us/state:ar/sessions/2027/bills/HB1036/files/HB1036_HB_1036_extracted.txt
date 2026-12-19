@@ -1,0 +1,52 @@
+Title: 
+Official Title: 
+Source: versions - HB 1036
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1036
+4
+5 By: Representative C. Cooper
+6 By: Senator J. Payton
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO CLARIFY THE USE OF INSURANCE PROCEEDS; AND
+10 FOR OTHER PURPOSES.
+11
+12
+Subtitle
+13
+14 TO CLARIFY THE USE OF INSURANCE
+15 PROCEEDS.
+16
+17
+18 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+19
+20 SECTION 1. Arkansas Code § 23-89-216, concerning notice concerning the
+21 use of insurance proceeds, is amended to add an additional subsection to read
+22 as follows:
+23 (c) If a motor vehicle is damaged in an occurrence covered by a motor
+24 vehicle insurance policy, whether the motor vehicle insurance policy is the
+25 motor vehicle insurance policy of the owner of the damaged motor vehicle or a
+26 third-party motor vehicle insurance policy whose named insured is at fault
+27 for causing the damage to the motor vehicle, and no perfected lien or other
+28 security interest exists against the motor vehicle, the owner of the damaged
+29 motor vehicle may request the insurer to make payment for the covered damage
+30 either:
+31 (1) To the motor vehicle owner; or
+32 (2) To the motor vehicle repair shop selected by the owner of
+33 the damaged motor vehicle.
+34
+35
+36
+*ANS155*
+12/18/2026 8:40:27 AM ANS155

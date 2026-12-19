@@ -1,0 +1,52 @@
+Title: 
+Official Title: 
+Source: versions - HB 1037
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1037
+4
+5 By: Representatives Wooten, C. Fite
+6 By: Senator Simon
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO DESIGNATE THE CHICKAMAUGA NATION AS A
+10 STATE-RECOGNIZED TRIBE; AND FOR OTHER PURPOSES.
+11
+12
+Subtitle
+13
+14 TO DESIGNATE THE CHICKAMAUGA NATION AS A
+15 STATE-RECOGNIZED TRIBE.
+16
+17
+18 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+19
+20 SECTION 1. Arkansas Code Title 1, Chapter 4, Subchapter 1, is amended
+21 to add an additional section to read as follows:
+22 1-4-143. State-recognized tribe.
+23 The Chickamauga Nation, having lived in the geographical area now known
+24 as the State of Arkansas even before Arkansas became a state, is designated
+25 as a state-recognized tribe.
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+*JLL072*
+12/18/2026 11:43:01 AM JLL072

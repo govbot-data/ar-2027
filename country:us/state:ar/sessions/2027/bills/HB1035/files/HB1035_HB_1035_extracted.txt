@@ -1,0 +1,130 @@
+Title: 
+Official Title: 
+Source: versions - HB 1035
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1035
+4
+5 By: Representative Wooten
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT CONCERNING A LICENSE TO CARRY A CONCEALED
+10 HANDGUN; TO REMOVE THE REQUIREMENT TO PARTICIPATE IN
+11 TRAINING TO RENEW A LICENSE TO CARRY A CONCEALED
+12 HANDGUN; TO REMOVE THE REQUIREMENT TO CARRY A
+13 PHYSICAL LICENSE TO CARRY A CONCEALED HANDGUN; AND
+14 FOR OTHER PURPOSES.
+15
+16
+Subtitle
+17
+18 TO REMOVE THE REQUIREMENT TO PARTICIPATE
+19 IN TRAINING TO RENEW A LICENSE TO CARRY
+20 A CONCEALED HANDGUN; AND TO REMOVE THE
+21 REQUIREMENT TO CARRY A PHYSICAL LICENSE
+22 TO CARRY A CONCEALED HANDGUN.
+23
+24 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+25
+26 SECTION 1. Arkansas Code § 5-73-301(1), concerning the definition of
+27 acceptable electronic format with regard to concealed handguns, is repealed.
+28 (1) “Acceptable electronic format” means an electronic image
+29 produced on the person's own cellular phone or other type of portable
+30 electronic device that displays all of the information on a concealed handgun
+31 license as clearly as an original concealed handgun license;
+32
+33 SECTION 2. Arkansas Code § 5-73-312(a)(2), concerning revocation of a
+34 license to carry a concealed handgun, is amended to read as follows:
+35 (2)(A) Any law enforcement officer making an arrest of a
+36 licensee for a violation of this subchapter or any other statutory violation
+*CEB049*
+12/16/2026 3:34:14 PM CEB049
+
+HB1035
+1 that requires revocation of a license to carry a concealed handgun shall
+2 confiscate the license and forward it to notify the Director of the Division
+3 of Arkansas State Police.
+4 (B) The license shall be held until a determination of the
+5 charge is finalized, with the appropriate disposition of the license after
+6 the determination.
+7
+8 SECTION 3. Arkansas Code § 5-73-313(a), concerning the requirements to
+9 renew a license to carry a concealed handgun, is amended to read as follows:
+10 (a) Except as provided in subdivision (f)(1) of this section, the
+11 licensee may renew his or her license no more than ninety (90) days prior to
+12 the expiration date by submitting to the Division of Arkansas State Police:
+13 (1) A renewal form prescribed by the division;
+14 (2) A verified statement that the licensee remains qualified
+15 pursuant to the criteria specified in §§§ 5-73-308(a) and § 5-73-309;
+16 (3) A renewal fee of twenty-five dollars ($25.00);
+17 (4) A certification or training form properly completed by the
+18 licensee's training instructor reflecting that the licensee's training was
+19 conducted; and
+20 (5)(4) A digital photograph of the licensee or a release
+21 authorization to obtain a digital photograph of the licensee from another
+22 source.
+23
+24 SECTION 4. Arkansas Code § 5-73-314 is amended to read as follows:
+25 5-73-314. Lost, destroyed, or duplicate license — Change of address.
+26 (a) Within thirty (30) days after the changing of a permanent address,
+27 or within thirty (30) days after having a license to carry a concealed
+28 handgun lost, the licensee shall notify the Director of the Division of
+29 Arkansas State Police in writing of the change or loss.
+30 (b) If a license to carry a concealed handgun is lost or destroyed, or
+31 a duplicate is requested, the person to whom the license to carry a concealed
+32 handgun was issued shall comply with the provisions of subsection (a) of this
+33 section and may obtain a duplicate license or replacement license upon:
+34 (1) Paying the Division of Arkansas State Police a fee
+35 established by the director under the Arkansas Administrative Procedure Act,
+36 § 25-15-201 et seq.; and
+2 12/16/2026 3:34:14 PM CEB049
+
+HB1035
+1 (2) Furnishing a notarized statement to the division that the
+2 license to carry a concealed handgun has been lost or destroyed or that a
+3 duplicate is requested.
+4 (c) The fee described in subdivision (b)(1) of this section shall be
+5 reduced by fifty percent (50%) if a person sixty-five (65) years of age or
+6 older is requesting a replacement or duplicate license under this section.
+7
+8 SECTION 5. Arkansas Code § 5-73-315(b), concerning the
+9 responsibilities of the licensee while carrying a concealed handgun, is
+10 amended to read as follows:
+11 (b) The licensee shall:
+12 (1) Carry the license, or an electronic copy of the license in
+13 an acceptable electronic format, together with valid identification, at any
+14 time when the licensee is carrying a concealed handgun; and
+15 (2) Display both the license, or an the electronic copy of the
+16 license in an acceptable electronic format, and proper identification upon
+17 demand by a law enforcement officer.
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+3 12/16/2026 3:34:14 PM CEB049

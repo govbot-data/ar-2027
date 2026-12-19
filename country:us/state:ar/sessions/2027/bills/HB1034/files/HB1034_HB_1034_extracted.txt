@@ -1,0 +1,130 @@
+Title: 
+Official Title: 
+Source: versions - HB 1034
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1034
+4
+5 By: Representative Wooten
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO CREATE THE ARKANSAS SAFE AND ACCESSIBLE
+10 CHANGING STATION ACT; TO ENSURE THE ACCESSIBILITY OF
+11 CHANGING STATIONS BY CAREGIVERS, PARENTS, AND
+12 INDIVIDUALS REQUIRING DEPENDENT CARE; AND FOR OTHER
+13 PURPOSES.
+14
+15
+Subtitle
+16
+17 TO CREATE THE ARKANSAS SAFE AND
+18 ACCESSIBLE CHANGING STATION ACT.
+19
+20
+21 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+22
+23 SECTION 1. Arkansas Code Title 20, Chapter 27, is amended to add an
+24 additional subchapter to read as follows:
+25
+26 Subchapter 28 — Arkansas Safe and Accessible Changing Station Act
+27
+28 20-27-2801. Title.
+29 This subchapter shall be known and may be cited as the "Arkansas Safe
+30 and Accessible Changing Station Act".
+31
+32 20-27-2802. Legislative intent.
+33 The General Assembly intends to ensure the health, safety, and
+34 accessibility of caregivers, parents, and individuals requiring dependent
+35 care by requiring changing stations in public restrooms throughout this
+36 state.
+*JMB136*
+12/16/2026 2:34:45 PM JMB136
+
+HB1034
+1
+2
+3 20-27-2803. Definitions.
+4 As used in this subchapter:
+5 (1) "Changing station" means an adjustable changing table placed
+6 within an enclosed restroom facility or other similar private facility that
+7 is for changing a child's diaper or providing personal care to an adult;
+8 (2) “Public accommodation” means a business, accommodation,
+9 refreshment, entertainment, recreation, or transportation facility where a
+10 good, service, facility, privilege, advantage, or accommodation is offered,
+11 sold, or otherwise made available to the public; and
+12 (3) "Public building" means a structure occupied by an agency of
+13 the State of Arkansas or its political subdivisions.
+14
+15 20-27-2804. Requirements.
+16 (a)(1) A public building, public accommodation, and publicly
+17 accessible restroom in this state shall provide at least one (1) safe,
+18 sanitary, and structurally sound changing station accessible to female and
+19 male caregivers by either:
+20 (A) Providing a single-occupancy family restroom
+21 containing a changing station available for use by both men and women; or
+22 (B) If restrooms are separated by gender, installing:
+23 (i) At least one (1) changing station in a women’s
+24 restroom; and
+25 (ii) At least one (1) changing station in a men’s
+26 restroom.
+27 (2) A public building or public accommodation shall provide a
+28 changing station on each floor of the public building or public accommodation
+29 open to the public.
+30 (b) A changing station shall:
+31 (1) Be commercial-grade and weight-bearing for safe use;
+32 (2) Be installed according to the manufacturer's safety
+33 guidelines;
+34 (3) Be sanitary, maintained, and in good repair;
+35 (4) Be accessible and compliant with the Americans with
+36 Disabilities Act of 1990, 40 U.S.C. § 12101 et seq., as existing on January
+2 12/16/2026 2:34:45 PM JMB136
+
+HB1034
+1 1, 2026, when applicable; and
+2 (5) Be located in a restroom available to the public.
+3
+4 20-27-2805. Applicability — Exemptions.
+5 (a) This subchapter shall apply to:
+6 (1) New construction upon issuance of building permits; and
+7 (2)(A) Existing public buildings and public accommodations
+8 within twenty-four (24) months of the effective date of this subchapter.
+9 (b) This subchapter shall not apply to:
+10 (1) A restroom that is not accessible to the public or is
+11 restricted to employees only; or
+12 (2) A historic building if structural limitations exist.
+13
+14 20-27-2806. Enforcement.
+15 The Department of Health shall:
+16 (1) Oversee compliance with this subchapter;
+17 (2) Send written notice to an entity maintaining a public
+18 building, public accommodation, or publicly accessible restroom that is not
+19 compliant with this subchapter to remedy the noncompliance within ninety (90)
+20 days of the written notice; and
+21 (3)(A) Assess penalties as determined by the department if an
+22 entity maintaining a public building, public accommodation, or publicly
+23 accessible restroom does not remedy the noncompliance within ninety (90) days
+24 of the written notice.
+25 (B) A penalty under subdivision (3)(A) of this section may
+26 include warnings or fines for continued noncompliance.
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+3 12/16/2026 2:34:45 PM JMB136

@@ -1,0 +1,247 @@
+Title: 
+Official Title: 
+Source: versions - HB 1038
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1038
+4
+5 By: Representative Underwood
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO CREATE THE SAFETY NET FRAUD PREVENTION ACT;
+10 TO EXPAND PROGRAM INTEGRITY IN WELFARE PROGRAMS; TO
+11 AMEND THE MEDICAID ELIGIBILITY VERIFICATION SYSTEM;
+12 AND FOR OTHER PURPOSES.
+13
+14
+Subtitle
+15
+16 TO CREATE THE SAFETY NET FRAUD
+17 PREVENTION ACT.
+18
+19
+20 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+21
+22 SECTION 1. Title.
+23 This act shall be known and may be cited as the "Safety Net Fraud
+24 Prevention Act".
+25
+26 SECTION 2. Arkansas Code § 20-76-215(c), concerning program integrity
+27 in the Supplemental Nutrition Assistance Program, is amended to read as
+28 follows:
+29 (c) The Department of Human Services shall review information from:
+30 (1) From the The Department of Health concerning individuals
+31 enrolled in assistance that indicates a change in circumstances, including
+32 without limitation death certificates, that may affect eligibility, on at
+33 least a monthly basis;
+34 (2) From the The Division of Workforce Services, the Department
+35 of Finance and Administration, the United States Department of Health and
+36 Human Services, the Office of Child Support Enforcement of the Revenue
+*JMB031*
+12/18/2026 9:20:00 AM JMB031
+
+HB1038
+1 Division of the Department of Finance and Administration, and the National
+2 Directory of New Hires concerning individuals enrolled in assistance that
+3 indicates a change in circumstances that may affect eligibility, including
+4 without limitation a change in employment or wages, on at least a quarterly
+5 basis;
+6 (3) From the The Division of Workforce Services concerning
+7 individuals enrolled in assistance that indicates a change in circumstances
+8 that may affect eligibility, including without limitation a change in
+9 employment or wages;
+10 (4) Concerning Returned mail by the United States Postal Service
+11 and the NOCOALink database concerning individuals enrolled in assistance that
+12 indicates a change in circumstances that may affect eligibility, including
+13 without limitation potential changes in residency as identified by out-of-
+14 state electronic benefit transfer transactions, on at least a monthly basis;
+15 and
+16 (5) From the The Department of Corrections and the Division of
+17 Correction concerning individuals enrolled in assistance that indicates a
+18 change in circumstances that may affect eligibility, on at least a monthly
+19 basis;
+20 (6) The Department of Finance and Administration concerning
+21 individuals enrolled in assistance that indicates a change in circumstances
+22 that may affect eligibility, including without limitation potential changes
+23 in income, wages, household composition, or residency as identified by tax
+24 records, on at least an annual basis;
+25 (7) The Social Security Administration concerning earned income
+26 information, death register information, incarceration records, supplemental
+27 security income information, beneficiary records, earnings information, and
+28 pension information, on at least an annual basis;
+29 (8) The United States Department of Housing and Urban
+30 Development concerning payment and earning information, on at least a monthly
+31 basis;
+32 (9) The Federal Bureau of Investigation concerning national
+33 fleeing felon information, on at least a monthly basis;
+34 (10)(A) Electronic benefit transfer transaction data to identify
+35 an individual making purchases exclusively out-of-state for a period longer
+36 than sixty (60) days.
+2 12/18/2026 9:20:00 AM JMB031
+
+HB1038
+1 (B) Except as prohibited by federal law, the Department of
+2 Human Services shall contact an individual who is identified under
+3 subdivision (c)(10)(A) of this section within thirty (30) days to determine
+4 whether he or she is residing in this state and remove an individual who is
+5 determined to not be residing in this state.
+6 (C) Within fifteen (15) days of a removal as described
+7 under subdivision (c)(10)(B) of this section, the Department of Human
+8 Services shall refer the instance to the United States Attorney's office for
+9 the district in which the individual claimed to reside; and
+10 (11)(A) The Systematic Alien Verification for Entitlements
+11 Program operated by the United States Citizenship and Immigration Services,
+12 or a successor program, concerning the citizenship or immigration status of
+13 an individual.
+14 (B) If an initial automated query under subdivision
+15 (c)(11)(A) of this section does not verify the citizenship or immigration
+16 status of an individual, the Department of Human Services shall request
+17 additional verification through the Systematic Alien Verification for
+18 Entitlements Program.
+19 (C) An individual shall have a reasonable opportunity
+20 period as required by federal law before his or her assistance is denied or
+21 terminated on the basis of citizenship or immigration status.
+22 (D) A determination under this section shall only apply to
+23 an individual whose citizenship or immigration status is not verified.
+24 (E) The Department of Human Services shall determine the
+25 eligibility of all members of a household.
+26
+27 SECTION 3. Arkansas Code § 20-76-215(f) and (g), concerning program
+28 integrity in the Supplemental Nutrition Assistance Program, are amended to
+29 read as follows:
+30 (f)(1) The Department of Human Services may execute a memorandum of
+31 understanding with any other state department, agency, or division for
+32 information required to be shared between agencies under this section.
+33 (2) This section does not prohibit the Department of Human
+34 Services from contracting with one (1) or more independent vendors to provide
+35 additional data or information that may indicate a change in circumstances
+36 that could affect eligibility.
+3 12/18/2026 9:20:00 AM JMB031
+
+HB1038
+1 (g)(1) Notwithstanding other provisions of law, a household receiving
+2 assistance shall be subject to change reporting and report changes in
+3 circumstances, established by 7 C.F.R. § 273.12(a)(1), as it existed on
+4 January 1, 2021, within ten (10) days of the date the change becomes known to
+5 the household unless the household is designated as a simplified reporting
+6 household.
+7 (2)(A) A household that is designated as a simplified reporting
+8 household shall be assigned a certification period of six (6) months or less.
+9 (B) The Department of Human Services shall begin phasing
+10 in the reduction in certification periods for simplified reporting households
+11 no later than September 1, 2022.
+12 (h)(1) The Department of Human Services shall set the certification
+13 periods for individuals as follows:
+14 (A) For a household containing an elderly or disabled
+15 member as defined under 7 C.F.R. § 271.2, as existing on January 1, 2027, at
+16 least once every twelve months;
+17 (B) For a household containing an individual who is
+18 admitted or sentenced to a substance abuse treatment center, at least once
+19 every three (3) months;
+20 (C) For a household that the Department of Human Services
+21 determines to have unstable circumstances or may become ineligible to receive
+22 benefits in the near future, at least once every two (2) months; and
+23 (D) For a household that does not meet the circumstances
+24 under subdivisions (h)(1)(A)-(C) of this section, once every four (4) months.
+25 (2) This section does not prohibit the Department of Human
+26 Services from adopting shorter certification periods than the certification
+27 periods listed under subdivision (h)(1) of this section.
+28 (i) The Department of Human Services shall not participate in the
+29 Elderly Simplified Application Project.
+30
+31 SECTION 4. Arkansas Code § 20-77-2104(c), concerning Medicaid
+32 eligibility verification, is amended to read as follows:
+33 (c) The Department of Human Services shall review information from:
+34 (1) From the The Department of Health concerning individuals
+35 enrolled in Medicaid assistance that indicates a change in circumstances,
+36 including without limitation death certificates, that may affect eligibility,
+4 12/18/2026 9:20:00 AM JMB031
+
+HB1038
+1 on at least a monthly basis;
+2 (2) From the The Division of Workforce Services and the
+3 Department of Finance and Administration concerning individuals enrolled in
+4 assistance that indicates a change in circumstances that may affect
+5 eligibility, including without limitation a change in employment or wages, on
+6 at least a quarterly basis;
+7 (3) Concerning Returned mail by the United States Postal Service
+8 and the NCOALink database concerning individuals enrolled in assistance that
+9 indicates a change in circumstances that may affect eligibility, including
+10 without limitation potential changes in residency as identified by out-of-
+11 state electronic benefit transfer transactions, on at least a monthly basis;
+12 and
+13 (4) From the The Department of Corrections and the Division of
+14 Correction concerning individuals enrolled in Medicaid assistance that
+15 indicates a change in circumstances that may affect eligibility, on at least
+16 a monthly basis;
+17 (5) The Department of Finance and Administration concerning
+18 individuals enrolled in assistance that indicates a change in circumstances
+19 that may affect eligibility, including without limitation potential changes
+20 in income, wages, household composition, or residency as identified by tax
+21 records, on at least an annual basis;
+22 (6) The Social Security Administration concerning earned income
+23 information, death register information, incarceration records, supplemental
+24 security income information, beneficiary records, earnings information, and
+25 pension information, on at least an annual basis;
+26 (7) The United States Department of Housing and Urban
+27 Development concerning payment and earning information, on at least a monthly
+28 basis;
+29 (8) The Federal Bureau of Investigation concerning national
+30 fleeing felon information, on at least a monthly basis;
+31 (9)(A) The Death Master File as required by 42 U.S.C. §
+32 1396a(a), as existing on January 1, 2027.
+33 (B) The Department of Human Services shall conduct a
+34 crosscheck regarding the Death Master File and the Arkansas Medicaid Program
+35 enrollment on at least a monthly basis to identify deceased Medicaid
+36 enrollees; and
+5 12/18/2026 9:20:00 AM JMB031
+
+HB1038
+1 (10)(A) The Systematic Alien Verification for Entitlements
+2 Program operated by the United States Citizenship and Immigration Services,
+3 or a successor program, concerning the citizenship or immigration status of
+4 an individual.
+5 (B) If an initial automated query under subdivision
+6 (c)(10)(A) of this section does not verify the citizenship or immigration
+7 status of an individual, the Department of Human Services shall request
+8 additional verification through the Systematic Alien Verification for
+9 Entitlements Program.
+10 (C) An individual shall have a reasonable opportunity
+11 period as required by federal law before his or her assistance is denied or
+12 terminated on the basis of citizenship or immigration status.
+13 (D) A determination under this section shall only apply to
+14 an individual whose citizenship or immigration status is not verified.
+15 (E) The Department of Human Services shall determine the
+16 eligibility of all members of a household.
+17 (F) Subdivision (c)(10) of this section does not limit the
+18 provision of care and services necessary for the treatment of an emergency
+19 medical condition under 42 U.S.C. § 1396b(v)(2), as existing on January 1,
+20 2027.
+21
+22 SECTION 5. Arkansas Code § 20-77-2104(f), concerning Medicaid
+23 eligibility verification, is amended to read as follows:
+24 (f)(1) The Department of Human Services may execute a memorandum of
+25 understanding with any other state department, agency, or division for
+26 information required to be shared between agencies under this section.
+27 (2) This section does not prohibit the Department of Human
+28 Services from contracting with one (1) or more independent vendors to provide
+29 additional data or information that may indicate a change in circumstances
+30 that could affect eligibility.
+31 (g) On or before October 1, 2029, the Department of Human Services
+32 shall submit enrollment information to the Centers for Medicare & Medicaid
+33 Services National Medicaid Enrollment database every month to identify
+34 individuals who are enrolled in the state Medicaid programs in multiple
+35 states at the same time.
+36
+6 12/18/2026 9:20:00 AM JMB031
