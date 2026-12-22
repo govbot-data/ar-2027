@@ -1,0 +1,91 @@
+Title: 
+Official Title: 
+Source: versions - HB 1016
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1016
+4
+5 By: Representatives Vaught, Henley
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO AMEND THE LAW CONCERNING THE TAX ON CERTAIN
+10 ITEMS RELATED TO FERAL HOGS; TO CREATE A SALES AND
+11 USE TAX EXEMPTION FOR SALES OF MATERIALS USED TO MAKE
+12 PENS AND TRAPS FOR FERAL HOGS; AND FOR OTHER
+13 PURPOSES.
+14
+15
+Subtitle
+16
+17 TO CREATE A SALES AND USE TAX EXEMPTION
+18 FOR SALES OF MATERIALS USED TO MAKE PENS
+19 AND TRAPS FOR FERAL HOGS.
+20
+21 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+22
+23 SECTION 1. Arkansas Code Title 26, Chapter 52, Subchapter 4, is
+24 amended to add an additional section to read as follows:
+25 26-52-460. Materials used to make feral hog pens and traps —
+26 Definition.
+27 (a) As used in this section, "feral hog" means the same as defined in
+28 § 2-38-501.
+29 (b) The gross receipts or gross proceeds derived from the sale of
+30 materials used to make a pen or trap designed to capture feral hogs to a
+31 person engaged in the commercial production of livestock or poultry are
+32 exempt from the gross receipts tax levied by this chapter and the
+33 compensating use tax levied by the Arkansas Compensating Tax Act of 1949, §
+34 26-53-101 et seq.
+35
+36 SECTION 2. EFFECTIVE DATE. Section 1 of this act is effective on the
+*AHF039*
+12/03/2026 9:30:45 AM AHF039
+
+HB1016
+1 first day of the calendar quarter following the effective date of this act.
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+2 12/03/2026 9:30:45 AM AHF039

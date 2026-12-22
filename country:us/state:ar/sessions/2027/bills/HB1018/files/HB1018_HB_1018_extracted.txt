@@ -1,0 +1,91 @@
+Title: 
+Official Title: 
+Source: versions - HB 1018
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 HOUSE BILL 1018
+4
+5 By: Representative Vaught
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT CONCERNING ULTRA-PROCESSED FOODS IN SCHOOLS;
+10 TO PROHIBIT A SCHOOL FROM SERVING OR SELLING ULTRA-
+11 PROCESSED FOOD ON THE SCHOOL CAMPUS DURING THE NORMAL
+12 SCHOOL DAY; AND FOR OTHER PURPOSES.
+13
+14
+Subtitle
+15
+16 TO PROHIBIT A SCHOOL FROM SERVING OR
+17 SELLING ULTRA-PROCESSED FOOD ON THE
+18 SCHOOL CAMPUS DURING THE NORMAL SCHOOL
+19 DAY.
+20
+21
+22 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+23
+24 SECTION 1. Arkansas Code Title 6, Chapter 18, Subchapter 7, is amended
+25 to add an additional section to read as follows:
+26 6-18-724. Ultra-processed food — Findings — Prohibition — Definitions.
+27 (a) The General Assembly finds that:
+28 (1) Childhood obesity, morbidity, and wellness are matters of
+29 statewide concern;
+30 (2) Ultra-processed, industrially manufactured, nutrient-
+31 depleted food with synthetic additives is undernourishing to students at
+32 schools and contributes to childhood obesity; and
+33 (3) A meal or snack offered to students at schools in this state
+34 should be nutritious and made primarily of nutrient-dense plant or animal
+35 products.
+36 (b) As used in this section:
+*TNL001*
+12/02/2026 2:42:01 PM TNL001
+
+HB1018
+1 (1) "School" means:
+2 (A) A public school district;
+3 (B) An open-enrollment public charter school; or
+4 (C) A private school; and
+5 (2) "Ultra-processed food" means a food or beverage that
+6 contains one (1) or more of the following ingredients:
+7 (A) Potassium bromate;
+8 (B) Propylparaben;
+9 (C) Titanium dioxide;
+10 (D) Yellow dye 5;
+11 (E) Yellow dye 6;
+12 (F) Blue dye 1;
+13 (G) Blue dye 2;
+14 (H) Green dye 3;
+15 (I) Red dye 3; or
+16 (J) Red dye 40.
+17 (c) A school shall not serve or sell on the school campus during the
+18 normal school day ultra-processed food that is produced after January 1,
+19 2028.
+20 (d) This section does not prevent a parent, legal guardian, or person
+21 standing in loco parentis to a student from providing ultra-processed food to
+22 his or her child during the normal school day.
+23 (e) The Department of Education may promulgate rules to implement this
+24 section.
+25 (f) Upon the enactment of federal legislation concerning ultra-
+26 processed food, this section shall cease to be effective.
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+2 12/02/2026 2:42:01 PM TNL001
