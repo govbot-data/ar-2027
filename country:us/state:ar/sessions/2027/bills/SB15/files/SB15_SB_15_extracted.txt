@@ -1,0 +1,52 @@
+Title: 
+Official Title: 
+Source: versions - SB 15
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 SENATE BILL 15
+4
+5 By: Senator B. King
+6
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO AMEND THE DUTIES AND OPERATIONS OF THE
+10 INDEPENDENT CITIZENS COMMISSION ESTABLISHED UNDER
+11 ARKANSAS CONSTITUTION, ARTICLE 19, § 31; AMENDING
+12 ARKANSAS CONSTITUTION, ARTICLE 19, § 31, UNDER THE
+13 AUTHORITY OF THAT SECTION; AND FOR OTHER PURPOSES.
+14
+15
+Subtitle
+16
+17 TO AMEND THE DUTIES AND OPERATIONS OF
+18 THE INDEPENDENT CITIZENS COMMISSION
+19 ESTABLISHED UNDER ARKANSAS CONSTITUTION,
+20 ARTICLE 19, § 31 AND AMENDING ARKANSAS
+21 CONSTITUTION, ARTICLE 19, § 31, UNDER
+22 THE AUTHORITY OF THAT SECTION.
+23
+24
+25 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+26
+27 SECTION 1. The purpose of this act is to amend the duties and
+28 operations of the independent citizens commission established under Arkansas
+29 Constitution, Article 19, § 31, for setting salaries of elected
+30 constitutional officers of the executive department, members of the General
+31 Assembly, justices, judges, and prosecuting attorneys.
+32
+33
+34
+35
+36
+*MBM016*
+11/19/2026 12:46:56 PM MBM016
