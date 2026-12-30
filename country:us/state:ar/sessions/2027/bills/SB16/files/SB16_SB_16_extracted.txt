@@ -1,0 +1,169 @@
+Title: 
+Official Title: 
+Source: versions - SB 16
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+Stricken language would be deleted from and underlined language would be added to present law.
+1 State of Arkansas
+A Bill
+2 96th General Assembly
+3 Regular Session, 2027 SENATE BILL 16
+4
+5 By: Senators M. Johnson, Caldwell, A. Clark, J. Petty, C. Tucker, D. Wallace
+6 By: Representative Ray
+7
+For An Act To Be Entitled
+8
+9 AN ACT TO THE AMEND LAW CONCERNING RETIREMENT
+10 BENEFITS; TO PROHIBIT COLLECTION OF BENEFITS BY
+11 MEMBERS, RETIRANTS, OR BENEFICIARIES OF PUBLIC
+12 EMPLOYEE RETIREMENT SYSTEMS WHO ARE CONVICTED OF
+13 CERTAIN OFFENSES; AND FOR OTHER PURPOSES.
+14
+15
+Subtitle
+16
+17 TO AMEND LAW CONCERNING RETIREMENT
+18 BENEFITS; AND TO PROHIBIT COLLECTION OF
+19 BENEFITS BY MEMBERS, RETIRANTS, OR
+20 BENEFICIARIES OF PUBLIC EMPLOYEE
+21 RETIREMENT SYSTEMS WHO ARE CONVICTED OF
+22 CERTAIN OFFENSES.
+23
+24
+25 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+26
+27 SECTION 1. Arkansas Code § 24-1-301, concerning the definitions used
+28 in the forfeiture of retirement benefits, is amended to add additional
+29 subdivisions to read as follows:
+30 (3)(A) "Benefit" means a monthly payment made to a retirant or
+31 the beneficiary of a member or retirant by a retirement system.
+32 (B) "Benefit" does not include employee contributions to a
+33 retirement system;
+34 (4) "Member" means a person who is included in the membership of
+35 a retirement system;
+36 (5) "Public trust crime" means a crime described in Arkansas
+*MBM031*
+12/29/2026 11:08:59 AM MBM031
+
+SB16
+1 Constitution, Article 5, § 9; and
+2 (6) "Retirant" means a member who retires with a benefit payable
+3 from funds of a retirement system.
+4
+5 SECTION 2. Arkansas Code § 24-1-302 is amended to read as follows:
+6 24-1-302. Forfeiture of benefits.
+7 (a)(1) A member or retirant forfeits his or her right to benefit
+8 payments under a retirement system if he or she pleads guilty or nolo
+9 contendere to or is found guilty of a public trust crime committed while
+10 employed or otherwise serving in a position covered by a retirement system.
+11 (2) A beneficiary forfeits his or her right to benefit payments
+12 under a retirement system if he or she:
+13 (A) Is convicted by a court of competent jurisdiction of
+14 the unlawful killing of the member or retirant Pleads guilty or nolo
+15 contendere to or is found guilty of the unlawful killing of a member or
+16 retirant; or
+17 (B) Pleads guilty or nolo contendere to the unlawful
+18 killing of the member or retirant Pleads guilty or nolo contendere to or is
+19 found guilty of a public trust crime committed while employed or otherwise
+20 serving in a position covered by a retirement system, unless he or she is
+21 participating in a retirement system defined under § 24-1-301(2)(F);
+22 (C) Is found liable by a court of competent jurisdiction
+23 for the unlawful killing of the member or retirant by a preponderance of the
+24 evidence in a civil action;
+25 (D) Is acquitted by a court of competent jurisdiction for
+26 the unlawful killing of the member or retirant by reason of insanity, mental
+27 defect or disease, or any other mental incapacity; or
+28 (E) Is found by a court of competent jurisdiction to lack
+29 the capacity to understand or effectively assist in defending a criminal
+30 proceeding against him or her for the unlawful killing of the member or
+31 retirant.
+32 (2)(3)(A) If a retirement system finds that a member, retirant,
+33 or beneficiary has forfeited his or her right to benefit payments from the
+34 retirement system under subdivision (a)(1) subsection (a) of this section,
+35 the retirement system shall treat the beneficiary as if he or she is
+36 deceased:
+2 12/29/2026 11:08:59 AM MBM031
+
+SB16
+1 (i) and shall not Not make benefit payments to the
+2 member, retirant, or beneficiary.; and
+3 (ii) Refund the employee contributions accumulated
+4 with interest as defined by the retirement system that were made by the
+5 member or retirant to the retirement system to:
+6 (a) The member or retirant; or
+7 (b) If deceased, the estate of the member or
+8 retirant if the member or retirant does not have a contingent beneficiary who
+9 may receive benefit payments under this section.
+10 (B) If a retirant is already receiving benefits, then his
+11 or her employee contributions, less benefits received by the retirant through
+12 the retirement system, shall be refunded to him or her in full.
+13 (4)(A) A retirement system may make the refund of employee
+14 contributions accumulated with interest as defined by the retirement system
+15 to a member or retirant by a:
+16 (i) Lump-sum payment to the member or retirant; or
+17 (ii) Series of monthly payments to the member or
+18 retirant in amounts equal to the amount the individual paid in to the
+19 retirement system with an interest rate as defined by the retirement system.
+20 (B) A retirement system shall make the refund of employee
+21 contributions to the estate of a member or retirant by a lump-sum payment to
+22 the estate of the member or retirant.
+23 (C) Payments made under subdivision (a)(4)(A) of this
+24 section shall cease when the member or retirant is fully reimbursed for his
+25 or her employee contributions paid in to the retirement system with an
+26 interest rate as defined by the retirement system.
+27 (b)(1) If a member, retirant, or beneficiary appeals his or her
+28 conviction for an offense described under subdivision (a)(1) subdivision
+29 (a)(1) or subdivision (a)(2) of this section, benefit payments shall not be
+30 paid to the member, retirant, or beneficiary unless the appeal results in a
+31 reversal of the conviction.
+32 (2)(A) If the conviction of a member, retirant, or beneficiary
+33 for an offense described under subdivision (a)(1) subdivision (a)(1) or
+34 subdivision (a)(2) of this section is reversed, the retirement system may
+35 make benefit payments to the member, retirant, or beneficiary upon repayment
+36 of accumulated contributions with interest to the system.
+3 12/29/2026 11:08:59 AM MBM031
+
+SB16
+1 (B) If the conviction of a member, retirant, or
+2 beneficiary for an offense described under subdivision (a)(1) subdivision
+3 (a)(1) or subdivision (a)(2) of this section is affirmed, the retirement
+4 system shall not make benefit payments to the member, retirant, or
+5 beneficiary.
+6 (c) If a member or retirant does not have a contingent beneficiary who
+7 may receive benefit payments under this section, the member or retirant's
+8 contributions to the retirement system shall be refunded to the estate of the
+9 member or retirant.
+10
+11 SECTION 3. DO NOT CODIFY. ACT TO APPLY RETROACTIVELY. This act shall
+12 be construed to apply retroactively.
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+4 12/29/2026 11:08:59 AM MBM031
