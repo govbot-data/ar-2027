@@ -70,6 +70,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-28T06:31:39Z",
     "text_extraction_latest_update": "2026-12-12T20:37:22.839477Z",
-    "text_extraction_from_logs_update": "2026-11-28T06:31:39Z"
+    "text_extraction_from_logs_update": "2026-11-28T06:31:39Z",
+    "substance_rebuild": "ar/2027:2027-01-02-ar-settings"
   }
 }
